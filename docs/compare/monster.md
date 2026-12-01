@@ -1,11 +1,11 @@
 ---
 id: monster
 title: "Moving from Monster to ClearHire: steps and dated facts"
-description: "Using ClearHire beside Monster: post here without a daily budget, search talent by skill, and let candidates filter to companies that answer claims. Facts checked 7 November 2026."
+description: "Using ClearHire beside Monster: post here without a daily budget, search talent by skill, and let candidates filter to companies that answer claims. Facts checked 1 December 2026."
 slug: /compare/monster
 sidebar_label: "Monster"
 last_update:
-  date: 2026-11-07
+  date: 2026-12-01
   author: ClearHire team
 ---
 
@@ -30,7 +30,7 @@ On ClearHire, the post is free, and candidates can filter to companies that answ
 
 ## What Monster’s pages say
 
-Read on 7 November 2026, on the hiring home page. It was silent on a verified-employer filter and on role confirmation. Check us against <a href="https://hiring.monster.com" target="_blank" rel="noopener noreferrer nofollow">Monster’s site</a>.
+Read on 1 December 2026, on the hiring home page. It was silent on a verified-employer filter and on role confirmation. Check us against <a href="https://hiring.monster.com" target="_blank" rel="noopener noreferrer nofollow">Monster’s site</a>.
 
 | What | Monster | ClearHire | Monster’s page |
 | --- | --- | --- | --- |

@@ -1,11 +1,11 @@
 ---
 id: wellfound
 title: "Moving from Wellfound to ClearHire: steps and dated facts"
-description: "Using ClearHire beside Wellfound: a startup can post here as well as there, and candidates can filter to companies that confirm employment. Facts checked 7 November 2026."
+description: "Using ClearHire beside Wellfound: a startup can post here as well as there, and candidates can filter to companies that confirm employment. Facts checked 1 December 2026."
 slug: /compare/wellfound
 sidebar_label: "Wellfound"
 last_update:
-  date: 2026-11-07
+  date: 2026-12-01
   author: ClearHire team
 ---
 
@@ -31,7 +31,7 @@ ClearHire is for candidates who want to filter to companies that confirm employm
 
 ## What Wellfound’s pages say
 
-Read on 7 November 2026, on the recruit pricing page. It said nothing about a verified-employer filter or role confirmation. Every row’s source is on <a href="https://wellfound.com" target="_blank" rel="noopener noreferrer nofollow">Wellfound’s site</a>.
+Read on 1 December 2026, on the recruit pricing page. It said nothing about a verified-employer filter or role confirmation. Every row’s source is on <a href="https://wellfound.com" target="_blank" rel="noopener noreferrer nofollow">Wellfound’s site</a>.
 
 | What | Wellfound | ClearHire | Wellfound’s page |
 | --- | --- | --- | --- |

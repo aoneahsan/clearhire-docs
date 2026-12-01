@@ -1,11 +1,11 @@
 ---
 id: indeed-company-reviews
 title: "Indeed Company Reviews and ClearHire: how they differ, where to start"
-description: "Indeed Company Reviews are anonymous accounts of workplaces; ClearHire reviews sit beside a countersigned role. Nothing moves across. Facts checked 7 November 2026."
+description: "Indeed Company Reviews are anonymous accounts of workplaces; ClearHire reviews sit beside a countersigned role. Nothing moves across. Facts checked 1 December 2026."
 slug: /compare/indeed-company-reviews
 sidebar_label: "Indeed Company Reviews"
 last_update:
-  date: 2026-11-07
+  date: 2026-12-01
   author: ClearHire team
 ---
 
@@ -24,7 +24,7 @@ Indeed reviews stay on Indeed. You cannot carry one across, and you would not wa
 
 ## What Indeed’s guidelines say
 
-Read on 7 November 2026. The guidelines did not mention companies writing about people, or role confirmation. <a href="https://www.indeed.com/help/job-seekers/articles/360046789111-company-reviews-best-practices-policies-and-guidelines" target="_blank" rel="noopener noreferrer nofollow">Indeed Company Reviews’s site</a> is one click away if you want to check us.
+Read on 1 December 2026. The guidelines did not mention companies writing about people, or role confirmation. <a href="https://www.indeed.com/help/job-seekers/articles/360046789111-company-reviews-best-practices-policies-and-guidelines" target="_blank" rel="noopener noreferrer nofollow">Indeed Company Reviews’s site</a> is one click away if you want to check us.
 
 | What | Indeed Company Reviews | ClearHire | Indeed Company Reviews’s page |
 | --- | --- | --- | --- |

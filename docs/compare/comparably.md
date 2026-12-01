@@ -1,11 +1,11 @@
 ---
 id: comparably
 title: "Comparably and ClearHire: how they differ, where to start"
-description: "Comparably collects anonymous culture ratings; ClearHire reviews sit beside a countersigned role, and both sides can write. Nothing moves across. Facts checked 7 November 2026."
+description: "Comparably collects anonymous culture ratings; ClearHire reviews sit beside a countersigned role, and both sides can write. Nothing moves across. Facts checked 1 December 2026."
 slug: /compare/comparably
 sidebar_label: "Comparably"
 last_update:
-  date: 2026-11-07
+  date: 2026-12-01
   author: ClearHire team
 ---
 
@@ -24,7 +24,7 @@ Ratings on Comparably are anonymous and stay there.
 
 ## What Comparably’s FAQ says
 
-Read on 7 November 2026. Its pricing page denied access; the FAQ did not mention companies writing about people, or role confirmation. Check any row yourself on <a href="https://www.comparably.com" target="_blank" rel="noopener noreferrer nofollow">Comparably’s site</a>.
+Read on 1 December 2026. Its pricing page denied access; the FAQ did not mention companies writing about people, or role confirmation. Check any row yourself on <a href="https://www.comparably.com" target="_blank" rel="noopener noreferrer nofollow">Comparably’s site</a>.
 
 | What | Comparably | ClearHire | Comparably’s page |
 | --- | --- | --- | --- |

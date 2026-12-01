@@ -1,11 +1,11 @@
 ---
 id: certn
 title: "Certn and ClearHire: how they differ, where to start"
-description: "Certn screens candidates for employers, contacting past employers for titles and dates; ClearHire keeps that answer on the person’s own record. Nothing moves across. Facts checked 7 November 2026."
+description: "Certn screens candidates for employers, contacting past employers for titles and dates; ClearHire keeps that answer on the person’s own record. Nothing moves across. Facts checked 1 December 2026."
 slug: /compare/certn
 sidebar_label: "Certn"
 last_update:
-  date: 2026-11-07
+  date: 2026-12-01
   author: ClearHire team
 ---
 
@@ -24,7 +24,7 @@ A Certn result belongs to the employer who ordered it. It does not come across.
 
 ## What Certn’s page says
 
-Read on 7 November 2026, on the pricing page. It did not mention a free plan or company reviews. Every row’s source is on <a href="https://certn.co" target="_blank" rel="noopener noreferrer nofollow">Certn’s site</a>.
+Read on 1 December 2026, on the pricing page. It did not mention a free plan or company reviews. Every row’s source is on <a href="https://certn.co" target="_blank" rel="noopener noreferrer nofollow">Certn’s site</a>.
 
 | What | Certn | ClearHire | Certn’s page |
 | --- | --- | --- | --- |

@@ -1,11 +1,11 @@
 ---
 id: seek
 title: "Moving from SEEK to ClearHire: steps and dated facts"
-description: "Using ClearHire beside SEEK: hire in Australia or New Zealand on SEEK, and post here too at a published price with a verified filter for candidates. Facts checked 7 November 2026."
+description: "Using ClearHire beside SEEK: hire in Australia or New Zealand on SEEK, and post here too at a published price with a verified filter for candidates. Facts checked 1 December 2026."
 slug: /compare/seek
 sidebar_label: "SEEK"
 last_update:
-  date: 2026-11-07
+  date: 2026-12-01
   author: ClearHire team
 ---
 
@@ -30,7 +30,7 @@ ClearHire publishes its price, lets you post, and gives candidates a filter for 
 
 ## What SEEK’s page says
 
-Read on 7 November 2026, on the job ads page. No verified-employer filter or role confirmation was mentioned. Check us against <a href="https://au.employer.seek.com" target="_blank" rel="noopener noreferrer nofollow">SEEK’s site</a>.
+Read on 1 December 2026, on the job ads page. No verified-employer filter or role confirmation was mentioned. Check us against <a href="https://au.employer.seek.com" target="_blank" rel="noopener noreferrer nofollow">SEEK’s site</a>.
 
 | What | SEEK | ClearHire | SEEK’s page |
 | --- | --- | --- | --- |

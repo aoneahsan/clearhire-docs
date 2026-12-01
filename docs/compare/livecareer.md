@@ -1,11 +1,11 @@
 ---
 id: livecareer
 title: "Moving from LiveCareer to ClearHire: steps and dated facts"
-description: "Leaving LiveCareer for ClearHire: the free version downloads TXT, the trial adds PDF, Word and RTF. Bring the text across and get roles countersigned. Facts checked 7 November 2026."
+description: "Leaving LiveCareer for ClearHire: the free version downloads TXT, the trial adds PDF, Word and RTF. Bring the text across and get roles countersigned. Facts checked 1 December 2026."
 slug: /compare/livecareer
 sidebar_label: "LiveCareer"
 last_update:
-  date: 2026-11-07
+  date: 2026-12-01
   author: ClearHire team
 ---
 
@@ -26,7 +26,7 @@ If you already pay for LiveCareer and need an RTF file, staying is reasonable. C
 
 ## What LiveCareer’s pages say
 
-Read on 7 November 2026. The pricing page did not mention data exports, whether free files carry LiveCareer’s name, cover letters, or role confirmation. Every row’s source is on <a href="https://www.livecareer.com" target="_blank" rel="noopener noreferrer nofollow">LiveCareer’s site</a>.
+Read on 1 December 2026. The pricing page did not mention data exports, whether free files carry LiveCareer’s name, cover letters, or role confirmation. Every row’s source is on <a href="https://www.livecareer.com" target="_blank" rel="noopener noreferrer nofollow">LiveCareer’s site</a>.
 
 | What | LiveCareer | ClearHire | LiveCareer’s page |
 | --- | --- | --- | --- |

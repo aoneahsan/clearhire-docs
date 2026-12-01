@@ -1,11 +1,11 @@
 ---
 id: jobicy
 title: "Moving from Jobicy to ClearHire: steps and dated facts"
-description: "Using ClearHire beside Jobicy: a one-time 30-day remote listing there, a post here, and a candidate filter for companies that answer claims. Facts checked 7 November 2026."
+description: "Using ClearHire beside Jobicy: a one-time 30-day remote listing there, a post here, and a candidate filter for companies that answer claims. Facts checked 1 December 2026."
 slug: /compare/jobicy
 sidebar_label: "Jobicy"
 last_update:
-  date: 2026-11-07
+  date: 2026-12-01
   author: ClearHire team
 ---
 
@@ -30,7 +30,7 @@ ClearHire’s post is free, and candidates can filter to companies that answer e
 
 ## What Jobicy’s page says
 
-Read on 7 November 2026, on the pricing page. Nothing on it covered a verified-employer filter or confirming a role. Every row’s source is on <a href="https://jobicy.com" target="_blank" rel="noopener noreferrer nofollow">Jobicy’s site</a>.
+Read on 1 December 2026, on the pricing page. Nothing on it covered a verified-employer filter or confirming a role. Every row’s source is on <a href="https://jobicy.com" target="_blank" rel="noopener noreferrer nofollow">Jobicy’s site</a>.
 
 | What | Jobicy | ClearHire | Jobicy’s page |
 | --- | --- | --- | --- |
@@ -39,7 +39,7 @@ Read on 7 November 2026, on the pricing page. Nothing on it covered a verified-e
 | Jobicy plan | Price | Note | Page |
 | --- | --- | --- | --- |
 | Basic Job | $190 per post | One-time payment, excludes tax, 30 days duration | <a href="https://jobicy.com/pricing" target="_blank" rel="noopener noreferrer nofollow">jobicy.com/pricing</a> |
-| Boost Job | $290 per post | One-time payment, 30 days duration | <a href="https://jobicy.com/pricing" target="_blank" rel="noopener noreferrer nofollow">jobicy.com/pricing</a> |
+| Boost Job | $290 per post | One-time payment, excludes tax, 30 days duration | <a href="https://jobicy.com/pricing" target="_blank" rel="noopener noreferrer nofollow">jobicy.com/pricing</a> |
 
 What ClearHire costs is on [Paid plans](/features/paid-plans). Side by side: [ClearHire vs Jobicy](https://clearhire.aoneahsan.com/compare/jobicy).
 

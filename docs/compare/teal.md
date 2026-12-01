@@ -1,11 +1,11 @@
 ---
 id: teal
 title: "Moving from Teal to ClearHire: steps and dated facts"
-description: "Leaving Teal for ClearHire: the tracker is the part to move with care. Bring active applications, pick one master resume, then get roles countersigned. Facts checked 7 November 2026."
+description: "Leaving Teal for ClearHire: the tracker is the part to move with care. Bring active applications, pick one master resume, then get roles countersigned. Facts checked 1 December 2026."
 slug: /compare/teal
 sidebar_label: "Teal"
 last_update:
-  date: 2026-11-07
+  date: 2026-12-01
   author: ClearHire team
 ---
 
@@ -27,7 +27,7 @@ People who live in Teal usually live in the tracker. If matching keywords and tr
 
 ## What Teal’s pages say
 
-Read on 7 November 2026. Teal’s pricing page talks about the tracker and unlimited resumes. It does not name PDF or Word downloads, data exports, cover letters, whether free files carry Teal’s name, or role confirmation. <a href="https://www.tealhq.com" target="_blank" rel="noopener noreferrer nofollow">Teal’s site</a> is one click away if you want to check us.
+Read on 1 December 2026. Teal’s pricing page talks about the tracker and unlimited resumes. It does not name PDF or Word downloads, data exports, cover letters, whether free files carry Teal’s name, or role confirmation. <a href="https://www.tealhq.com" target="_blank" rel="noopener noreferrer nofollow">Teal’s site</a> is one click away if you want to check us.
 
 | What | Teal | ClearHire | Teal’s page |
 | --- | --- | --- | --- |

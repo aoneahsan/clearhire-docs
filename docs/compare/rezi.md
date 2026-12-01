@@ -1,11 +1,11 @@
 ---
 id: rezi
 title: "Moving from Rezi to ClearHire: steps and dated facts"
-description: "Leaving Rezi for ClearHire: spend one of the three free PDF downloads, keep the AI-written bullets you liked, then get each role countersigned. Facts checked 7 November 2026."
+description: "Leaving Rezi for ClearHire: spend one of the three free PDF downloads, keep the AI-written bullets you liked, then get each role countersigned. Facts checked 1 December 2026."
 slug: /compare/rezi
 sidebar_label: "Rezi"
 last_update:
-  date: 2026-11-07
+  date: 2026-12-01
   author: ClearHire team
 ---
 
@@ -26,7 +26,7 @@ If having the bullets written is the main thing, and a one-off price appeals, Re
 
 ## What Rezi’s pages say
 
-Read on 7 November 2026. The pricing page did not mention data exports, whether free downloads carry Rezi’s name, or role confirmation. Every row’s source is on <a href="https://www.rezi.ai" target="_blank" rel="noopener noreferrer nofollow">Rezi’s site</a>.
+Read on 1 December 2026. The pricing page did not mention data exports, whether free downloads carry Rezi’s name, or role confirmation. Every row’s source is on <a href="https://www.rezi.ai" target="_blank" rel="noopener noreferrer nofollow">Rezi’s site</a>.
 
 | What | Rezi | ClearHire | Rezi’s page |
 | --- | --- | --- | --- |

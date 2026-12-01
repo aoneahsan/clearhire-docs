@@ -1,11 +1,11 @@
 ---
 id: seek-pass
 title: "Moving from SEEK Pass, Career History to ClearHire: steps and dated facts"
-description: "A SEEK Pass Career History tick does not transfer. Ask the company again on ClearHire, including for roles you have left, and the answer travels with your file. Facts checked 7 November 2026."
+description: "A SEEK Pass Career History tick does not transfer. Ask the company again on ClearHire, including for roles you have left, and the answer travels with your file. Facts checked 1 December 2026."
 slug: /compare/seek-pass
 sidebar_label: "SEEK Pass, Career History"
 last_update:
-  date: 2026-11-07
+  date: 2026-12-01
   author: ClearHire team
 ---
 
@@ -27,7 +27,7 @@ Your SEEK Pass credential belongs to SEEK. It does not come across.
 
 ## What SEEK Pass’s page says
 
-Read on 7 November 2026. The page did not say whether past roles are covered, or mention public company reviews. Check any row yourself on <a href="https://seekpass.co/credentials/career-history" target="_blank" rel="noopener noreferrer nofollow">SEEK Pass, Career History’s site</a>.
+Read on 1 December 2026. The page did not say whether past roles are covered, or mention public company reviews. Check any row yourself on <a href="https://seekpass.co/credentials/career-history" target="_blank" rel="noopener noreferrer nofollow">SEEK Pass, Career History’s site</a>.
 
 | What | SEEK Pass, Career History | ClearHire | SEEK Pass, Career History’s page |
 | --- | --- | --- | --- |

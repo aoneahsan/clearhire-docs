@@ -1,11 +1,11 @@
 ---
 id: resume-io
 title: "Moving from resume.io to ClearHire: steps and dated facts"
-description: "Leaving resume.io for ClearHire: save the TXT or trial PDF, mind the four-week renewal, paste your roles in once and get them countersigned. Facts checked 7 November 2026."
+description: "Leaving resume.io for ClearHire: save the TXT or trial PDF, mind the four-week renewal, paste your roles in once and get them countersigned. Facts checked 1 December 2026."
 slug: /compare/resume-io
 sidebar_label: "resume.io"
 last_update:
-  date: 2026-11-07
+  date: 2026-12-01
   author: ClearHire team
 ---
 
@@ -26,7 +26,7 @@ If paying for the PDF is fine and speed is what you want, resume.io is built for
 
 ## What resume.io’s pages say
 
-Read on 7 November 2026. The pricing page did not say whether you can download a Word file, whether there are data exports, whether a free download carries resume.io’s name, or whether anyone confirms a role. <a href="https://resume.io" target="_blank" rel="noopener noreferrer nofollow">resume.io’s site</a> is one click away if you want to check us.
+Read on 1 December 2026. The pricing page did not say whether you can download a Word file, whether there are data exports, whether a free download carries resume.io’s name, or whether anyone confirms a role. <a href="https://resume.io" target="_blank" rel="noopener noreferrer nofollow">resume.io’s site</a> is one click away if you want to check us.
 
 | What | resume.io | ClearHire | resume.io’s page |
 | --- | --- | --- | --- |

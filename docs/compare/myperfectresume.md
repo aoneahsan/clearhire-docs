@@ -1,11 +1,11 @@
 ---
 id: myperfectresume
 title: "Moving from MyPerfectResume to ClearHire: steps and dated facts"
-description: "Leaving MyPerfectResume for ClearHire: free downloads are TXT, PDF and Word sit on a renewing plan. Bring your trade’s wording across and get roles countersigned. Facts checked 7 November 2026."
+description: "Leaving MyPerfectResume for ClearHire: free downloads are TXT, PDF and Word sit on a renewing plan. Bring your trade’s wording across and get roles countersigned. Facts checked 1 December 2026."
 slug: /compare/myperfectresume
 sidebar_label: "MyPerfectResume"
 last_update:
-  date: 2026-11-07
+  date: 2026-12-01
   author: ClearHire team
 ---
 
@@ -27,7 +27,7 @@ If wording for your trade is the help you want, it gives you that. ClearHire is 
 
 ## What MyPerfectResume’s pages say
 
-Read on 7 November 2026. The pricing page did not mention data exports, whether free downloads carry its name, or role confirmation. Check any row yourself on <a href="https://www.myperfectresume.com" target="_blank" rel="noopener noreferrer nofollow">MyPerfectResume’s site</a>.
+Read on 1 December 2026. The pricing page did not mention data exports, whether free downloads carry its name, or role confirmation. Check any row yourself on <a href="https://www.myperfectresume.com" target="_blank" rel="noopener noreferrer nofollow">MyPerfectResume’s site</a>.
 
 | What | MyPerfectResume | ClearHire | MyPerfectResume’s page |
 | --- | --- | --- | --- |

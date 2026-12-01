@@ -1,11 +1,11 @@
 ---
 id: himalayas
 title: "Moving from Himalayas to ClearHire: steps and dated facts"
-description: "Using ClearHire beside Himalayas: remote employers post here too, and remote candidates can filter to companies that confirm employment. Facts checked 7 November 2026."
+description: "Using ClearHire beside Himalayas: remote employers post here too, and remote candidates can filter to companies that confirm employment. Facts checked 1 December 2026."
 slug: /compare/himalayas
 sidebar_label: "Himalayas"
 last_update:
-  date: 2026-11-07
+  date: 2026-12-01
   author: ClearHire team
 ---
 
@@ -30,7 +30,7 @@ If you hire remotely and want a free post with a company profile beside it, Hima
 
 ## What Himalayas’s pages say
 
-Read on 7 November 2026, on the pricing page. It said nothing about a verified-employer filter or role confirmation. Check us against <a href="https://himalayas.app" target="_blank" rel="noopener noreferrer nofollow">Himalayas’s site</a>.
+Read on 1 December 2026, on the pricing page. It said nothing about a verified-employer filter or role confirmation. Check us against <a href="https://himalayas.app" target="_blank" rel="noopener noreferrer nofollow">Himalayas’s site</a>.
 
 | What | Himalayas | ClearHire | Himalayas’s page |
 | --- | --- | --- | --- |

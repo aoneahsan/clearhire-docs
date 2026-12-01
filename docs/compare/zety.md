@@ -1,11 +1,11 @@
 ---
 id: zety
 title: "Moving from Zety to ClearHire: steps and dated facts"
-description: "Leaving Zety for ClearHire: take the Word file if you are on the paid tier, keep the wording you liked, and stop a four-weekly renewal on your own terms. Facts checked 7 November 2026."
+description: "Leaving Zety for ClearHire: take the Word file if you are on the paid tier, keep the wording you liked, and stop a four-weekly renewal on your own terms. Facts checked 1 December 2026."
 slug: /compare/zety
 sidebar_label: "Zety"
 last_update:
-  date: 2026-11-07
+  date: 2026-12-01
   author: ClearHire team
 ---
 
@@ -26,7 +26,7 @@ For someone who wants help with the words and needs a Word file, Zety does that.
 
 ## What Zety’s pages say
 
-Read on 7 November 2026. The pricing page did not mention data exports, whether free downloads carry Zety’s name, cover letters, or role confirmation. <a href="https://zety.com" target="_blank" rel="noopener noreferrer nofollow">Zety’s site</a> is one click away if you want to check us.
+Read on 1 December 2026. The pricing page did not mention data exports, whether free downloads carry Zety’s name, cover letters, or role confirmation. <a href="https://zety.com" target="_blank" rel="noopener noreferrer nofollow">Zety’s site</a> is one click away if you want to check us.
 
 | What | Zety | ClearHire | Zety’s page |
 | --- | --- | --- | --- |

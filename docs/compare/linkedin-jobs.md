@@ -1,11 +1,11 @@
 ---
 id: linkedin-jobs
 title: "Moving from LinkedIn Jobs to ClearHire: steps and dated facts"
-description: "Using ClearHire beside LinkedIn Jobs: post the role here at a published price, keep LinkedIn for the network, and track applications from both in one list. Facts checked 7 November 2026."
+description: "Using ClearHire beside LinkedIn Jobs: post the role here at a published price, keep LinkedIn for the network, and track applications from both in one list. Facts checked 1 December 2026."
 slug: /compare/linkedin-jobs
 sidebar_label: "LinkedIn Jobs"
 last_update:
-  date: 2026-11-07
+  date: 2026-12-01
   author: ClearHire team
 ---
 
@@ -31,7 +31,7 @@ ClearHire publishes its price, gives candidates a filter for companies that conf
 
 ## What LinkedIn’s page says
 
-Read on 7 November 2026. The post-jobs page did not mention a verified-employer filter or role confirmation. Workplace verification on LinkedIn is a separate feature with [its own guide](/compare/linkedin-verifications). Check any row yourself on <a href="https://business.linkedin.com/talent-solutions/post-jobs" target="_blank" rel="noopener noreferrer nofollow">LinkedIn Jobs’s site</a>.
+Read on 1 December 2026. The post-jobs page did not mention a verified-employer filter or role confirmation. Workplace verification on LinkedIn is a separate feature with [its own guide](/compare/linkedin-verifications). Check any row yourself on <a href="https://business.linkedin.com/talent-solutions/post-jobs" target="_blank" rel="noopener noreferrer nofollow">LinkedIn Jobs’s site</a>.
 
 | What | LinkedIn Jobs | ClearHire | LinkedIn Jobs’s page |
 | --- | --- | --- | --- |

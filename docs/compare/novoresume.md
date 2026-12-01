@@ -1,11 +1,11 @@
 ---
 id: novoresume
 title: "Moving from Novoresume to ClearHire: steps and dated facts"
-description: "Leaving Novoresume for ClearHire: your one-page Basic resume comes out as a branded PDF; copy it in, split it into versions, get each role countersigned. Facts checked 7 November 2026."
+description: "Leaving Novoresume for ClearHire: your one-page Basic resume comes out as a branded PDF; copy it in, split it into versions, get each role countersigned. Facts checked 1 December 2026."
 slug: /compare/novoresume
 sidebar_label: "Novoresume"
 last_update:
-  date: 2026-11-07
+  date: 2026-12-01
   author: ClearHire team
 ---
 
@@ -26,7 +26,7 @@ If one well-made page is all you will ever need, that is a fair deal. ClearHire 
 
 ## What Novoresume’s pages say
 
-Read on 7 November 2026. Their pricing page did not mention Word downloads, data exports or anyone confirming a role. <a href="https://novoresume.com" target="_blank" rel="noopener noreferrer nofollow">Novoresume’s site</a> is one click away if you want to check us.
+Read on 1 December 2026. Their pricing page did not mention Word downloads, data exports or anyone confirming a role. <a href="https://novoresume.com" target="_blank" rel="noopener noreferrer nofollow">Novoresume’s site</a> is one click away if you want to check us.
 
 | What | Novoresume | ClearHire | Novoresume’s page |
 | --- | --- | --- | --- |

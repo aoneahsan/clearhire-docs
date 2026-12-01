@@ -1,11 +1,11 @@
 ---
 id: visualcv
 title: "Moving from VisualCV to ClearHire: steps and dated facts"
-description: "Leaving VisualCV for ClearHire: take the Word file from the builder, keep your live link up while it is still out there, then have each role countersigned. Facts checked 7 November 2026."
+description: "Leaving VisualCV for ClearHire: take the Word file from the builder, keep your live link up while it is still out there, then have each role countersigned. Facts checked 1 December 2026."
 slug: /compare/visualcv
 sidebar_label: "VisualCV"
 last_update:
-  date: 2026-11-07
+  date: 2026-12-01
   author: ClearHire team
 ---
 
@@ -26,7 +26,7 @@ ClearHire starts from the other end. You write your roles down once, a company y
 
 ## What VisualCV’s pages say
 
-We read these on 7 November 2026. Their pages did not mention JSON, HTML, Markdown or XML exports, whether free downloads carry a VisualCV line, an application tracker, or anyone confirming a role, so those are left out rather than marked “no”. Check any row yourself on <a href="https://www.visualcv.com" target="_blank" rel="noopener noreferrer nofollow">VisualCV’s site</a>.
+We read these on 1 December 2026. Their pages did not mention JSON, HTML, Markdown or XML exports, whether free downloads carry a VisualCV line, an application tracker, or anyone confirming a role, so those are left out rather than marked “no”. Check any row yourself on <a href="https://www.visualcv.com" target="_blank" rel="noopener noreferrer nofollow">VisualCV’s site</a>.
 
 | What | VisualCV | ClearHire | VisualCV’s page |
 | --- | --- | --- | --- |
