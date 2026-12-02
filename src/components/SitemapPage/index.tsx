@@ -117,9 +117,9 @@ export default function SitemapPage({ data }: { data: DiscoveryPageData }): Reac
           onChange={(event) => onQuery(event.target.value)}
           placeholder="resume, export, verification…"
         />
-        <p className={styles.count} role="status">
+        <output className={styles.count} htmlFor="sitemap-search">
           {visible.length} of {data.items.length} pages
-        </p>
+        </output>
 
         {GROUPS.map((group) => {
           const cards = visible.filter((item) => item.group === group.id);

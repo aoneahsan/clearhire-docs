@@ -14,18 +14,17 @@ employment history, in one place. Built with [Docusaurus](https://docusaurus.io)
 ```bash
 yarn install
 yarn dev          # local dev server on http://localhost:5962
-yarn gates        # typecheck + production build
+yarn gates        # strict typecheck + type-aware lint + build + SEO contract
 yarn serve        # serve the built site on http://localhost:5963
 ```
 
-Node 24.13.0 and Yarn 4.18.1 are pinned. Use Yarn only for local installs.
+Node 26.14.0 and Yarn 4.19.0 are pinned. Use Yarn only for local installs.
 
 ## Deploy
 
-**GitHub Pages**, and nothing else: `.github/workflows/deploy-pages.yml` builds and publishes on every push
-to `main`. The custom domain `clearhire-docs.aoneahsan.com` is set via `static/CNAME`; DNS and the Pages
-setting are done (the site serves over HTTPS from GitHub). There is no Firebase target and no deploy
-script — a push to `main` is the deploy.
+**GitHub Pages**, and nothing else: after the source passes `yarn gates` on `main`, publish its `build/`
+output to `gh-pages`. The custom domain `clearhire-docs.aoneahsan.com` comes from `static/CNAME`.
+There is no Firebase target or GitHub Actions workflow.
 
 ## Structure
 

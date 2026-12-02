@@ -59,7 +59,7 @@ export default function discoveryFeed({ generatedFilesDir, siteDir }: LoadContex
          /sitemap and /feed as pages, prerendered so the whole list reads with no script. */
       const pageData: DiscoveryPageData = {
         items: items.map((item) => ({ ...item, updatedAt: item.updatedAt.toISOString() })),
-        newest: items[0]!.updatedAt.toISOString(),
+        newest: items[0].updatedAt.toISOString(),
         posts: posts.length,
       };
       const data = generatedModule(generatedFilesDir, await actions.createData('discovery-pages.json', JSON.stringify(pageData)));
@@ -85,14 +85,13 @@ export default function discoveryFeed({ generatedFilesDir, siteDir }: LoadContex
 function docsFeedItems(allContent: AllContent): FeedItem[] {
   const instances = allContent['docusaurus-plugin-content-docs'] ?? {};
   const items = Object.values(instances).flatMap((raw) => {
-    const content = raw as LoadedContent;
+    if (!isLoadedContent(raw)) throw new Error('discovery-feed: invalid docs plugin content');
+    const content = raw;
     const versions = content.loadedVersions.filter((version) => version.isLast);
     return versions.flatMap((version) =>
       version.docs.flatMap((doc) => {
         if (doc.draft || doc.unlisted) return [];
-        const frontMatter = doc.frontMatter as {
-          last_update?: { date?: Date | string };
-        };
+        const frontMatter = doc.frontMatter;
         const updatedAt = parseDate(frontMatter.last_update?.date ?? doc.lastUpdatedAt);
         const segments = doc.permalink.split('/').filter(Boolean);
         return updatedAt
@@ -101,7 +100,7 @@ function docsFeedItems(allContent: AllContent): FeedItem[] {
               description: doc.description,
               permalink: doc.permalink,
               updatedAt,
-              group: segments.length > 1 ? segments[0]! : 'start',
+              group: segments.length > 1 ? segments[0] : 'start',
               tags: doc.tags.map((tag) => tag.label),
             }]
           : [];
@@ -120,9 +119,12 @@ function docsFeedItems(allContent: AllContent): FeedItem[] {
  * @returns one item per listed post
  */
 function blogFeedItems(allContent: AllContent): FeedItem[] {
-  const instances = (allContent['docusaurus-plugin-content-blog'] ?? {}) as Record<string, BlogContent | undefined>;
+  const instances = allContent['docusaurus-plugin-content-blog'] ?? {};
   return Object.values(instances)
-    .flatMap((content) => content?.blogPosts ?? [])
+    .flatMap((content) => {
+      if (!isBlogContent(content)) throw new Error('discovery-feed: invalid blog plugin content');
+      return content.blogPosts;
+    })
     .filter((post) => !post.metadata.unlisted)
     .flatMap(({ metadata }) => {
       const updatedAt = parseDate(metadata.date);
@@ -137,6 +139,14 @@ function blogFeedItems(allContent: AllContent): FeedItem[] {
           }]
         : [];
     });
+}
+
+function isLoadedContent(value: unknown): value is LoadedContent {
+  return typeof value === 'object' && value !== null && 'loadedVersions' in value && Array.isArray(value.loadedVersions);
+}
+
+function isBlogContent(value: unknown): value is BlogContent {
+  return typeof value === 'object' && value !== null && 'blogPosts' in value && Array.isArray(value.blogPosts);
 }
 
 function sortNewestFirst(items: FeedItem[]): FeedItem[] {

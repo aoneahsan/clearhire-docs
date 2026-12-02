@@ -12,6 +12,11 @@
   font-size: 0.9rem;
 }
 
+.count {
+  display: block;
+  margin-block: 1rem;
+}
+
 .searchLabel {
   display: block;
   font-weight: 600;

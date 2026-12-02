@@ -29,6 +29,13 @@ const count = (html: string, pattern: RegExp): number => html.match(pattern)?.le
 const ldBlocks = (html: string): string[] =>
   [...html.matchAll(/<script type="application\/ld\+json"[^>]*>([\s\S]*?)<\/script>/g)].map((m) => m[1] ?? '');
 
+type FaqPage = { '@type': 'FAQPage'; mainEntity: { name: string; acceptedAnswer: { text: string } }[] };
+
+function isFaqPage(value: unknown): value is FaqPage {
+  return typeof value === 'object' && value !== null && '@type' in value && value['@type'] === 'FAQPage' &&
+    'mainEntity' in value && Array.isArray(value.mainEntity);
+}
+
 const built = existsSync(join(BUILD, 'sitemap.xml'));
 
 describe('the docs config', () => {
@@ -85,8 +92,8 @@ describe('the built docs site, as a crawler reads it', () => {
   it('marks up the FAQ page with exactly the questions and answers it shows (SA-P30)', () => {
     const html = read('faq/index.html');
     const faq = ldBlocks(html)
-      .map((block) => JSON.parse(block) as { '@type'?: string; mainEntity?: { name: string; acceptedAnswer: { text: string } }[] })
-      .find((node) => node['@type'] === 'FAQPage');
+      .map((block): unknown => JSON.parse(block))
+      .find(isFaqPage);
     const shown = faqPairs(html);
     expect(shown.length).toBeGreaterThanOrEqual(10);
     expect(faq?.mainEntity?.map((q) => ({ name: q.name, text: q.acceptedAnswer.text }))).toStrictEqual(shown);

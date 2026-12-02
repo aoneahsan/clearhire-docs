@@ -1,6 +1,6 @@
 # AGENTS.md — clearhire-docs
 
-<!-- fleet:node-26-13-1 v1 --> Node 26.13.1 LTS (.nvmrc), packages latest — 2026-11-16
+<!-- fleet:node-26-14-0 v1 --> Node 26.14.0 (.nvmrc), packages latest — 2026-12-02
 
 Public Docusaurus documentation site for the **ClearHire** app.
 
@@ -19,15 +19,15 @@ Public Docusaurus documentation site for the **ClearHire** app.
 |---|---|
 | Repo | `github.com/aoneahsan/clearhire-docs` — **PUBLIC** |
 | Type | Docusaurus 3 documentation site (classic preset + Mermaid) |
-| Package manager | Yarn 4.18.1 only; never npm/pnpm for local work |
-| Node | 24.13.0 (`.nvmrc`; CI uses the same version) |
+| Package manager | Yarn 4.19.0 only; never npm/pnpm for local work |
+| Node | 26.14.0 (`.nvmrc`) |
 | Maker | the ClearHire team (OD-245/252 — no page names one maker; the team page keeps the fact line "Founder: Ahsan Mahmood", OD-256). Contact aoneahsan@gmail.com |
 | Live URL | https://clearhire-docs.aoneahsan.com — **GitHub Pages only**, served from the `gh-pages` branch: build locally, then publish `build/` there by hand (last publish `111c134`, 2026-11-20). No GitHub Actions workflow since 2026-10-31 (`3f3dc8a`). No Firebase target |
 | Documents | the ClearHire **rebuild** (`../clearhire/`, branch `main` since 2026-10-27 (OD-283), Supabase backend, live since 2026-09-02). ✅ **Factually aligned on 2026-09-05 (OD-187)** — Supabase not Firestore, the extension page an honest notice (OD-164), wave 8's real progression, announcements, a 2.0.0 changelog entry, the three plans named. ✅ **`intro.md`'s narrative shipped 2026-09-17** — story surface `docs-site-intro`, approved at GATE 4 (OD-217); change it through `../clearhire/docs/story/`, never here |
 | App URL | https://clearhire.aoneahsan.com |
 | Play Store | https://play.google.com/store/apps/details?id=com.aoneahsan.clearhire — the rebuild, 2.15.0, live on production since 2026-10-27 (owner-confirmed, OD-284) |
 | Dev port | 5962 (start) / 5963 (serve) |
-| Build gates | `yarn gates` = typecheck + production build (→ `./build`) |
+| Build gates | `yarn gates` = fresh strict typecheck + type-aware lint + production build + SEO contract |
 | Baseline | 24 published pages (+ `MANUAL-TASKS.md`, excluded); 0 pages name Firebase/Firestore as the backend; 0 pages claim there is no paid tier (a house rule — never write it). Since 2026-09-12 the build also emits `/feed.xml` from the pages' dates (`src/plugins/discoveryFeed.ts`) and serves an IndexNow key file from `static/` |
 
 ## 🔴 Verified product facts (2026-07-21) — do not regress these
@@ -56,7 +56,7 @@ Public Docusaurus documentation site for the **ClearHire** app.
 | Single source of truth | Every product fact comes from the ClearHire app code / README. Don't invent features or screens. |
 | SEO floor | Every page: unique title (50-60 chars) + description (140-160), definition-first intro, 3-6 H2 sections, FAQ on feature/guide pages, author credit on longer pages. |
 | One commit per batch | Docs enrichment is committed one batch at a time. |
-| No dev servers in agent runs | The agent runs `yarn build` / `yarn typecheck` only; the user runs `yarn start`. |
+| No persistent dev servers | Use the registered preview port only for a required render check, then stop it. |
 
 ## Hard checks before editing
 
@@ -68,8 +68,10 @@ Public Docusaurus documentation site for the **ClearHire** app.
 ## Verification
 
 ```bash
-yarn typecheck   # tsc --noEmit (exit 0)
-yarn build       # docusaurus build → ./build (exit 0)
+yarn typecheck:clean # fresh strict check (exit 0)
+yarn lint            # type-aware Oxlint, zero warnings (exit 0)
+yarn build           # Docusaurus → ./build (exit 0)
+yarn seo:contract    # built-route contract (exit 0)
 ```
 
 ## Search
@@ -106,6 +108,8 @@ Full rule + private/public protocol: `~/.claude/rules/project-config.md`.
 `Gitignore Last Verified: 2026-10-13` — generated `supabase/.temp/` CLI metadata is ignored and stays local; no CLI state is published.
 
 ## Last Updated
+
+2026-12-02 — Node 26.14.0, Yarn 4.19.0, latest compatible package graph, strict TypeScript 7, and type-aware Oxlint. Local gates now include eight built-site SEO checks.
 
 2026-11-22 — a blog that switches on with its first post (`blog/`, `src/data/blog.ts`): posts join `/feed`, `/feed.xml`, `/sitemap`, the search index and `sitemap.xml` (`/blog` dated by its newest post). The deploy lines now say what happens since the workflows went (2026-10-31): `build/` is published to `gh-pages` by hand.
 

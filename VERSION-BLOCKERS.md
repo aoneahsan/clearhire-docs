@@ -1,6 +1,6 @@
 # Version blockers
 
-**Reviewed:** 2026-11-16
+**Reviewed:** 2026-12-02
 
 ## TypeScript 7
 
@@ -9,10 +9,13 @@ the tools that hold the rest of the fleet on 6.0. The update scripts no longer r
 
 ## Dependency audit
 
-After the 2026-10-21 lockfile refresh, `yarn npm audit --recursive --all` reports 90 transitive findings: 5 critical, 39 high, 35 moderate, and 11 low. The affected package names are:
-
-`baseline-browser-mapping`, `body-parser`, `brace-expansion`, `braces`, `browserslist`, `colord`, `compression`, `dompurify`, `fast-uri`, `follow-redirects`, `http-cache-semantics`, `image-size`, `joi`, `js-yaml`, `katex`, `mermaid`, `nanoid`, `postcss`, `postcss-selector-parser`, `proxy-addr`, `qs`, `serialize-javascript`, `shell-quote`, `source-map-js`, `svgo`, `tar`, `tinypool`, `undici`, `uuid`, `webpack-dev-server`, and `whatwg-encoding`.
-
-The site already uses the latest direct dependency releases. These findings are build or documentation stack transitives without a supported direct upgrade in this repository. Recheck on every Docusaurus and local-search release; remove each record when the refreshed dependency tree clears it.
+After refreshing every compatible transitive resolution on 2026-12-02, `yarn npm audit --recursive --all`
+reports 29 advisory matches: 3 critical, 21 high, 4 moderate, 1 low. The remaining packages are
+`serialize-javascript`, `tar`, `tinypool`, `uuid`, `websocket-driver`, and `whatwg-encoding`.
+`tinypool` 1.1.1 comes from Docusaurus 3.10.2 (`^1.0.2`); its patched 2.2.0 is a new major.
+`websocket-driver` 0.7.5 comes through `sockjs` 0.3.24 (`^0.7.4`); its current line is 0.8.3.
+The other findings are likewise transitive. The site uses the latest direct stable releases and
+publishes static output, with no Docusaurus server exposed in production. Recheck on each Docusaurus,
+local-search, and lockfile update; remove this record when the dependency graph resolves patched versions.
 
 The install also reports peer notices inside the transitive Algolia autocomplete packages bundled by the local search stack. ClearHire does not configure Algolia. The production build completes with the supported local search configuration, so these remain upstream notices.
