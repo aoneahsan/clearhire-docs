@@ -4,9 +4,13 @@ import { themes as prismThemes } from 'prism-react-renderer';
 import type { Config } from '@docusaurus/types';
 import type * as Preset from '@docusaurus/preset-classic';
 import discoveryFeed from './src/plugins/discoveryFeed';
+import ecosystemPages from './src/plugins/ecosystemPages';
 import faqSchema from './src/plugins/faqSchema';
 import { BLOG_DESCRIPTION, BLOG_PATH, BLOG_TITLE } from './src/data/blog';
 import {APPS_LASTMOD, OTHER_PLATFORMS, platformHref} from './src/data/platforms';
+import ownerProfile from './src/data/owner-profile.json';
+import ecosystemCopy from './src/data/ecosystem-copy.en.json';
+import { ECOSYSTEM_LASTMOD } from './src/data/ecosystemMeta';
 
 // ---------------------------------------------------------------------------
 // ClearHire — Documentation site config
@@ -18,7 +22,18 @@ import {APPS_LASTMOD, OTHER_PLATFORMS, platformHref} from './src/data/platforms'
 const SITE_URL = 'https://clearhire-docs.aoneahsan.com';
 const APP_URL = platformHref('web');
 const ORG_ID = `${APP_URL}/#organization`;
+const PERSON_ID = `${ownerProfile.person.url}/#person`;
+const ZAIONS_ID = `${ownerProfile.organization.url}/#organization`;
 const PLAY_URL = platformHref('android');
+/* /ecosystem/ and /about-developer/ are pages of their own (AMENDMENT 54): dated by the day their words were written. The
+   22 /ecosystem/<id>/ pages name the app's page as canonical and stay out of this sitemap (ignorePatterns). */
+const STANDALONE = new Set([`${SITE_URL}/ecosystem/`, `${SITE_URL}/about-developer/`]);
+/* The credit every product's footer carries (fleet law 2026-11-25, AMENDMENT 54), in the app's vendored words. */
+const FOOTER_CREDIT = [
+  `<span>${ecosystemCopy.common.footer.credit.replace('{{year}}', String(new Date().getFullYear()))}</span>`,
+  `<a href="/about-developer/">${ecosystemCopy.common.footer.aboutDeveloper}</a>`,
+  `<a href="/ecosystem/">${ecosystemCopy.common.footer.moreFromZaions}</a>`,
+].join(' · ');
 
 /**
  * Whether blog/ holds a post yet. Until it does, the blog stays off: an empty blog page would sit in sitemap.xml with
@@ -87,7 +102,7 @@ const config: Config = {
         name: 'ClearHire Documentation',
         url: SITE_URL,
         description:
-          'Documentation for ClearHire — a resume builder and verified-employment job platform. Build CVs from a structured profile, request employment verification from past employers, search jobs, track applications, and write mutual reviews. Built by the ClearHire team.',
+          'Documentation for ClearHire, a resume builder and job board with employment history a company countersigns. Build resumes from one structured profile, ask past employers to countersign a role, search jobs, track applications, and write mutual reviews. Built by the ClearHire team.',
         inLanguage: 'en',
         publisher: { '@type': 'Organization', '@id': ORG_ID, name: 'ClearHire' },
       }),
@@ -105,9 +120,12 @@ const config: Config = {
         url: APP_URL,
         downloadUrl: PLAY_URL,
         sameAs: [APP_URL, PLAY_URL],
-        author: { '@type': 'Organization', '@id': ORG_ID, name: 'ClearHire' },
+        /* He made it; Zaions publishes it (`seo-aeo-standard`, owner entity). */
+        creator: { '@id': PERSON_ID },
+        author: { '@id': PERSON_ID },
+        publisher: { '@id': ZAIONS_ID },
         description:
-          'Resume builder and verified-employment job platform. Create professional CVs from one structured profile, request and grant employment verification, search jobs, track applications, and exchange mutual reviews between candidates and companies.',
+          'Resume builder and job board where a past employer can countersign a role. Create resumes from one structured profile, ask for and answer countersignatures, search jobs, track applications, and exchange mutual reviews between candidates and companies.',
       }),
     },
     {
@@ -120,18 +138,41 @@ const config: Config = {
         name: 'ClearHire',
         url: `${APP_URL}/`,
         email: 'aoneahsan@gmail.com',
-        founder: {
-          '@type': 'Person',
-          '@id': `${APP_URL}/#developer`,
-          name: 'Ahsan Mahmood',
-          alternateName: 'aoneahsan',
-          url: 'https://aoneahsan.com',
-          sameAs: [
-            'https://linkedin.com/in/aoneahsan',
-            'https://github.com/aoneahsan',
-            'https://www.npmjs.com/~aoneahsan',
-          ],
-        },
+        founder: { '@id': PERSON_ID },
+        parentOrganization: { '@id': ZAIONS_ID },
+      }),
+    },
+    /* 🔴 THE PERSON AND ZAIONS, EXACTLY AS THE RECORD STATES THEM (SA-P20, owner 2026-11-25). `src/data/owner-profile.json`
+       is the vendored copy of `projects-finalization-record/ecosystem/owner-profile.json`; the `@id`s live on his own
+       domains, so the docs, the app and every other product name one Person and one Zaions. */
+    {
+      tagName: 'script',
+      attributes: { type: 'application/ld+json' },
+      innerHTML: JSON.stringify({
+        '@context': 'https://schema.org',
+        '@type': 'Person',
+        '@id': PERSON_ID,
+        name: ownerProfile.person.name,
+        alternateName: ownerProfile.person.alternateName,
+        url: ownerProfile.person.url,
+        jobTitle: ownerProfile.person.jobTitle,
+        sameAs: ownerProfile.person.sameAs,
+        worksFor: { '@id': ZAIONS_ID },
+      }),
+    },
+    {
+      tagName: 'script',
+      attributes: { type: 'application/ld+json' },
+      innerHTML: JSON.stringify({
+        '@context': 'https://schema.org',
+        '@type': 'Organization',
+        '@id': ZAIONS_ID,
+        name: ownerProfile.organization.name,
+        alternateName: ownerProfile.organization.alternateName,
+        url: ownerProfile.organization.url,
+        logo: ownerProfile.organization.logo,
+        founder: { '@id': PERSON_ID },
+        sameAs: ownerProfile.organization.sameAs,
       }),
     },
   ],
@@ -243,7 +284,7 @@ const config: Config = {
           priority: null,
           // /search is a utility page with no indexable content of its own. The blog's tag, author, archive and later
           // list pages only repeat its posts; each post is listed once, by its own URL.
-          ignorePatterns: ['/search', '/blog/tags/**', '/blog/authors/**', '/blog/archive', '/blog/page/**'],
+          ignorePatterns: ['/search', '/blog/tags/**', '/blog/authors/**', '/blog/archive', '/blog/page/**', '/ecosystem/*/'],
           /* A lastmod on EVERY URL. The doc pages and blog posts carry their git date; the pages that list them
              (/, /sitemap, /feed) take the newest date of what they list, and /blog the newest of its posts. An
              undated URL fails the build, so commit a page or a post before building. */
@@ -265,12 +306,13 @@ const config: Config = {
                 !item.lastmod &&
                 !listing.has(item.url) &&
                 item.url !== `${SITE_URL}/apps/` &&
+                !STANDALONE.has(item.url) &&
                 !(item.url === blogUrl && newestPost !== null),
             );
             if (undated.length > 0) throw new Error(`sitemap: undated ${undated.map((i) => i.url).join(', ')}`);
             const lastmod: string = newest;
             const listedDate = (url: string): string =>
-              url === `${SITE_URL}/apps/` ? APPS_LASTMOD : url === blogUrl && newestPost !== null ? newestPost : lastmod;
+              url === `${SITE_URL}/apps/` ? APPS_LASTMOD : STANDALONE.has(url) ? ECOSYSTEM_LASTMOD : url === blogUrl && newestPost !== null ? newestPost : lastmod;
             return items.map((item) => (item.lastmod ? item : { ...item, lastmod: listedDate(item.url) }));
           },
         },
@@ -278,7 +320,7 @@ const config: Config = {
     ],
   ],
 
-  plugins: [discoveryFeed, faqSchema],
+  plugins: [discoveryFeed, faqSchema, ecosystemPages],
 
   themeConfig: {
     image: 'img/social-card.png',
@@ -288,12 +330,12 @@ const config: Config = {
         content:
           'Documentation for ClearHire: build resumes, get past roles countersigned, search jobs and track applications. Web and Android. By the ClearHire team.',
       },
+      /* ClearHire's own terms, then his list once (`seo-aeo-standard`); never visible copy. */
       {
         name: 'keywords',
-        content:
-          'clearhire, resume builder, cv builder, employment verification, verified employment, job search, applicant tracking, ats resume checker, cover letter generator, mutual reviews, job application tracker, career tools',
+        content: `clearhire, resume builder, countersigned employment history, employment verification, job search, career tools, ${ownerProfile.keywords}`,
       },
-      { name: 'author', content: 'The ClearHire team' },
+      { name: 'author', content: `${ownerProfile.person.name} (aoneahsan)` },
       {
         name: 'robots',
         content:
@@ -400,7 +442,7 @@ const config: Config = {
           ],
         },
       ],
-      copyright: `Copyright © ${new Date().getFullYear()} an independent developer, the ClearHire team. Built with Docusaurus.`,
+      copyright: FOOTER_CREDIT,
     },
     prism: {
       theme: prismThemes.github,

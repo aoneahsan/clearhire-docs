@@ -1,11 +1,11 @@
 ---
 id: reactive-resume
 title: "Moving from Reactive Resume to ClearHire: steps and dated facts"
-description: "Leaving Reactive Resume for ClearHire: its JSON export will not load here, so copy from the Word file. Keep your self-hosted copy if you run one. Facts checked 7 November 2026."
+description: "Leaving Reactive Resume for ClearHire: its JSON export will not load here, so copy from the Word file. Keep your self-hosted copy if you run one. Facts checked 1 December 2026."
 slug: /compare/reactive-resume
 sidebar_label: "Reactive Resume"
 last_update:
-  date: 2026-11-07
+  date: 2026-12-01
   author: ClearHire team
 ---
 
@@ -28,7 +28,7 @@ If you want the builder on your own machine and every byte under your control, R
 
 ## What Reactive Resume’s pages say
 
-Read on 7 November 2026, from its home page. It did not say whether its files carry any vendor line, or mention anyone confirming a role. Every row’s source is on <a href="https://rxresu.me" target="_blank" rel="noopener noreferrer nofollow">Reactive Resume’s site</a>.
+Read on 1 December 2026, from its home page. It did not say whether its files carry any vendor line, or mention anyone confirming a role. Every row’s source is on <a href="https://rxresu.me" target="_blank" rel="noopener noreferrer nofollow">Reactive Resume’s site</a>.
 
 | What | Reactive Resume | ClearHire | Reactive Resume’s page |
 | --- | --- | --- | --- |

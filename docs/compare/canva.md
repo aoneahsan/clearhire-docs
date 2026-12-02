@@ -1,11 +1,11 @@
 ---
 id: canva
 title: "Moving from Canva to ClearHire: steps and dated facts"
-description: "Leaving Canva for ClearHire with a resume: get the words out of the design’s text boxes, enter them once as a record, keep Canva for everything else you make. Facts checked 7 November 2026."
+description: "Leaving Canva for ClearHire with a resume: get the words out of the design’s text boxes, enter them once as a record, keep Canva for everything else you make. Facts checked 1 December 2026."
 slug: /compare/canva
 sidebar_label: "Canva"
 last_update:
-  date: 2026-11-07
+  date: 2026-12-01
   author: ClearHire team
 ---
 
@@ -27,7 +27,7 @@ ClearHire is not a canvas. You enter your roles as a record, a company countersi
 
 ## What Canva’s pages say
 
-Read on 7 November 2026, on the pricing page. It did not mention Word or data exports, whether free downloads carry Canva’s name, cover letters, an application tracker, or role confirmation. <a href="https://www.canva.com" target="_blank" rel="noopener noreferrer nofollow">Canva’s site</a> is one click away if you want to check us.
+Read on 1 December 2026, on the pricing page. It did not mention Word or data exports, whether free downloads carry Canva’s name, cover letters, an application tracker, or role confirmation. <a href="https://www.canva.com" target="_blank" rel="noopener noreferrer nofollow">Canva’s site</a> is one click away if you want to check us.
 
 | What | Canva | ClearHire | Canva’s page |
 | --- | --- | --- | --- |
@@ -36,9 +36,9 @@ Read on 7 November 2026, on the pricing page. It did not mention Word or data ex
 
 | Canva plan | Price | Note | Page |
 | --- | --- | --- | --- |
-| Free | $0 a year | US$0 /year for one person | <a href="https://www.canva.com/pricing/" target="_blank" rel="noopener noreferrer nofollow">canva.com/pricing</a> |
-| Pro | $144 a year | US$144 /year for one person | <a href="https://www.canva.com/pricing/" target="_blank" rel="noopener noreferrer nofollow">canva.com/pricing</a> |
-| Business | $250 a year | US$250 /year per person | <a href="https://www.canva.com/pricing/" target="_blank" rel="noopener noreferrer nofollow">canva.com/pricing</a> |
+| Free | $0 a month | US$0 /month for one person | <a href="https://www.canva.com/pricing/" target="_blank" rel="noopener noreferrer nofollow">canva.com/pricing</a> |
+| Pro | $18 a month | US$18 /month for one person, billed monthly; yearly billing saves from 16%. New monthly subscribers in some countries get 50% off the first 3 months | <a href="https://www.canva.com/pricing/" target="_blank" rel="noopener noreferrer nofollow">canva.com/pricing</a> |
+| Business | $25 per seat, per month | US$25 /month per person, billed monthly; the same 50% offer on the first 3 months | <a href="https://www.canva.com/pricing/" target="_blank" rel="noopener noreferrer nofollow">canva.com/pricing</a> |
 
 Our prices: [Paid plans](/features/paid-plans). Side by side: [ClearHire vs Canva](https://clearhire.aoneahsan.com/compare/canva).
 

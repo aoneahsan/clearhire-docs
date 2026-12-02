@@ -25,9 +25,7 @@ noticing.
 
 ClearHire shows first-party promotions for the developer's other apps and uses no third-party ad
 networks. A separate paid white-label licence exists for organizations that want their own branded
-deployment; it has no effect on the public app. Supporting the project at
-[aoneahsan.com/payment](https://aoneahsan.com/payment?project-id=clearhire&project-identifier=com.aoneahsan.clearhire)
-is optional and separate from any plan.
+deployment; it has no effect on the public app.
 
 ### Do I need an account to use it?
 Yes. Because ClearHire saves your profile, resumes, applications, and verification requests, you sign in so your data persists and syncs across devices. **Sign-in is Google-only** — there is no email-and-password registration. If you do not want to use a Google account, ClearHire is not usable today.

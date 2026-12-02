@@ -1,11 +1,11 @@
 ---
 id: truework
 title: "Truework and ClearHire: how they differ, where to start"
-description: "Truework sells employment and income checks to lenders; ClearHire keeps a record for the person. Nothing moves across. Where to start instead. Facts checked 7 November 2026."
+description: "Truework sells employment and income checks to lenders; ClearHire keeps a record for the person. Nothing moves across. Where to start instead. Facts checked 1 December 2026."
 slug: /compare/truework
 sidebar_label: "Truework"
 last_update:
-  date: 2026-11-07
+  date: 2026-12-01
   author: ClearHire team
 ---
 
@@ -24,7 +24,7 @@ A Truework verification is a report a lender ordered. It does not belong to the 
 
 ## What Truework’s page says
 
-Read on 7 November 2026, on the pricing page. It did not mention a free plan, whether past roles are covered, or company reviews. Every row’s source is on <a href="https://www.truework.com" target="_blank" rel="noopener noreferrer nofollow">Truework’s site</a>.
+Read on 1 December 2026, on the pricing page. It did not mention a free plan, whether past roles are covered, or company reviews. Every row’s source is on <a href="https://www.truework.com" target="_blank" rel="noopener noreferrer nofollow">Truework’s site</a>.
 
 | What | Truework | ClearHire | Truework’s page |
 | --- | --- | --- | --- |

@@ -1,11 +1,11 @@
 ---
 id: checkr
 title: "Checkr and ClearHire: how they differ, where to start"
-description: "Checkr runs background checks for employers after the offer; ClearHire keeps confirmed roles for the person before it. Nothing moves across. Where to start. Facts checked 7 November 2026."
+description: "Checkr runs background checks for employers after the offer; ClearHire keeps confirmed roles for the person before it. Nothing moves across. Where to start. Facts checked 1 December 2026."
 slug: /compare/checkr
 sidebar_label: "Checkr"
 last_update:
-  date: 2026-11-07
+  date: 2026-12-01
   author: ClearHire team
 ---
 
@@ -24,7 +24,7 @@ The employer orders a Checkr report; the candidate does not own it. Nothing from
 
 ## What Checkr’s page says
 
-Read on 7 November 2026, on the pricing page. It did not mention public company reviews. Check us against <a href="https://checkr.com" target="_blank" rel="noopener noreferrer nofollow">Checkr’s site</a>.
+Read on 1 December 2026, on the pricing page. It did not mention public company reviews. Check us against <a href="https://checkr.com" target="_blank" rel="noopener noreferrer nofollow">Checkr’s site</a>.
 
 | What | Checkr | ClearHire | Checkr’s page |
 | --- | --- | --- | --- |

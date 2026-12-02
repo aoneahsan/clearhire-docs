@@ -1,11 +1,11 @@
 ---
 id: enhancv
 title: "Moving from Enhancv to ClearHire: steps and dated facts"
-description: "Leaving Enhancv for ClearHire: the free plan lasts seven days and downloads PDF only, so copy the text first, then paste it in and get each role countersigned. Facts checked 7 November 2026."
+description: "Leaving Enhancv for ClearHire: the free plan lasts seven days and downloads PDF only, so copy the text first, then paste it in and get each role countersigned. Facts checked 1 December 2026."
 slug: /compare/enhancv
 sidebar_label: "Enhancv"
 last_update:
-  date: 2026-11-07
+  date: 2026-12-01
   author: ClearHire team
 ---
 
@@ -26,7 +26,7 @@ If you tailor for each application and want suggestions while you do it, Enhancv
 
 ## What Enhancv’s pages say
 
-Read on 7 November 2026. The pages did not mention data exports or anyone confirming a role. Every row’s source is on <a href="https://enhancv.com" target="_blank" rel="noopener noreferrer nofollow">Enhancv’s site</a>.
+Read on 1 December 2026. The pages did not mention data exports or anyone confirming a role. Every row’s source is on <a href="https://enhancv.com" target="_blank" rel="noopener noreferrer nofollow">Enhancv’s site</a>.
 
 | What | Enhancv | ClearHire | Enhancv’s page |
 | --- | --- | --- | --- |
@@ -41,6 +41,7 @@ Read on 7 November 2026. The pages did not mention data exports or anyone confir
 | Free Plan | $0 for 7 days | Valid for 7 days; Enhancv branding; maximum 12 section items | <a href="https://enhancv.com/pricing/" target="_blank" rel="noopener noreferrer nofollow">enhancv.com/pricing</a> |
 | Pro Quarterly | $69 per 3 months | $23/mo billed every 3 months; no branding | <a href="https://enhancv.com/pricing/" target="_blank" rel="noopener noreferrer nofollow">enhancv.com/pricing</a> |
 | Pro Monthly | No public price | Quote only: tab shown, amount not in the page text we could read | <a href="https://enhancv.com/pricing/" target="_blank" rel="noopener noreferrer nofollow">enhancv.com/pricing</a> |
+| Pro Semiannual | No public price | Quote only: tab shown, amount not in the page text we could read | <a href="https://enhancv.com/pricing/" target="_blank" rel="noopener noreferrer nofollow">enhancv.com/pricing</a> |
 
 Our prices: [Paid plans](/features/paid-plans). Side by side: [ClearHire vs Enhancv](https://clearhire.aoneahsan.com/compare/enhancv).
 

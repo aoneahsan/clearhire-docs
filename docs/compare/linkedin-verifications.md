@@ -1,11 +1,11 @@
 ---
 id: linkedin-verifications
 title: "Moving from LinkedIn workplace verification to ClearHire: steps and dated facts"
-description: "A LinkedIn workplace badge does not transfer. Ask the company again on ClearHire, starting with roles you have left, and print the answer on your resume. Facts checked 7 November 2026."
+description: "A LinkedIn workplace badge does not transfer. Ask the company again on ClearHire, starting with roles you have left, and print the answer on your resume. Facts checked 1 December 2026."
 slug: /compare/linkedin-verifications
 sidebar_label: "LinkedIn workplace verification"
 last_update:
-  date: 2026-11-07
+  date: 2026-12-01
   author: ClearHire team
 ---
 
@@ -28,7 +28,7 @@ The badge stays on LinkedIn. Nothing about it carries over, so each role is aske
 
 ## What LinkedIn’s help page says
 
-Read on 7 November 2026. The help article did not say whether past employers are covered, and did not mention PDF downloads, public company reviews, or companies writing about people. <a href="https://www.linkedin.com/help/linkedin/answer/a1359065" target="_blank" rel="noopener noreferrer nofollow">LinkedIn workplace verification’s site</a> is one click away if you want to check us.
+Read on 1 December 2026. The help article did not say whether past employers are covered, and did not mention PDF downloads, public company reviews, or companies writing about people. <a href="https://www.linkedin.com/help/linkedin/answer/a1359065" target="_blank" rel="noopener noreferrer nofollow">LinkedIn workplace verification’s site</a> is one click away if you want to check us.
 
 | What | LinkedIn workplace verification | ClearHire | LinkedIn workplace verification’s page |
 | --- | --- | --- | --- |

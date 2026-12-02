@@ -1,17 +1,17 @@
 ---
 id: kickresume
 title: "Moving from Kickresume to ClearHire: steps and dated facts"
-description: "Leaving Kickresume for ClearHire: bring the resume text and cover letters, rebuild the website’s links as a portfolio, and get each role countersigned. Facts checked 7 November 2026."
+description: "Leaving Kickresume for ClearHire: bring the resume text and cover letters, rebuild the website’s links as a portfolio, and get each role countersigned. Facts checked 1 December 2026."
 slug: /compare/kickresume
 sidebar_label: "Kickresume"
 last_update:
-  date: 2026-11-07
+  date: 2026-12-01
   author: ClearHire team
 ---
 
 # Moving from Kickresume to ClearHire
 
-Kickresume gives you a resume, matching cover letters and a personal website template, with four templates of each kind free and unlimited downloads. The yearly plan works out at $4.50 a month. If a small personal site next to the resume is what you are after, cheaply, that is Kickresume’s offer.
+Kickresume gives you a resume, matching cover letters and a personal website template. Four resume templates are free, and downloads are free while you keep to the free options. The yearly plan works out at $8 a month, and on 1 December 2026 a limited-time 57% offer took the first year to $41.28. If a small personal site next to the resume is what you are after, that is Kickresume’s offer.
 
 ClearHire names its file formats on the page, runs a job board with a filter for companies that confirm employment, and puts countersigned roles on the resume. Its portfolio holds items, links and video, but it is not a website template.
 
@@ -27,7 +27,7 @@ ClearHire names its file formats on the page, runs a job board with a filter for
 
 ## What Kickresume’s pages say
 
-Read on 7 November 2026. The pricing page did not name download formats, did not say whether free files carry Kickresume’s name, and did not mention data exports or role confirmation. Check us against <a href="https://www.kickresume.com" target="_blank" rel="noopener noreferrer nofollow">Kickresume’s site</a>.
+Read on 1 December 2026. The pricing page did not name download formats, did not say whether free files carry Kickresume’s name, and did not mention data exports or role confirmation. Check us against <a href="https://www.kickresume.com" target="_blank" rel="noopener noreferrer nofollow">Kickresume’s site</a>.
 
 | What | Kickresume | ClearHire | Kickresume’s page |
 | --- | --- | --- | --- |
@@ -37,10 +37,10 @@ Read on 7 November 2026. The pricing page did not name download formats, did not
 
 | Kickresume plan | Price | Note | Page |
 | --- | --- | --- | --- |
-| Free | $0 a month | 4 basic resume templates, 4 matching cover letter templates, 1 basic website template, unlimited downloads | <a href="https://www.kickresume.com/en/pricing/" target="_blank" rel="noopener noreferrer nofollow">kickresume.com/en/pricing</a> |
-| Yearly | $54 a year | $4.50 / month | <a href="https://www.kickresume.com/en/pricing/" target="_blank" rel="noopener noreferrer nofollow">kickresume.com/en/pricing</a> |
-| Quarterly | $27 per 3 months | $9 / month | <a href="https://www.kickresume.com/en/pricing/" target="_blank" rel="noopener noreferrer nofollow">kickresume.com/en/pricing</a> |
-| Monthly | $19 a month | — | <a href="https://www.kickresume.com/en/pricing/" target="_blank" rel="noopener noreferrer nofollow">kickresume.com/en/pricing</a> |
+| Free | $0 a month | 4 free resume templates; free downloads as long as you stick to free customization options | <a href="https://www.kickresume.com/en/pricing/" target="_blank" rel="noopener noreferrer nofollow">kickresume.com/en/pricing</a> |
+| Yearly | $8 a month | Billed yearly. A limited-time 57% offer on 1 December 2026: $41.28 for the first 12 months | <a href="https://www.kickresume.com/en/pricing/" target="_blank" rel="noopener noreferrer nofollow">kickresume.com/en/pricing</a> |
+| Quarterly | $18 a month | Billed every 3 months. The same offer: $23.22 for the first 3 months | <a href="https://www.kickresume.com/en/pricing/" target="_blank" rel="noopener noreferrer nofollow">kickresume.com/en/pricing</a> |
+| Monthly | $24 a month | The same offer: $10.32 for the first month | <a href="https://www.kickresume.com/en/pricing/" target="_blank" rel="noopener noreferrer nofollow">kickresume.com/en/pricing</a> |
 
 For our side, see [Paid plans](/features/paid-plans). The full case: [ClearHire vs Kickresume](https://clearhire.aoneahsan.com/compare/kickresume).
 

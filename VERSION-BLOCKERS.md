@@ -2,6 +2,13 @@
 
 **Reviewed:** 2026-12-02
 
+## SWC native cache on windows-p52
+
+`@swc/html` 1.16 (Docusaurus Faster) refuses its native cache when another account can write to the user profile, and
+the Codex sandbox gives one that right on this PC. The build needs the user variable
+`SWC_NATIVE_BINDING_CACHE=C:\swc-native-cache`, a folder only this account can change (set 2026-12-02). Full entry and
+recheck: the fleet ledger `rules-detail/package-version-known-issues.md`.
+
 ## TypeScript 7
 
 Adopted (`~7.0.2`). `yarn typecheck` passes on it, and the site has neither `typescript-eslint` nor the Capacitor CLI,

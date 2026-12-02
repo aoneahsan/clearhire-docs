@@ -1,11 +1,11 @@
 ---
 id: resume-genius
 title: "Moving from Resume Genius to ClearHire: steps and dated facts"
-description: "Leaving Resume Genius for ClearHire: the free resume download is TXT, the free cover letter comes as Word. Bring both across and get each role countersigned. Facts checked 7 November 2026."
+description: "Leaving Resume Genius for ClearHire: the free resume download is TXT, the free cover letter comes as Word. Bring both across and get each role countersigned. Facts checked 1 December 2026."
 slug: /compare/resume-genius
 sidebar_label: "Resume Genius"
 last_update:
-  date: 2026-11-07
+  date: 2026-12-01
   author: ClearHire team
 ---
 
@@ -27,7 +27,7 @@ If you like to start from a filled-in example, Resume Genius gives you plenty. C
 
 ## What Resume Genius’s pages say
 
-Read on 7 November 2026. The pricing page did not mention data exports, whether free files carry Resume Genius’s name, or role confirmation. Check any row yourself on <a href="https://resumegenius.com" target="_blank" rel="noopener noreferrer nofollow">Resume Genius’s site</a>.
+Read on 1 December 2026. The pricing page did not mention data exports, whether free files carry Resume Genius’s name, or role confirmation. Check any row yourself on <a href="https://resumegenius.com" target="_blank" rel="noopener noreferrer nofollow">Resume Genius’s site</a>.
 
 | What | Resume Genius | ClearHire | Resume Genius’s page |
 | --- | --- | --- | --- |

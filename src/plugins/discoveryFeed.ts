@@ -6,11 +6,15 @@ import type { BlogContent } from '@docusaurus/plugin-content-blog';
 import type { LoadedContent } from '@docusaurus/plugin-content-docs';
 import type { AllContent, LoadContext, Plugin } from '@docusaurus/types';
 
+import ecosystemCopy from '../data/ecosystem-copy.en.json';
+import { ECOSYSTEM_LASTMOD } from '../data/ecosystemMeta';
+import { APPS_LASTMOD, APPS_PAGE } from '../data/platforms';
+
 /**
  * Docusaurus writes every route module's path into the client bundle, so the absolute path createData returns
  * would publish this machine's folders and give each machine different chunk names. addRoute gets the alias.
  */
-function generatedModule(generatedFilesDir: string, file: string): string {
+export function generatedModule(generatedFilesDir: string, file: string): string {
   return `@generated/${relative(generatedFilesDir, file).split(sep).join('/')}`;
 }
 
@@ -39,10 +43,34 @@ type FeedItem = {
 /** What the `/sitemap` and `/feed` pages receive as their `data` module. */
 export type DiscoveryPageData = {
   items: Array<Omit<FeedItem, 'updatedAt'> & { updatedAt: string }>;
+  /** Pages outside the docs and the blog — `/apps/`, `/ecosystem/`, `/about-developer/`. `/sitemap` lists them; the feed
+      never does, because they are not updates. */
+  pages: Array<Omit<FeedItem, 'updatedAt'> & { updatedAt: string }>;
   newest: string;
   /** How many of the items are blog posts: none until the first post is published. */
   posts: number;
 };
+
+/** The standalone pages `/sitemap` lists, each with the date its words last changed. */
+const AROUND: DiscoveryPageData['pages'] = [
+  { title: APPS_PAGE.title, description: APPS_PAGE.description, permalink: '/apps/', updatedAt: APPS_LASTMOD, group: 'around', tags: [] },
+  {
+    title: ecosystemCopy.ecosystem.page.title,
+    description: ecosystemCopy.ecosystem.page.metaDescription,
+    permalink: '/ecosystem/',
+    updatedAt: ECOSYSTEM_LASTMOD,
+    group: 'around',
+    tags: [],
+  },
+  {
+    title: ecosystemCopy.common.footer.aboutDeveloper,
+    description: ecosystemCopy.ecosystem.developer.metaDescription,
+    permalink: '/about-developer/',
+    updatedAt: ECOSYSTEM_LASTMOD,
+    group: 'around',
+    tags: [],
+  },
+];
 
 export default function discoveryFeed({ generatedFilesDir, siteDir }: LoadContext): Plugin {
   let items: FeedItem[] = [];
@@ -59,6 +87,7 @@ export default function discoveryFeed({ generatedFilesDir, siteDir }: LoadContex
          /sitemap and /feed as pages, prerendered so the whole list reads with no script. */
       const pageData: DiscoveryPageData = {
         items: items.map((item) => ({ ...item, updatedAt: item.updatedAt.toISOString() })),
+        pages: AROUND,
         newest: items[0].updatedAt.toISOString(),
         posts: posts.length,
       };

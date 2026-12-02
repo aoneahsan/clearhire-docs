@@ -1,11 +1,11 @@
 ---
 id: remote-ok
 title: "Moving from Remote OK to ClearHire: steps and dated facts"
-description: "Using ClearHire beside Remote OK: its Verified tag means an email domain matched; ours means a named person answers employment claims. Facts checked 7 November 2026."
+description: "Using ClearHire beside Remote OK: its Verified tag means an email domain matched; ours means a named person answers employment claims. Facts checked 1 December 2026."
 slug: /compare/remote-ok
 sidebar_label: "Remote OK"
 last_update:
-  date: 2026-11-07
+  date: 2026-12-01
   author: ClearHire team
 ---
 
@@ -29,7 +29,7 @@ ClearHire’s employer mark is a different promise: a named person at the compan
 
 ## What Remote OK’s page says
 
-Read on 7 November 2026, on the hire-remotely page. It did not mention role confirmation. Check us against <a href="https://remoteok.com" target="_blank" rel="noopener noreferrer nofollow">Remote OK’s site</a>.
+Read on 1 December 2026, on the hire-remotely page. It did not mention role confirmation. Check us against <a href="https://remoteok.com" target="_blank" rel="noopener noreferrer nofollow">Remote OK’s site</a>.
 
 | What | Remote OK | ClearHire | Remote OK’s page |
 | --- | --- | --- | --- |

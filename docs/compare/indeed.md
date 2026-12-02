@@ -1,17 +1,17 @@
 ---
 id: indeed
 title: "Moving from Indeed to ClearHire: steps and dated facts"
-description: "Using ClearHire beside Indeed: employers post the role again here, job seekers bring their applications into one tracker and filter for companies that answer claims. Facts checked 7 November 2026."
+description: "Using ClearHire beside Indeed: employers post the role again here, job seekers bring their applications into one tracker and filter for companies that answer claims. Facts checked 1 December 2026."
 slug: /compare/indeed
 sidebar_label: "Indeed"
 last_update:
-  date: 2026-11-07
+  date: 2026-12-01
   author: ClearHire team
 ---
 
 # Moving from Indeed to ClearHire
 
-Indeed is about reach. An employer starts with a free post and can sponsor it on a daily or monthly budget, paying when candidates engage. Nobody needs to leave Indeed for ClearHire, and this page does not pretend otherwise.
+Indeed is about reach. An employer can post up to three jobs a month free, each live for up to 30 days, and pay to sponsor a job on a budget Indeed recommends from the title and location. Nobody needs to leave Indeed for ClearHire, and this page does not pretend otherwise.
 
 What ClearHire adds is narrower: a job-board filter that shows only companies that answer employment claims, and applicants whose past roles a company has countersigned.
 
@@ -31,16 +31,16 @@ What ClearHire adds is narrower: a job-board filter that shows only companies th
 
 ## What Indeed’s pages say
 
-Read on 7 November 2026, on the hiring pricing page. It said nothing about a filter for verified employers, role confirmation, or company reviews, so those rows are left out. Check any row yourself on <a href="https://www.indeed.com" target="_blank" rel="noopener noreferrer nofollow">Indeed’s site</a>.
+Read on 1 December 2026, on Indeed’s employer FAQ, because its hiring pricing page blocks automated reads. It said nothing about a filter for verified employers, role confirmation, or company reviews, so those rows are left out. Check any row yourself on <a href="https://www.indeed.com" target="_blank" rel="noopener noreferrer nofollow">Indeed’s site</a>.
 
 | What | Indeed | ClearHire | Indeed’s page |
 | --- | --- | --- | --- |
-| Companies post jobs and people apply | Yes | Yes | <a href="https://www.indeed.com/hire/pricing" target="_blank" rel="noopener noreferrer nofollow">indeed.com/hire/pricing</a> |
+| Companies post jobs and people apply | Yes | Yes | <a href="https://www.indeed.com/hire/resources/howtohub/faq" target="_blank" rel="noopener noreferrer nofollow">indeed.com/hire/…/faq</a> |
 
 | Indeed plan | Price | Note | Page |
 | --- | --- | --- | --- |
-| Free job post | $0 per post | Account registration is free | <a href="https://www.indeed.com/hire/pricing" target="_blank" rel="noopener noreferrer nofollow">indeed.com/hire/pricing</a> |
-| Sponsored job | No public price | Quote only: you set a daily or monthly budget and pay when candidates engage | <a href="https://www.indeed.com/hire/pricing" target="_blank" rel="noopener noreferrer nofollow">indeed.com/hire/pricing</a> |
+| Free job post | $0 per post | Up to three free jobs a calendar month, each live for up to 30 days (posted directly on Indeed in the US, Canada, Great Britain, Germany and the Netherlands) | <a href="https://www.indeed.com/hire/resources/howtohub/faq" target="_blank" rel="noopener noreferrer nofollow">indeed.com/hire/…/faq</a> |
+| Sponsored job | No public price | Quote only: a paid listing; Indeed recommends a budget from the job title and location, and reports cost per click | <a href="https://www.indeed.com/hire/resources/howtohub/faq" target="_blank" rel="noopener noreferrer nofollow">indeed.com/hire/…/faq</a> |
 
 Our plans are on [Paid plans](/features/paid-plans), and [ClearHire vs Indeed](https://clearhire.aoneahsan.com/compare/indeed) has the side-by-side.
 

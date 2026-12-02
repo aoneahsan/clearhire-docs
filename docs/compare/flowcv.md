@@ -1,11 +1,11 @@
 ---
 id: flowcv
 title: "Moving from FlowCV to ClearHire: steps and dated facts"
-description: "Leaving FlowCV for ClearHire: your free PDF comes out clean; ours carries one line on Free. How to bring the resume, letter and tracked jobs across. Facts checked 7 November 2026."
+description: "Leaving FlowCV for ClearHire: your free PDF comes out clean; ours carries one line on Free. How to bring the resume, letter and tracked jobs across. Facts checked 1 December 2026."
 slug: /compare/flowcv
 sidebar_label: "FlowCV"
 last_update:
-  date: 2026-11-07
+  date: 2026-12-01
   author: ClearHire team
 ---
 
@@ -27,7 +27,7 @@ If one clean resume is exactly what you need, FlowCV is hard to beat, and on tha
 
 ## What FlowCV’s pages say
 
-Read on 7 November 2026. Their pricing page did not mention Word downloads, data exports or role confirmation. Check any row yourself on <a href="https://flowcv.com" target="_blank" rel="noopener noreferrer nofollow">FlowCV’s site</a>.
+Read on 1 December 2026. Their pricing page did not mention Word downloads, data exports or role confirmation. Check any row yourself on <a href="https://flowcv.com" target="_blank" rel="noopener noreferrer nofollow">FlowCV’s site</a>.
 
 | What | FlowCV | ClearHire | FlowCV’s page |
 | --- | --- | --- | --- |

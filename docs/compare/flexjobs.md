@@ -1,11 +1,11 @@
 ---
 id: flexjobs
 title: "Moving from FlexJobs to ClearHire: steps and dated facts"
-description: "Leaving FlexJobs for ClearHire as a job seeker: a free board where the employer mark means a company answers claims, not that a listing passed a screen. Facts checked 7 November 2026."
+description: "Leaving FlexJobs for ClearHire as a job seeker: a free board where the employer mark means a company answers claims, not that a listing passed a screen. Facts checked 1 December 2026."
 slug: /compare/flexjobs
 sidebar_label: "FlexJobs"
 last_update:
-  date: 2026-11-07
+  date: 2026-12-01
   author: ClearHire team
 ---
 
@@ -30,7 +30,7 @@ ClearHire’s board is free to job seekers. Its employer mark means something di
 
 ## What FlexJobs’s pages say
 
-Read on 7 November 2026. The pricing page did not mention role confirmation. Its “screen and verify every single job” is about listings, which is why the filter row says Partly. Check us against <a href="https://www.flexjobs.com" target="_blank" rel="noopener noreferrer nofollow">FlexJobs’s site</a>.
+Read on 1 December 2026. The pricing page did not mention role confirmation. Its “screen and verify every single job” is about listings, which is why the filter row says Partly. Check us against <a href="https://www.flexjobs.com" target="_blank" rel="noopener noreferrer nofollow">FlexJobs’s site</a>.
 
 | What | FlexJobs | ClearHire | FlexJobs’s page |
 | --- | --- | --- | --- |

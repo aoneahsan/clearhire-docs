@@ -1,11 +1,11 @@
 ---
 id: glassdoor-jobs
 title: "Moving from Glassdoor for Employers to ClearHire: steps and dated facts"
-description: "Using ClearHire beside Glassdoor for Employers: keep answering reviews where candidates read them; post here with a published price and a mark that means you answer claims. Facts checked 7 November 2026."
+description: "Using ClearHire beside Glassdoor for Employers: keep answering reviews where candidates read them; post here with a published price and a mark that means you answer claims. Facts checked 1 December 2026."
 slug: /compare/glassdoor-jobs
 sidebar_label: "Glassdoor for Employers"
 last_update:
-  date: 2026-11-07
+  date: 2026-12-01
   author: ClearHire team
 ---
 
@@ -31,7 +31,7 @@ ClearHire publishes its price. Its company page carries a mark that means you an
 
 ## What Glassdoor’s employer page says
 
-Read on 7 November 2026. Neither a verified-employer filter nor role confirmation came up. <a href="https://www.glassdoor.com/employers/" target="_blank" rel="noopener noreferrer nofollow">Glassdoor for Employers’s site</a> is one click away if you want to check us.
+Read on 1 December 2026. Neither a verified-employer filter nor role confirmation came up. <a href="https://www.glassdoor.com/employers/" target="_blank" rel="noopener noreferrer nofollow">Glassdoor for Employers’s site</a> is one click away if you want to check us.
 
 | What | Glassdoor for Employers | ClearHire | Glassdoor for Employers’s page |
 | --- | --- | --- | --- |

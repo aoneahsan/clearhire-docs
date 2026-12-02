@@ -3,6 +3,19 @@
 Newest entry first. One section per issue. `live-verified` is ours; `indexed` belongs to Google. This folder is
 excluded from the published site (`docusaurus.config.ts:202`).
 
+## SA-P22 — More from Zaions, `/ecosystem/`, `/about-developer/`, footer credit · 2026-12-02 · commit `c85a23a` (gh-pages `f50cdef`)
+
+Status: live-verified, google-pending. Published 2026-12-02: live `assets/js/main.6d705077.js` = local build (SHA-256
+`71d93cc4…` both). Rendered live at 1440 and in the 390 app view on `/`, `/ecosystem/` (grid and table),
+`/ecosystem/trizlink/`, `/about-developer/`, `/sitemap/`: zero console errors, no sideways scroll. The band above the
+footer advances every 10 s, holds on hover and Pause, and never moves under reduced motion. IndexNow 200 for 85 URLs.
+
+| SA | What was wrong | Root fix | Contract test | Live proof |
+|---|---|---|---|---|
+| SA-P22 | no footer credit, no `/ecosystem/`, no `/about-developer/` (404) | `src/theme/Footer/index.tsx` (band), `src/pages/ecosystem.tsx`, `src/pages/about-developer.tsx`, `src/plugins/ecosystemPages.ts` (22 product pages), `docusaurus.config.ts` `FOOTER_CREDIT` | `buildContract.test.ts` "submits /ecosystem/ and /about-developer/…" | both pages 200, self-canonical, in `sitemap.xml` (2026-12-02) and on `/sitemap` |
+| duplicates | the 22 product pages repeat the app's words | each names `clearhire.aoneahsan.com/ecosystem/<id>` as canonical and stays out of `sitemap.xml` (the ZTools docs precedent) | same test: one canonical per product page | `/ecosystem/trizlink/` → canonical `https://clearhire.aoneahsan.com/ecosystem/trizlink` |
+| link law | our own links went out as `noopener noreferrer` (Docusaurus default) | `src/components/ecosystem/parts.tsx` `OwnLink`: `rel="noopener"` only | — | Visit links carry `rel=noopener` |
+
 ## clearhire-docs#1 — [SEO][URGENT][PENDING] URL-level indexing + AEO fix list · 2026-11-27 · commit `31aab6b` (gh-pages `a9edfbe`)
 
 Status: partly done — fixed boxes live-verified, google-pending; docs-home copy Pending (below).

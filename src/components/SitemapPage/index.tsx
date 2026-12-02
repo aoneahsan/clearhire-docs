@@ -12,6 +12,8 @@ const GROUPS: ReadonlyArray<{ id: string; label: string; icon: string }> = [
   { id: 'getting-started', label: 'Getting Started', icon: 'M5 15V5l10 5z' },
   { id: 'features', label: 'Features', icon: 'M3 3h6v6H3zM11 3h6v6h-6zM3 11h6v6H3zM11 11h6v6h-6z' },
   { id: 'guides', label: 'Guides', icon: 'M5 2.5h7l3 3v12H5zM12 2.5v3h3' },
+  // The pages outside the docs: where to get ClearHire, the other Zaions products, and who builds it.
+  { id: 'around', label: 'Around ClearHire', icon: 'M10 2.5a7.5 7.5 0 1 0 0 15 7.5 7.5 0 0 0 0-15zM2.5 10h15M10 2.5c2 2.2 3 4.7 3 7.5s-1 5.3-3 7.5c-2-2.2-3-4.7-3-7.5s1-5.3 3-7.5z' },
   // Posts follow the docs. Like every group, it shows only when it has a card, so not before the first post.
   { id: 'blog', label: 'Blog', icon: 'M4 16l1-4 8-8 3 3-8 8zM11 6l3 3' },
 ];
@@ -87,9 +89,10 @@ export default function SitemapPage({ data }: { data: DiscoveryPageData }): Reac
     history.replace({ search: search === '' ? '' : `?${search}` });
   };
 
+  const all = useMemo(() => [...data.items, ...data.pages], [data.items, data.pages]);
   const visible = useMemo(
-    () => data.items.filter((item) => query === '' || matches(`${item.title} ${item.description} ${item.tags.join(' ')}`, query)),
-    [data.items, query],
+    () => all.filter((item) => query === '' || matches(`${item.title} ${item.description} ${item.tags.join(' ')}`, query)),
+    [all, query],
   );
 
   return (
@@ -118,7 +121,7 @@ export default function SitemapPage({ data }: { data: DiscoveryPageData }): Reac
           placeholder="resume, export, verification…"
         />
         <output className={styles.count} htmlFor="sitemap-search">
-          {visible.length} of {data.items.length} pages
+          {visible.length} of {all.length} pages
         </output>
 
         {GROUPS.map((group) => {

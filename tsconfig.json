@@ -15,6 +15,7 @@
     "sourceMap": false,
     "declarationMap": false,
     "inlineSourceMap": false,
+    "resolveJsonModule": true,
     "paths": {
       "@site/*": [
         "./*"
