@@ -9,6 +9,11 @@
 - [ClearHire web app](https://clearhire.aoneahsan.com)
 - [Google Play](https://play.google.com/store/apps/details?id=com.aoneahsan.clearhire)
 
+## Who builds it
+
+- [About the developer](https://clearhire-docs.aoneahsan.com/about-developer/): Ahsan Mahmood (aoneahsan) builds ClearHire with the Zaions team: what it is meant to become, what has shipped, and the dated record of how it got here.
+- [Products from Zaions](https://clearhire-docs.aoneahsan.com/ecosystem/): every other product Ahsan Mahmood and the Zaions team build, each with what it could do for someone keeping a career record on ClearHire, and a link to its own site.
+
 ## About
 
 ClearHire's differentiator is verified employment: a former or current employer confirms a role, and once confirmed both sides can leave reviews tied to that real working relationship. Either side can start a request. You claim a role and the company gets 7 days; a company asks and you get 3. Every feature is in Free, employment verification included. Anything paid is bought on the web; the Android app shows which plan you are on and never sells one. The app shows only first-party promotions for the developer's other apps (no third-party ad networks). A separate paid white-label licence exists for organisations wanting their own branded deployment; it does not affect the public app. Built with React + Capacitor on top of Supabase (Postgres with row-level security); client-side processing keeps document generation and most tools running in the browser.
