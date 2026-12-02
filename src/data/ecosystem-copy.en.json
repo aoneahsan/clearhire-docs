@@ -1,0 +1,733 @@
+{
+  "_source": "Vendored from the ClearHire app (aoneahsan/clearhire main 441afa3a): src/core/i18n/locales/en/common.json (ecosystem, footer.credit, footer.aboutDeveloper, footer.moreFromZaions, link.newTab) and src/core/i18n/locales/en/ecosystem.json. The words are approved in the click dummy (AMENDMENT 54, OD-307); change them in the app first, then re-vendor.",
+  "common": {
+    "ecosystem": {
+      "band": {
+        "eyebrow": "Zaions",
+        "title": "More from Zaions",
+        "lead": "The same team builds {{count}} other products. Each line says what one could do for someone who keeps a career record here.",
+        "previous": "Previous product",
+        "next": "Next product",
+        "pause": "Pause the slides",
+        "play": "Play the slides",
+        "position": "{{current}} of {{total}}",
+        "seeAll": "See all products from Zaions"
+      },
+      "visit": "Visit {{name}}",
+      "details": "Details",
+      "platforms": {
+        "web": "Web",
+        "android": "Android",
+        "chrome": "Chrome",
+        "npm": "npm",
+        "desktop": "Desktop"
+      },
+      "products": {
+        "achat": {
+          "category": "Messaging",
+          "card": "Talk to a referee without giving out your number: people find you by username, invite link or QR code."
+        },
+        "callvault": {
+          "category": "Call recording",
+          "card": "Phone screens leave no notes behind. CallVault records Android calls and keeps them on the phone unless you turn backup on."
+        },
+        "capacitor-auth-manager": {
+          "category": "npm package",
+          "card": "ClearHire’s own Google sign-in on Android runs on it: one sign-in call for web and Android, with no Firebase dependency."
+        },
+        "eatthis": {
+          "category": "Food and nutrients",
+          "card": "Long interview days need fuel: Eat This finds food by nutrient, by how you feel or by time of day."
+        },
+        "empora": {
+          "category": "WooCommerce plugin",
+          "card": "If your company sells on WooCommerce, Empora gathers the store modules you switch on into one WordPress plugin."
+        },
+        "habitforge": {
+          "category": "Habits",
+          "card": "A job search is a daily habit. HabitForge draws it as a rope that thickens with each check-in and frays where you stopped."
+        },
+        "labflow": {
+          "category": "Lab management",
+          "card": "For readers who work in diagnostic labs: LabFlow runs a lab from order and sample to a validated, released result."
+        },
+        "lifewell": {
+          "category": "Health records",
+          "card": "Job hunts are long. LifeWell keeps sleep, water, meds and vitals in one place on the web and Android."
+        },
+        "linux-cleanup": {
+          "category": "Linux cleanup",
+          "card": "A developer’s laptop fills up: linux-cleanup lists every cache path it would remove and runs a dry run before anything goes."
+        },
+        "macleanup": {
+          "category": "macOS cleanup",
+          "card": "The same caution on a Mac: macleanup refuses personal folders outright and runs a real dry run first."
+        },
+        "native-update": {
+          "category": "App updates",
+          "card": "When ClearHire’s Android app gets a fix without a store wait, Native Update is what delivers it, over the air."
+        },
+        "netcage": {
+          "category": "Android network rules",
+          "card": "Keep one distracting app offline while you prepare: NetCage refuses Wi-Fi or mobile data per app, on the days and times you choose."
+        },
+        "pregnancypal": {
+          "category": "Pregnancy",
+          "card": "Planning leave around a pregnancy: PregnancyPal follows it week by week and exports a PDF a doctor can read."
+        },
+        "rentparty": {
+          "category": "Board game",
+          "card": "A game for a break that can stop mid-round: RentParty pauses, keeps every deed in place, and plays on one phone passed around."
+        },
+        "smsapp": {
+          "category": "Bulk SMS",
+          "card": "Moving forty interviews at once: SMS App sends single, batch and scheduled texts from your own Android phone."
+        },
+        "strata-storage": {
+          "category": "npm package",
+          "card": "What ClearHire remembers on your device, from theme to drafts, passes through Strata Storage: one storage API over web and native."
+        },
+        "tilawah": {
+          "category": "Quran lessons",
+          "card": "Learning outside working hours: Tilawah’s recorded Tajweed and Tafseer lessons go at your pace, with live one-on-one sessions in your local time."
+        },
+        "trizlink": {
+          "category": "Short links",
+          "card": "One short link for the top of your resume: Trizlink makes branded short links and link-in-bio pages, and counts the clicks."
+        },
+        "video-controls-plus": {
+          "category": "Browser extension",
+          "card": "Interview advice runs long on video: Video Controls Plus plays any HTML5 video from 0.1× to 16×, loops a section and takes timestamped notes."
+        },
+        "waylock": {
+          "category": "Route planning",
+          "card": "Three interviews across town in a day: Waylock holds the stops you choose in place and orders the rest around them on Google Maps."
+        },
+        "windowsweep": {
+          "category": "Windows cleanup",
+          "card": "On Windows, windowsweep names every path before it touches one and lets you choose personal files row by row."
+        },
+        "ztools": {
+          "category": "Browser tools",
+          "card": "Formatting a JSON export or converting a date: ZTools runs formatters and converters in your browser, and nothing is uploaded."
+        }
+      }
+    },
+    "footer": {
+      "credit": "ClearHire — developed with love by the Zaions team · © {{year}} ClearHire",
+      "aboutDeveloper": "About the developer",
+      "moreFromZaions": "More from Zaions"
+    },
+    "link": {
+      "newTab": "(opens in a new tab)"
+    }
+  },
+  "ecosystem": {
+    "page": {
+      "crumbHome": "Home",
+      "crumb": "Products from Zaions",
+      "eyebrow": "Zaions",
+      "title": "Products from Zaions",
+      "lead": "Ahsan Mahmood and the Zaions team build {{count}} other products besides ClearHire. Each one is here with what it could do for someone who keeps a career record with us, and a link to its own site.",
+      "count": "{{count}} products",
+      "viewsLabel": "Show the products as",
+      "views": {
+        "grid": "Grid",
+        "list": "List",
+        "table": "Table"
+      },
+      "table": {
+        "caption": "Products from Zaions",
+        "product": "Product",
+        "line": "What it could do for you",
+        "platforms": "Platforms",
+        "links": "Links"
+      },
+      "note": "Every name links to that product’s own site, where its own description lives. The facts here come from the Zaions product record and were last checked there.",
+      "metaTitle": "Products from Zaions, from the ClearHire team",
+      "metaDescription": "Every other product Ahsan Mahmood and the Zaions team build, each with what it could do for someone keeping a career record on ClearHire, and a link to its own site."
+    },
+    "detail": {
+      "eyebrow": "From Zaions",
+      "all": "All products from Zaions"
+    },
+    "developer": {
+      "crumb": "About the developer",
+      "eyebrow": "About the developer",
+      "title": "Built by Ahsan Mahmood",
+      "lead": "Ahsan built ClearHire so that a role a company has countersigned reads differently from one nobody checked, and so that your resume leaves with you, in six formats, whenever you choose.",
+      "portfolio": "Visit Ahsan’s portfolio",
+      "zaions": "Zaions",
+      "record": {
+        "label": "The record",
+        "name": "Name",
+        "name_value": "Ahsan Mahmood",
+        "aka": "Also known as",
+        "aka_value": "aoneahsan · a1ahsan",
+        "role": "Role",
+        "role_value": "Founder and developer, Zaions",
+        "based": "Based in",
+        "based_value": "Pakistan"
+      },
+      "vision": {
+        "title": "What ClearHire is meant to become",
+        "lead": "Ahsan wants ClearHire to replace every service that keeps your resume, portfolio and career path for you, because they give the person they hold too little freedom. The plan is bigger than the product today, so each part below says what has shipped.",
+        "today": "Today:",
+        "cards": [
+          {
+            "title": "Your career, kept in one place",
+            "plan": "The plan: resumes, cover letters, a portfolio, a career path and a job tracker, each exportable at any time in six formats.",
+            "today": "resumes export as PDF, DOCX, JSON, HTML, Markdown and XML. Cover letters copy as plain text, the portfolio does not export yet, and the career path is a guide rather than your own record."
+          },
+          {
+            "title": "A job board that shows who answers",
+            "plan": "The plan: companies post jobs and prove who they are; candidates apply, and a filter keeps only the companies that answer.",
+            "today": "companies post and candidates apply, and the filter shows only companies that answer employment claims."
+          },
+          {
+            "title": "History both sides stand behind",
+            "plan": "The plan: you claim a role, the company answers, and once both agree the record is fixed. Each side can then say in public what went well and what did not.",
+            "today": "a company countersigns or declines the roles you claim. Its answer about you is private to you and its admins; public statements from both sides wait on moderation."
+          }
+        ]
+      },
+      "journey": {
+        "title": "How it got here",
+        "items": [
+          {
+            "date": "2025-11-21",
+            "text": "The first commit."
+          },
+          {
+            "date": "2026-06-22",
+            "text": "The docs site begins."
+          },
+          {
+            "date": "2026-08-04",
+            "text": "Every screen of the rebuild is approved as a working click-through design, before any of it is built."
+          },
+          {
+            "date": "2026-09-02",
+            "text": "The rebuilt web app goes live at clearhire.aoneahsan.com."
+          },
+          {
+            "date": "2026-10-27",
+            "text": "Android 2.15.0, the rebuild, reaches Google Play."
+          },
+          {
+            "date": "2026-10-28",
+            "text": "Phones get their own app view."
+          },
+          {
+            "date": "2026-11-07",
+            "text": "ClearHire is compared with 39 other services, each fact dated and linked to its source."
+          }
+        ]
+      },
+      "built": {
+        "title": "How it is built",
+        "rows": [
+          {
+            "title": "One codebase, two places",
+            "body": "React and TypeScript in the browser, and the same code in the Android app."
+          },
+          {
+            "title": "The database decides who reads what",
+            "body": "Postgres, with row-level rules that answer for every account, so a screen cannot show what the account may not read."
+          },
+          {
+            "title": "No password to lose",
+            "body": "You sign in with Google, so ClearHire never stores a password."
+          },
+          {
+            "title": "No advertising network",
+            "body": "The only promotions are for other Zaions products, like the band at the foot of this page."
+          }
+        ]
+      },
+      "more": {
+        "title": "More from Ahsan and Zaions",
+        "links": [
+          {
+            "id": "ecosystem",
+            "title": "Products from Zaions",
+            "body": "Every other product, with what it could do for you."
+          },
+          {
+            "id": "projects",
+            "title": "Ahsan’s projects",
+            "body": "aoneahsan.com/projects"
+          },
+          {
+            "id": "zaions",
+            "title": "Zaions",
+            "body": "zaions.com"
+          },
+          {
+            "id": "github",
+            "title": "GitHub",
+            "body": "github.com/aoneahsan"
+          },
+          {
+            "id": "linkedin",
+            "title": "LinkedIn",
+            "body": "linkedin.com/in/aoneahsan"
+          }
+        ]
+      },
+      "contact": {
+        "title": "Questions about ClearHire",
+        "body": "They go to the ClearHire team, and a person reads every one.",
+        "link": "Get in touch"
+      },
+      "metaTitle": "About the developer: Ahsan Mahmood, who builds ClearHire",
+      "metaDescription": "Ahsan Mahmood (aoneahsan) builds ClearHire with the Zaions team: what it is meant to become, what has shipped, and the dated record of how it got here."
+    },
+    "products": {
+      "achat": {
+        "title": "AchatAI: talk to a referee without giving out your number",
+        "description": "AchatAI, from the same team as ClearHire, lets people reach you by username, invite link or QR code, with no phone number shared, on the web and Android.",
+        "intro": "AchatAI is a messaging app for the people you choose. Someone can find you by your username, an invite link or a QR code, so a referee or a hiring manager can reach you without ever learning your phone number.",
+        "sections": [
+          {
+            "q": "What does AchatAI do?",
+            "a": "It is a messaging app for chosen people. Contacts find each other by username, invite link or QR code, and anonymous rooms can be opened without an account at all."
+          },
+          {
+            "q": "Why would someone keeping a record here want it?",
+            "a": "A reference conversation does not need your personal number. Share a link or a QR code with the person checking your history, talk there, and keep your phone number for the people who already have it."
+          },
+          {
+            "q": "Where does it run?",
+            "a": "On the web at achat.aoneahsan.com, and on Android through Google Play."
+          }
+        ],
+        "facts": "Facts from the Zaions product record: a messaging app on the web and Android for chosen people, finding a user by username, invite link or QR code without a phone number, and anonymous rooms without an account."
+      },
+      "callvault": {
+        "title": "CallVault: keep a record of the phone screen",
+        "description": "CallVault, from the same team as ClearHire, records Android calls and keeps them on the phone, with search, notes and export, unless you turn backup on.",
+        "intro": "CallVault records calls on Android and keeps the recordings on the phone. For a phone screen, that means the questions you were asked are still there when you sit down to write your notes.",
+        "sections": [
+          {
+            "q": "What does CallVault do?",
+            "a": "It records calls on Android through the audio source the phone makes available, and keeps a library you can play back, search, annotate and export. Recordings stay on the phone unless you switch on private cloud backup."
+          },
+          {
+            "q": "Why would someone keeping a record here want it?",
+            "a": "A phone screen is gone the moment it ends. With the call on your phone you can check what was promised before you answer an offer, and add your own notes to the interview tracker while the details are exact. Record only where the law allows it and the other person knows."
+          },
+          {
+            "q": "Where does it run?",
+            "a": "On Android phones. Its site, callvault.aoneahsan.com, explains how to get it."
+          }
+        ],
+        "facts": "Facts from the Zaions product record: call recording on Android through the audio source the phone makes available, playback, search, notes and export in the phone library, and recordings kept on the phone unless private cloud backup is on."
+      },
+      "capacitor-auth-manager": {
+        "title": "Capacitor Auth Manager: the sign-in under ClearHire’s Android app",
+        "description": "Capacitor Auth Manager, the npm package behind ClearHire’s Google sign-in on Android: one sign-in call for web, Android and iOS, with no Firebase dependency.",
+        "intro": "Capacitor Auth Manager is an npm package for developers, and ClearHire’s own Android app signs you in with Google through it. One call covers the web, Android and iOS, and it does not need Firebase.",
+        "sections": [
+          {
+            "q": "What does Capacitor Auth Manager do?",
+            "a": "It gives a Capacitor app one Google sign-in call that works on the web, on Android and on iOS. It does not require Firebase as a dependency, and in version 3 Google is the only provider it enables."
+          },
+          {
+            "q": "How does ClearHire use it?",
+            "a": "When you tap Sign in with Google in the Android app, this package runs the sign-in. ClearHire never asks for a password, and this is the part of the app that keeps it that way on a phone."
+          },
+          {
+            "q": "Where can a developer get it?",
+            "a": "From npm, as capacitor-auth-manager, with its source and documentation linked from the package page."
+          }
+        ],
+        "facts": "Facts from the Zaions product record: one Google sign-in call for web, Android and iOS, no Firebase dependency, and Google as the only enabled provider in version 3."
+      },
+      "eatthis": {
+        "title": "Eat This: eating well through long interview days",
+        "description": "Eat This, from the same team as ClearHire, finds food by nutrient, by how you feel or by the time of day, and shows what one serving gives you.",
+        "intro": "Eat This helps you choose food by the nutrient you need, by how you feel or by the time of day. On a day with three interviews and no proper lunch, it answers what to eat with a number rather than a guess.",
+        "sections": [
+          {
+            "q": "What does Eat This do?",
+            "a": "It lets you look for food by nutrient, by feeling or by time of day, shows how much of a nutrient one serving gives, points out a cheap pick, and says when a question belongs with a doctor rather than an app."
+          },
+          {
+            "q": "Why would someone keeping a record here want it?",
+            "a": "Interview days run long and meals get skipped. A quick answer to what will keep you steady until the last call is worth having, and it costs nothing to ask."
+          },
+          {
+            "q": "Where does it run?",
+            "a": "On the web at eatthis.aoneahsan.com."
+          }
+        ],
+        "facts": "Facts from the Zaions product record: looking for food by nutrient, feeling or time of day, how much of a nutrient one serving gives, and a cheap pick plus when a question belongs with a doctor."
+      },
+      "empora": {
+        "title": "Empora: the shop side of a company that hires",
+        "description": "Empora, from the same team as ClearHire, puts the WooCommerce store modules a merchant switches on into one WordPress plugin, with licences in a web dashboard.",
+        "intro": "Empora is one WordPress plugin that holds the WooCommerce store modules a merchant chooses. If the company you hire for also runs a shop, it replaces a stack of separate plugins with one.",
+        "sections": [
+          {
+            "q": "What does Empora do?",
+            "a": "It puts WooCommerce store modules into a single WordPress plugin, lets the merchant decide which modules are switched on, and manages licences and optional store connections from a web dashboard."
+          },
+          {
+            "q": "Why would a company that hires here want it?",
+            "a": "Many of the companies that post jobs on ClearHire also sell online. One plugin with only the modules they use is fewer moving parts for whoever runs the shop, and fewer updates to chase."
+          },
+          {
+            "q": "Where does it run?",
+            "a": "Inside WordPress with WooCommerce, with its dashboard and details at empora.aoneahsan.com."
+          }
+        ],
+        "facts": "Facts from the Zaions product record: WooCommerce store modules in one WordPress plugin, a merchant choosing which modules to switch on, and a web dashboard for licences and optional store connections."
+      },
+      "habitforge": {
+        "title": "HabitForge: a job search kept as a daily habit",
+        "description": "HabitForge, from the same team as ClearHire, draws a habit as a rope that thickens with each check-in and frays where you stopped, on the web and Android.",
+        "intro": "HabitForge turns consistency into a rope you can see. A job search is mostly small daily steps, and a rope that frays where you stopped makes a quiet week obvious before it becomes a quiet month.",
+        "sections": [
+          {
+            "q": "What does HabitForge do?",
+            "a": "It draws each habit as a rope that thickens with every check-in and frays where you stopped. Friends, challenges and a leaderboard sit beside it, and you can leave the leaderboard whenever you like."
+          },
+          {
+            "q": "Why would someone keeping a record here want it?",
+            "a": "Applying, following up and updating your resume are habits more than tasks. Track one of them in HabitForge and the applications board in ClearHire shows what the habit produced."
+          },
+          {
+            "q": "Where does it run?",
+            "a": "On the web at habitforge.aoneahsan.com and on Android through Google Play, from one account."
+          }
+        ],
+        "facts": "Facts from the Zaions product record: a rope that thickens with every check-in and frays where you stopped, friends, challenges and a leaderboard you can leave, and web and Android from one account."
+      },
+      "labflow": {
+        "title": "LabFlow: for readers who work in diagnostic labs",
+        "description": "LabFlow, from the same team as ClearHire, runs a diagnostic lab end to end: patients, orders, samples and results, with validation before release.",
+        "intro": "LabFlow runs a diagnostic lab from end to end. If your work history is in a lab, it is the system that takes an order and a sample through validation to a released result, with billing and quality control built in.",
+        "sections": [
+          {
+            "q": "What does LabFlow do?",
+            "a": "It keeps patients, orders, samples and results in one system, moves each result through a validation workflow from draft to released, and has billing, inventory and quality control built in."
+          },
+          {
+            "q": "Why would someone keeping a record here want it?",
+            "a": "Lab roles are exactly the kind a company countersigns on ClearHire. If you run or work in a lab, LabFlow is the other half of that working day: the place the results themselves are checked before anyone sees them."
+          },
+          {
+            "q": "Where does it run?",
+            "a": "On the web at labflow.aoneahsan.com and on Android through Google Play."
+          }
+        ],
+        "facts": "Facts from the Zaions product record: patients, orders, samples and results in one system, a validation workflow from draft to released, and billing, inventory and quality control built in."
+      },
+      "lifewell": {
+        "title": "LifeWell: health through a long job hunt",
+        "description": "LifeWell, from the same team as ClearHire, keeps vitals, water, meds, sleep and nutrition in one app on the web and Android, synced across devices.",
+        "intro": "LifeWell keeps your health records in one place: vitals, water, medicines, sleep and nutrition. A long job hunt is easy to let wear you down, and seeing a week of sleep at a glance makes that harder to miss.",
+        "sections": [
+          {
+            "q": "What does LifeWell do?",
+            "a": "It tracks vitals, water, medicines, sleep and nutrition in one app, with periods, fertility and baby milestones included, and syncs across devices."
+          },
+          {
+            "q": "Why would someone keeping a record here want it?",
+            "a": "Searching for work is tiring in ways a resume never shows. LifeWell does not touch your ClearHire record; it simply gives you the same clear view of your own health that ClearHire gives of your work."
+          },
+          {
+            "q": "Where does it run?",
+            "a": "On the web at lifewell.aoneahsan.com and on Android through Google Play."
+          }
+        ],
+        "facts": "Facts from the Zaions product record: vitals, water, meds, sleep and nutrition in one app, periods, fertility and baby milestones, and web and Android synced across devices."
+      },
+      "linux-cleanup": {
+        "title": "linux-cleanup: a developer job-seeker’s full Linux laptop",
+        "description": "linux-cleanup, from the same team as ClearHire, previews every cache path it can remove on Linux and runs a dry run before any real removal.",
+        "intro": "linux-cleanup shows what stays before anything goes. On a developer’s laptop full of build caches before a take-home test, it lists every path it would remove and runs a dry run first.",
+        "sections": [
+          {
+            "q": "What does linux-cleanup do?",
+            "a": "It previews the cache paths it can remove, shows the limits, and runs a dry run before a real removal. The desktop app for x86_64 Linux comes as an AppImage or a .deb and gives you a receipt after each run."
+          },
+          {
+            "q": "Why would someone keeping a record here want it?",
+            "a": "A technical interview often starts with cloning a repository onto a machine that is already full. Freeing space without guessing what a command will delete is the calm way to start one."
+          },
+          {
+            "q": "Where does it run?",
+            "a": "As a desktop app for x86_64 Linux, and as an MIT-licensed command line that runs with npx, where scan and dry run never delete. Details at linux-cleanup.aoneahsan.com."
+          }
+        ],
+        "facts": "Facts from the Zaions product record: a preview of removable cache paths with limits and a dry run before real removal, a desktop app for x86_64 Linux with a receipt after each run, and an MIT-licensed command line whose scan and dry run never delete."
+      },
+      "macleanup": {
+        "title": "macleanup: the same careful cleanup on a Mac",
+        "description": "macleanup, from the same team as ClearHire, is safe-by-default macOS cleanup: it refuses personal folders outright and runs a real dry run first.",
+        "intro": "macleanup is safe-by-default cleanup and maintenance for macOS. It refuses to touch personal folders at all and shows a real dry run before anything is removed.",
+        "sections": [
+          {
+            "q": "What does macleanup do?",
+            "a": "It cleans and maintains a Mac from the same catalogue of sections the Linux tool uses, refuses personal folders unconditionally, and runs a real dry run before anything is removed."
+          },
+          {
+            "q": "Why would someone keeping a record here want it?",
+            "a": "Your exported resumes, cover letters and portfolio files live in personal folders. A cleanup tool that cannot reach them by design is one you can run the night before an interview without a second thought."
+          },
+          {
+            "q": "Where does it run?",
+            "a": "On macOS, with its source and releases at github.com/aoneahsan/macleanup."
+          }
+        ],
+        "facts": "Facts from the Zaions product record: safe-by-default macOS cleanup and maintenance, the same section catalogue as the Linux tool, refusing personal folders unconditionally, and a real dry run before anything is removed."
+      },
+      "native-update": {
+        "title": "Native Update: how ClearHire’s Android fixes arrive",
+        "description": "Native Update, the over-the-air update service behind ClearHire’s Android app: app fixes without a store wait, plus in-app update and review prompts.",
+        "intro": "Native Update ships Capacitor app updates without waiting for the store. When ClearHire’s Android app gets a fix between store releases, this is the service that delivers it.",
+        "sections": [
+          {
+            "q": "What does Native Update do?",
+            "a": "It delivers live over-the-air bundle updates to Capacitor apps, shows in-app store-update and review prompts, and runs on a backend you can host yourself, from open-source code."
+          },
+          {
+            "q": "How does ClearHire use it?",
+            "a": "ClearHire’s Android app checks for a signed update bundle and applies it, so a fix to a screen can reach your phone without a new store release. A change that needs a new app binary still goes through Google Play."
+          },
+          {
+            "q": "Where can a developer get it?",
+            "a": "From npm, as native-update, with the service and its documentation at nativeupdate.aoneahsan.com."
+          }
+        ],
+        "facts": "Facts from the Zaions product record: Capacitor app updates without the store wait, live over-the-air bundle updates, in-app store-update and review prompts, and a self-hostable open-source backend."
+      },
+      "netcage": {
+        "title": "NetCage: shutting out one app while you prepare",
+        "description": "NetCage, from the same team as ClearHire, refuses Wi-Fi or mobile data to the Android apps you choose, on the days and times you set, while the rest stays online.",
+        "intro": "NetCage can cut one Android app off the network while the rest of the phone stays online. Before an interview, that is the app that keeps pulling you away, gone quiet for the hour you need.",
+        "sections": [
+          {
+            "q": "What does NetCage do?",
+            "a": "It refuses Wi-Fi and mobile connections to a selected Android app while everything else stays connected. A rule can target Wi-Fi, mobile data or both, and profiles group apps and apply rules on chosen days and times."
+          },
+          {
+            "q": "Why would someone keeping a record here want it?",
+            "a": "Preparing a STAR answer or a take-home task needs an hour without notifications from one particular feed. A profile for those hours does it without switching the whole phone off, so a recruiter can still call."
+          },
+          {
+            "q": "Where does it run?",
+            "a": "On Android phones. Its site, netcage.aoneahsan.com, explains how to get it."
+          }
+        ],
+        "facts": "Facts from the Zaions product record: refusing Wi-Fi and mobile connections for a selected Android app while the rest of the phone stays online, rules for Wi-Fi, mobile data or both, and profiles on chosen days and times."
+      },
+      "pregnancypal": {
+        "title": "PregnancyPal: planning leave around a pregnancy",
+        "description": "PregnancyPal, from the same team as ClearHire, follows a pregnancy week by week, logs vitals, symptoms and appointments, and exports a PDF a doctor can read.",
+        "intro": "PregnancyPal follows a pregnancy week by week. When you are planning leave and a return to work, it keeps the appointments, symptoms and dates in one place and gives your doctor a PDF they can read.",
+        "sections": [
+          {
+            "q": "What does PregnancyPal do?",
+            "a": "It tracks each week with nutrition and exercise, logs vitals, symptoms, mood and appointments, and exports a doctor-friendly PDF."
+          },
+          {
+            "q": "Why would someone keeping a record here want it?",
+            "a": "Parental leave is one of the gaps ClearHire’s employment gap explainer helps you describe. PregnancyPal covers the months before it, so the dates you plan around are written down rather than remembered."
+          },
+          {
+            "q": "Where does it run?",
+            "a": "On the web at pregnancypal.aoneahsan.com and on Android through Google Play."
+          }
+        ],
+        "facts": "Facts from the Zaions product record: week-by-week tracking with nutrition and exercise, logging vitals, symptoms, mood and appointments, and a doctor-friendly PDF export."
+      },
+      "rentparty": {
+        "title": "RentParty: a game for a work break that can pause",
+        "description": "RentParty, from the same team as ClearHire, is a property-trading game that pauses mid-round, keeps every deed in place and plays on one passed-around phone.",
+        "intro": "RentParty is a property-trading game you can stop in the middle. For a team break that ends when the next meeting starts, it pauses, keeps every deed where it was, and picks up later.",
+        "sections": [
+          {
+            "q": "What does RentParty do?",
+            "a": "It is a property-trading game that can be paused. Players pass one phone around, play against CPU characters or open an online room, and the game runs the bank and keeps deeds in place when play resumes."
+          },
+          {
+            "q": "Why would a team that hires here want it?",
+            "a": "A new hire’s first week goes better with one easy thing everyone does together. A game that fits a lunch break and survives being stopped is that thing."
+          },
+          {
+            "q": "Where does it run?",
+            "a": "On the web at rentparty.aoneahsan.com and on Android through Google Play."
+          }
+        ],
+        "facts": "Facts from the Zaions product record: a property-trading game that can be paused, one passed-around phone, CPU characters or an online room, and a bank that keeps deeds in place when play resumes."
+      },
+      "smsapp": {
+        "title": "SMS App: a recruiter moving many interviews at once",
+        "description": "SMS App, from the same team as ClearHire, sends single, batch and scheduled texts from your own Android phone, with device registration and volunteer pools.",
+        "intro": "SMS App sends text messages at scale from your own Android phone. When a hiring day moves and forty candidates need to know, it sends one message to all of them, or schedules it for the morning.",
+        "sections": [
+          {
+            "q": "What does SMS App do?",
+            "a": "It sends single, batch and scheduled SMS from your own Android device, registers devices, and manages a pool of volunteers’ phones, all native to Android and private by design."
+          },
+          {
+            "q": "Why would a company that hires here want it?",
+            "a": "ClearHire tells candidates when an application moves. For the change that cannot wait for an inbox, a reschedule an hour before an interview, a text from a real number reaches people faster."
+          },
+          {
+            "q": "Where does it run?",
+            "a": "On Android, through Google Play, with details at smsapp.aoneahsan.com."
+          }
+        ],
+        "facts": "Facts from the Zaions product record: SMS at scale from your own Android device, single, batch and scheduled messages, device registration and volunteer-pool management, and an Android-native, privacy-first design."
+      },
+      "strata-storage": {
+        "title": "Strata Storage: where ClearHire keeps what your device remembers",
+        "description": "Strata Storage, the npm package behind everything ClearHire stores on your device: one API over localStorage, IndexedDB, cookies and native storage.",
+        "intro": "Strata Storage is one storage API over every place a web or mobile app can keep data. Everything ClearHire remembers on your device, from your theme to a draft you have not saved, goes through it.",
+        "sections": [
+          {
+            "q": "What does Strata Storage do?",
+            "a": "It puts localStorage, IndexedDB, cookies and native storage behind one interface, with no dependencies, on the web and on iOS and Android, and uses the Keychain and the Keystore on native."
+          },
+          {
+            "q": "How does ClearHire use it?",
+            "a": "Your appearance settings, the tour you dismissed and the work in progress on a form are stored through it, on the web and in the Android app alike. Nothing else in ClearHire touches browser storage directly."
+          },
+          {
+            "q": "Where can a developer get it?",
+            "a": "From npm, as strata-storage, with its documentation linked from the package page."
+          }
+        ],
+        "facts": "Facts from the Zaions product record: one storage API over localStorage, IndexedDB, cookies and native, zero dependencies on web, iOS and Android, and the Keychain and Keystore on native."
+      },
+      "tilawah": {
+        "title": "Tilawah: learning outside working hours",
+        "description": "Tilawah, from the same team as ClearHire, offers recorded Tajweed and Tafseer lessons at your own pace, with live one-on-one sessions in your local time.",
+        "intro": "Tilawah teaches Tajweed and Tafseer through recorded lessons you take at your own pace. For someone whose days are full of work or a job search, the live sessions are booked in their own time zone.",
+        "sections": [
+          {
+            "q": "What does Tilawah do?",
+            "a": "It offers recorded Tajweed and Tafseer lessons, tracks your progress through them, and books live one-on-one recitation sessions in your own time zone."
+          },
+          {
+            "q": "Why would someone keeping a record here want it?",
+            "a": "Learning that fits around work tends to happen in the evenings and at weekends. Self-paced lessons and sessions booked in your local time keep it from competing with an interview schedule."
+          },
+          {
+            "q": "Where does it run?",
+            "a": "On the web at tilawah.aoneahsan.com."
+          }
+        ],
+        "facts": "Facts from the Zaions product record: recorded Tajweed and Tafseer lessons, progress through self-paced lessons, and live one-on-one recitation sessions booked in the learner’s time zone."
+      },
+      "trizlink": {
+        "title": "Trizlink: one short link for the top of your resume",
+        "description": "Trizlink, from the same team as ClearHire, makes branded short links and link-in-bio pages and counts the clicks: one address that fits a resume.",
+        "intro": "Trizlink is a link shortener from the same team as ClearHire. It makes branded short links and link-in-bio pages and counts the clicks, which helps when a resume has room for one address and you want to know whether anyone opened it.",
+        "sections": [
+          {
+            "q": "What does Trizlink do?",
+            "a": "It turns a long address into a short one on a slug you choose, builds link-in-bio pages that can sit on your own domain, and shows how many times each link was clicked. It also carries more than 50 built-in utilities."
+          },
+          {
+            "q": "Why would someone keeping a record here want it?",
+            "a": "A resume has room for one address. A short link to your public ClearHire profile or your portfolio fits on one line, reads cleanly on paper, and its click count tells you whether anyone has opened it since you sent it."
+          },
+          {
+            "q": "Where does it run?",
+            "a": "On the web at trizlink.com, and on Android through Google Play."
+          },
+          {
+            "q": "Is it part of ClearHire?",
+            "a": "No. It is a separate product with its own account and its own terms. ClearHire sends it nothing about you, and nothing here changes if you never use it."
+          }
+        ],
+        "facts": "Facts from the Zaions product record: branded short links with custom slugs, link-in-bio pages and custom domains, click analytics, and more than 50 built-in utilities."
+      },
+      "video-controls-plus": {
+        "title": "Video Controls Plus: watching long interview advice faster",
+        "description": "Video Controls Plus, from the same team as ClearHire, plays any HTML5 video from 0.1× to 16×, loops a section, steps frames and takes timestamped notes.",
+        "intro": "Video Controls Plus takes complete control of any HTML5 video. When the interview advice you need is twenty minutes into an hour-long talk, it speeds the rest up, loops the part that matters and keeps your notes against the time.",
+        "sections": [
+          {
+            "q": "What does Video Controls Plus do?",
+            "a": "It sets any HTML5 video from 0.1× to 16×, loops a section from A to B, steps frame by frame, boosts audio to 400%, applies filters and colour correction, and saves screenshots and timestamped notes, with more than 40 shortcuts."
+          },
+          {
+            "q": "Why would someone keeping a record here want it?",
+            "a": "Preparing for an interview often means a recorded talk or a mock interview on video. Notes against the timestamp turn an hour of watching into five answers you can rehearse with ClearHire’s mock interview."
+          },
+          {
+            "q": "Where does it run?",
+            "a": "In Chrome, from the Chrome Web Store, with details at vcpeai.aoneahsan.com."
+          }
+        ],
+        "facts": "Facts from the Zaions product record: speed from 0.1× to 16×, an A–B loop and frame-step, audio boost to 400% with filters and colour correction, and screenshots, timestamped notes and more than 40 shortcuts."
+      },
+      "waylock": {
+        "title": "Waylock: several interviews across town in one day",
+        "description": "Waylock, from the same team as ClearHire, plans routes over Google Maps on Android: it holds the stops you choose in place and orders the rest around them.",
+        "intro": "Waylock is a planning layer over Google Maps for people who drive between stops. On a day with three interviews in three parts of town, it holds the ones with fixed times in place and orders the rest around them.",
+        "sections": [
+          {
+            "q": "What does Waylock do?",
+            "a": "It sits over Google Maps on Android for drivers and couriers. You hold chosen stops in place and it orders the rest around them, and after a wrong turn the chosen route stays visible beside the choice to go back or take a new one."
+          },
+          {
+            "q": "Why would someone keeping a record here want it?",
+            "a": "Interviews come with fixed times and addresses. Getting the order right is the difference between arriving early and arriving out of breath, and the route stays put when you miss a turn."
+          },
+          {
+            "q": "Where does it run?",
+            "a": "On Android phones. Its site, waylock.aoneahsan.com, explains how to get it."
+          }
+        ],
+        "facts": "Facts from the Zaions product record: an Android planning layer over Google Maps for drivers and couriers, holding chosen stops in place and ordering the rest around them, and the chosen route kept visible after a wrong turn."
+      },
+      "windowsweep": {
+        "title": "windowsweep: cleaning a Windows machine path by path",
+        "description": "windowsweep, from the same team as ClearHire, cleans Windows with a dry run first: it names every path before it touches one, across 30 sections, with no network calls.",
+        "intro": "windowsweep is Windows cleanup that names every path before it touches one. Personal files are chosen row by row, and nothing happens until a dry run has shown you exactly what would go.",
+        "sections": [
+          {
+            "q": "What does windowsweep do?",
+            "a": "It runs a dry run first, names every path before it touches one, covers 30 sections, and makes no network calls. Personal files are chosen row by row, never swept up in a category."
+          },
+          {
+            "q": "Why would someone keeping a record here want it?",
+            "a": "Exported resumes and the folders full of applications are exactly the files a careless cleaner deletes. Choosing personal files one row at a time keeps them where they are."
+          },
+          {
+            "q": "Where does it run?",
+            "a": "On Windows, as npx windowsweep with nothing to install, or as a Windows desktop app. Details at windowsweep.aoneahsan.com."
+          }
+        ],
+        "facts": "Facts from the Zaions product record: a dry run first with personal files chosen row by row and zero install via npx, every path named before it is touched, 30 sections with no network calls, and a Windows desktop app."
+      },
+      "ztools": {
+        "title": "ZTools: handling a JSON export in the browser",
+        "description": "ZTools, from the same team as ClearHire, runs formatters, converters, encoders and generators in your browser, and nothing you paste is uploaded.",
+        "intro": "ZTools is a toolbox of developer and creator utilities that run in your browser. When you export your ClearHire resume as JSON and want to read or reshape it, ZTools formats it without the file leaving your machine.",
+        "sections": [
+          {
+            "q": "What does ZTools do?",
+            "a": "It gathers formatters, converters, encoders and generators in one searchable place. Everything runs in your browser and nothing is uploaded; it is dark-mode-first and works offline."
+          },
+          {
+            "q": "Why would someone keeping a record here want it?",
+            "a": "ClearHire exports a resume as JSON and XML as well as PDF and DOCX. Formatting or checking that file is a one-minute job in ZTools, and the data stays on your machine while you do it."
+          },
+          {
+            "q": "Where does it run?",
+            "a": "On the web at ztools.zaions.com, on Android through Google Play, and in Chrome as an extension."
+          }
+        ],
+        "facts": "Facts from the Zaions product record: developer and creator utilities one click away, formatters, converters, encoders and generators in one place, everything running in the browser with nothing uploaded, and offline, dark-mode-first search."
+      }
+    }
+  }
+}

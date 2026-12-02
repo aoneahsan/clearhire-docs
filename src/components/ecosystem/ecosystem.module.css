@@ -1,0 +1,411 @@
+/* More from Zaions on the docs site: the band, and the shared parts of /ecosystem/, /ecosystem/<id>/ and
+   /about-developer/. Infima's own spacing, radius and type carry it, so it reads as part of these docs. */
+
+/* ═══ THE BAND ═══ */
+.band {
+  background: var(--ch-band-bg);
+  color: var(--ch-band-fg);
+  padding: 4rem 0;
+}
+.head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 1rem;
+}
+.clause {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-family: var(--ifm-font-family-monospace);
+  font-size: 0.8rem;
+  letter-spacing: 0.06em;
+  color: var(--ch-band-muted);
+}
+.clause::before {
+  content: '';
+  width: 1.25rem;
+  border-top: 1px solid currentColor;
+}
+.title {
+  margin: 0.75rem 0 0;
+  font-size: 2rem;
+  color: var(--ch-band-fg);
+}
+.lead {
+  max-width: 65ch;
+  margin: 0.75rem 0 0;
+  color: var(--ch-band-muted);
+}
+.controls {
+  display: flex;
+  gap: 0.5rem;
+}
+.icon {
+  display: inline-grid;
+  place-items: center;
+  width: 2.75rem;
+  height: 2.75rem;
+  border: 1px solid var(--ch-band-rule);
+  border-radius: var(--ifm-button-border-radius);
+  background: transparent;
+  color: var(--ch-band-fg);
+  cursor: pointer;
+}
+.icon:hover {
+  border-color: var(--ch-band-accent);
+}
+.icon[aria-pressed='true'] {
+  background: var(--ch-band-card);
+}
+.icon:focus-visible,
+.visit:focus-visible,
+.details:focus-visible,
+.seeAll:focus-visible {
+  outline: 2px solid var(--ch-band-accent);
+  outline-offset: 2px;
+}
+[dir='rtl'] .flip {
+  transform: scaleX(-1);
+}
+
+/* 🔴 A scroller is its own containing block: the hidden "(opens in a new tab)" is absolutely positioned, and an
+   unpositioned track let it widen the whole page in the app (2026-12-02). */
+.track {
+  --gap: 1rem;
+  position: relative;
+  display: grid;
+  grid-auto-flow: column;
+  grid-auto-columns: 100%;
+  gap: var(--gap);
+  margin: 2rem 0 0;
+  padding: 0;
+  list-style: none;
+  overflow-x: auto;
+  overscroll-behavior-x: contain;
+  scroll-snap-type: x mandatory;
+  scrollbar-width: none;
+}
+.track::-webkit-scrollbar {
+  display: none;
+}
+@media (min-width: 640px) {
+  .track { grid-auto-columns: calc((100% - var(--gap)) / 2); }
+}
+@media (min-width: 997px) {
+  .track { grid-auto-columns: calc((100% - 2 * var(--gap)) / 3); }
+}
+@media (prefers-reduced-motion: no-preference) {
+  .track { scroll-behavior: smooth; }
+}
+.slide {
+  min-width: 0;
+  margin: 0;
+  scroll-snap-align: start;
+}
+.card {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+  height: 100%;
+  padding: 1.25rem;
+  border: 1px solid var(--ch-band-rule);
+  border-radius: var(--ifm-card-border-radius);
+  background: var(--ch-band-card);
+}
+.cardHead {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+.mark {
+  flex-shrink: 0;
+  border-radius: 8px;
+}
+.minw0 {
+  min-width: 0;
+}
+.name {
+  margin: 0;
+  font-weight: 700;
+  font-size: 1.05rem;
+}
+.category {
+  margin: 0;
+  font-family: var(--ifm-font-family-monospace);
+  font-size: 0.75rem;
+  text-transform: uppercase;
+  color: var(--ch-band-muted);
+}
+.line {
+  margin: 0;
+  font-size: 0.9rem;
+  color: var(--ch-band-muted);
+}
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.75rem;
+  margin-top: auto;
+  padding-top: 0.5rem;
+}
+.visit {
+  display: inline-flex;
+  align-items: center;
+  min-height: 2.75rem;
+  padding: 0 0.9rem;
+  border: 1px solid var(--ch-band-rule);
+  border-radius: var(--ifm-button-border-radius);
+  color: var(--ch-band-fg);
+  font-weight: 600;
+  font-size: 0.875rem;
+}
+.visit:hover {
+  border-color: var(--ch-band-accent);
+  color: var(--ch-band-fg);
+  text-decoration: none;
+}
+.details,
+.details:hover {
+  color: var(--ch-band-fg);
+  text-decoration: underline;
+  font-size: 0.875rem;
+}
+.foot {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  margin-top: 1.5rem;
+}
+.position {
+  margin: 0;
+  font-family: var(--ifm-font-family-monospace);
+  font-size: 0.8rem;
+  text-transform: uppercase;
+  color: var(--ch-band-muted);
+}
+.seeAll {
+  display: inline-flex;
+  align-items: center;
+  min-height: 2.75rem;
+  padding: 0 1.1rem;
+  border: 1px solid var(--ch-band-fg);
+  border-radius: var(--ifm-button-border-radius);
+  color: var(--ch-band-fg);
+  font-weight: 600;
+}
+.seeAll:hover {
+  color: var(--ch-band-fg);
+  text-decoration: none;
+  border-color: var(--ch-band-accent);
+}
+.srOnly {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+  border-width: 0;
+}
+
+/* ═══ THE PAGES ═══ */
+.pageHead {
+  padding: 2.5rem 0 3rem;
+  border-bottom: 1px solid var(--ifm-color-emphasis-200);
+}
+.pageClause {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-family: var(--ifm-font-family-monospace);
+  font-size: 0.8rem;
+  letter-spacing: 0.06em;
+  color: var(--ifm-color-emphasis-700);
+}
+.pageClause::before {
+  content: '';
+  width: 1.25rem;
+  border-top: 1px solid currentColor;
+}
+.prose {
+  max-width: 65ch;
+}
+.lede {
+  max-width: 65ch;
+  font-size: 1.15rem;
+  color: var(--ifm-color-emphasis-800);
+}
+.headMedia {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-start;
+  gap: 1.5rem;
+}
+.headText {
+  min-width: 0;
+  flex: 1;
+}
+.buttons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  margin-top: 1.5rem;
+}
+.section {
+  padding: 3rem 0;
+}
+.sunk {
+  background: var(--ifm-background-surface-color, var(--ifm-color-emphasis-100));
+}
+.views {
+  display: inline-flex;
+  border: 1px solid var(--ifm-color-emphasis-300);
+  border-radius: var(--ifm-button-border-radius);
+  overflow: hidden;
+}
+.viewBtn {
+  min-height: 2.75rem;
+  padding: 0 1rem;
+  border: 0;
+  background: transparent;
+  color: var(--ifm-font-color-base);
+  font: inherit;
+  cursor: pointer;
+}
+.viewBtn + .viewBtn {
+  border-left: 1px solid var(--ifm-color-emphasis-300);
+}
+.viewBtn[aria-pressed='true'] {
+  background: var(--ifm-color-primary);
+  color: var(--ifm-color-white);
+}
+.listHead {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  margin-bottom: 1.5rem;
+}
+.grid {
+  display: grid;
+  gap: 1rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+@media (min-width: 640px) {
+  .grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (min-width: 997px) {
+  .grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+}
+.tile {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+  height: 100%;
+  padding: 1.25rem;
+}
+.pills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+}
+.rows {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  border-top: 1px solid var(--ifm-color-emphasis-200);
+}
+.row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 1rem;
+  padding: 1rem 0;
+  border-bottom: 1px solid var(--ifm-color-emphasis-200);
+}
+.rowText {
+  min-width: 0;
+  flex: 1;
+}
+/* The same rule as the band's track: a scroller contains its own absolutely positioned words. */
+.tableWrap {
+  position: relative;
+  overflow-x: auto;
+}
+.note {
+  max-width: 65ch;
+  margin-top: 1.5rem;
+  font-size: 0.9rem;
+  color: var(--ifm-color-emphasis-700);
+}
+.headGrid {
+  display: grid;
+  gap: 2.5rem;
+}
+@media (min-width: 997px) {
+  .headGrid { grid-template-columns: 7fr 5fr; gap: 4rem; }
+}
+.record {
+  margin: 0;
+  padding: 0.5rem 1.5rem;
+}
+.record > div {
+  padding: 0.75rem 0;
+  border-bottom: 1px solid var(--ifm-color-emphasis-200);
+}
+.record > div:last-child {
+  border-bottom: 0;
+}
+.recordKey {
+  font-family: var(--ifm-font-family-monospace);
+  font-size: 0.75rem;
+  text-transform: uppercase;
+  color: var(--ifm-color-emphasis-700);
+}
+.recordValue {
+  margin: 0.25rem 0 0;
+}
+.timeline {
+  margin: 2rem 0 0;
+  padding: 0;
+  list-style: none;
+  border-top: 1px solid var(--ifm-color-emphasis-200);
+}
+.timeline li {
+  display: grid;
+  gap: 0.5rem;
+  padding: 1rem 0;
+  border-bottom: 1px solid var(--ifm-color-emphasis-200);
+}
+@media (min-width: 640px) {
+  .timeline li { grid-template-columns: 3fr 9fr; }
+}
+.today {
+  margin: auto 0 0;
+  padding-top: 0.75rem;
+  border-top: 1px solid var(--ifm-color-emphasis-200);
+  font-size: 0.9rem;
+}
+.cardLink,
+.cardLink:hover {
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+  height: 100%;
+  padding: 1.25rem;
+  color: inherit;
+  text-decoration: none;
+}
+.muted {
+  color: var(--ifm-color-emphasis-700);
+}

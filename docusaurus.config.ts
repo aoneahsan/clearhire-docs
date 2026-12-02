@@ -4,10 +4,13 @@ import { themes as prismThemes } from 'prism-react-renderer';
 import type { Config } from '@docusaurus/types';
 import type * as Preset from '@docusaurus/preset-classic';
 import discoveryFeed from './src/plugins/discoveryFeed';
+import ecosystemPages from './src/plugins/ecosystemPages';
 import faqSchema from './src/plugins/faqSchema';
 import { BLOG_DESCRIPTION, BLOG_PATH, BLOG_TITLE } from './src/data/blog';
 import {APPS_LASTMOD, OTHER_PLATFORMS, platformHref} from './src/data/platforms';
 import ownerProfile from './src/data/owner-profile.json';
+import ecosystemCopy from './src/data/ecosystem-copy.en.json';
+import { ECOSYSTEM_LASTMOD } from './src/data/ecosystemMeta';
 
 // ---------------------------------------------------------------------------
 // ClearHire — Documentation site config
@@ -22,6 +25,15 @@ const ORG_ID = `${APP_URL}/#organization`;
 const PERSON_ID = `${ownerProfile.person.url}/#person`;
 const ZAIONS_ID = `${ownerProfile.organization.url}/#organization`;
 const PLAY_URL = platformHref('android');
+/* /ecosystem/ and /about-developer/ are pages of their own (AMENDMENT 54): dated by the day their words were written. The
+   22 /ecosystem/<id>/ pages name the app's page as canonical and stay out of this sitemap (ignorePatterns). */
+const STANDALONE = new Set([`${SITE_URL}/ecosystem/`, `${SITE_URL}/about-developer/`]);
+/* The credit every product's footer carries (fleet law 2026-11-25, AMENDMENT 54), in the app's vendored words. */
+const FOOTER_CREDIT = [
+  `<span>${ecosystemCopy.common.footer.credit.replace('{{year}}', String(new Date().getFullYear()))}</span>`,
+  `<a href="/about-developer/">${ecosystemCopy.common.footer.aboutDeveloper}</a>`,
+  `<a href="/ecosystem/">${ecosystemCopy.common.footer.moreFromZaions}</a>`,
+].join(' · ');
 
 /**
  * Whether blog/ holds a post yet. Until it does, the blog stays off: an empty blog page would sit in sitemap.xml with
@@ -272,7 +284,7 @@ const config: Config = {
           priority: null,
           // /search is a utility page with no indexable content of its own. The blog's tag, author, archive and later
           // list pages only repeat its posts; each post is listed once, by its own URL.
-          ignorePatterns: ['/search', '/blog/tags/**', '/blog/authors/**', '/blog/archive', '/blog/page/**'],
+          ignorePatterns: ['/search', '/blog/tags/**', '/blog/authors/**', '/blog/archive', '/blog/page/**', '/ecosystem/*/'],
           /* A lastmod on EVERY URL. The doc pages and blog posts carry their git date; the pages that list them
              (/, /sitemap, /feed) take the newest date of what they list, and /blog the newest of its posts. An
              undated URL fails the build, so commit a page or a post before building. */
@@ -294,12 +306,13 @@ const config: Config = {
                 !item.lastmod &&
                 !listing.has(item.url) &&
                 item.url !== `${SITE_URL}/apps/` &&
+                !STANDALONE.has(item.url) &&
                 !(item.url === blogUrl && newestPost !== null),
             );
             if (undated.length > 0) throw new Error(`sitemap: undated ${undated.map((i) => i.url).join(', ')}`);
             const lastmod: string = newest;
             const listedDate = (url: string): string =>
-              url === `${SITE_URL}/apps/` ? APPS_LASTMOD : url === blogUrl && newestPost !== null ? newestPost : lastmod;
+              url === `${SITE_URL}/apps/` ? APPS_LASTMOD : STANDALONE.has(url) ? ECOSYSTEM_LASTMOD : url === blogUrl && newestPost !== null ? newestPost : lastmod;
             return items.map((item) => (item.lastmod ? item : { ...item, lastmod: listedDate(item.url) }));
           },
         },
@@ -307,7 +320,7 @@ const config: Config = {
     ],
   ],
 
-  plugins: [discoveryFeed, faqSchema],
+  plugins: [discoveryFeed, faqSchema, ecosystemPages],
 
   themeConfig: {
     image: 'img/social-card.png',
@@ -429,7 +442,7 @@ const config: Config = {
           ],
         },
       ],
-      copyright: `Copyright © ${new Date().getFullYear()} an independent developer, the ClearHire team. Built with Docusaurus.`,
+      copyright: FOOTER_CREDIT,
     },
     prism: {
       theme: prismThemes.github,

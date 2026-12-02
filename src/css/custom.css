@@ -28,6 +28,15 @@
   /* Soft accent surfaces used by callouts + hero strips */
   --ch-surface-verified: rgba(34, 197, 94, 0.07);
   --ch-surface-brand: rgba(14, 165, 233, 0.06);
+
+  /* More from Zaions: the band inverts this site's own surface — the dark theme's slate on a light page — so it
+     stands apart without borrowing another product's colours. */
+  --ch-band-bg: #0f172a;
+  --ch-band-card: #111a2c;
+  --ch-band-fg: #e2e8f0;
+  --ch-band-muted: #94a3b8;
+  --ch-band-rule: rgba(226, 232, 240, 0.22);
+  --ch-band-accent: #38bdf8;
 }
 
 /* Dark mode — keep the brand recognisable, raise contrast */
@@ -45,6 +54,13 @@
   --ifm-background-surface-color: #111a2c;
 
   --docusaurus-highlighted-code-line-bg: rgba(56, 189, 248, 0.18);
+
+  --ch-band-bg: #ffffff;
+  --ch-band-card: #f8fafc;
+  --ch-band-fg: #0f172a;
+  --ch-band-muted: #475569;
+  --ch-band-rule: rgba(15, 23, 42, 0.16);
+  --ch-band-accent: #0284c7;
 }
 
 /* Subtle entrance animation (CSS-only, respects reduced motion) */

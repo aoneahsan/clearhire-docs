@@ -10,6 +10,8 @@ import { join, relative } from 'node:path';
 import { describe, expect, it } from 'vitest';
 
 import config from '../../docusaurus.config';
+import roster from '../data/ecosystem.json';
+import { CURRENT_PRODUCT_ID } from '../data/ecosystemMeta';
 import { faqPairs } from '../plugins/faqSchema';
 
 const BUILD = join(process.cwd(), 'build');
@@ -94,6 +96,19 @@ describe('the built docs site, as a crawler reads it', () => {
 
   it('publishes no generated tag pages (SA-P32)', () => {
     expect(walk(BUILD).filter((file) => /(^|\/)tags\//.test(file))).toStrictEqual([]);
+  });
+
+  it('submits /ecosystem/ and /about-developer/, and keeps each product page out with the app as its one canonical', () => {
+    expect(submitted).toEqual(expect.arrayContaining([`${ORIGIN}/ecosystem/`, `${ORIGIN}/about-developer/`]));
+    expect(submitted.filter((url) => /\/ecosystem\/[^/]+\/$/.test(url))).toStrictEqual([]);
+    const ids = roster.products.map((product) => product.id).filter((id) => id !== CURRENT_PRODUCT_ID);
+    expect(ids.length).toBeGreaterThan(20);
+    const wrong = ids.flatMap((id) => {
+      const html = read(`ecosystem/${id}/index.html`);
+      const canonicals = [...html.matchAll(/<link[^>]*rel=canonical[^>]*href=([^ >]+)/g)].map((m) => m[1]?.replace(/"/g, ''));
+      return canonicals.length === 1 && canonicals[0] === `https://clearhire.aoneahsan.com/ecosystem/${id}` ? [] : [`${id}: ${canonicals.join(',')}`];
+    });
+    expect(wrong).toStrictEqual([]);
   });
 
   it('points every docs link in llms.txt at a built page, in the slashed form', () => {

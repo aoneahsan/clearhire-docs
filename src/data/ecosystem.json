@@ -1,0 +1,196 @@
+{
+  "source": "projects-finalization-record",
+  "sourceCommit": "f7d5427",
+  "vendored": "2026-12-01",
+  "file": "ecosystem/products.json",
+  "products": [
+    {
+      "id": "achat",
+      "name": "AchatAI",
+      "liveUrl": "https://achat.aoneahsan.com",
+      "docsUrl": "https://achat-docs.aoneahsan.com",
+      "platforms": {
+        "playStore": "https://play.google.com/store/apps/details?id=com.aoneahsan.achat"
+      }
+    },
+    {
+      "id": "callvault",
+      "name": "CallVault",
+      "liveUrl": "https://callvault.aoneahsan.com",
+      "docsUrl": "https://callvault-docs.aoneahsan.com",
+      "platforms": {}
+    },
+    {
+      "id": "capacitor-auth-manager",
+      "name": "Capacitor Auth Manager",
+      "liveUrl": "https://www.npmjs.com/package/capacitor-auth-manager",
+      "docsUrl": "https://capacitor-auth-manager-docs.aoneahsan.com",
+      "platforms": {
+        "npm": "https://www.npmjs.com/package/capacitor-auth-manager"
+      }
+    },
+    {
+      "id": "eatthis",
+      "name": "Eat This",
+      "liveUrl": "https://eatthis.aoneahsan.com/",
+      "docsUrl": "https://eatthis-docs.aoneahsan.com/",
+      "platforms": {}
+    },
+    {
+      "id": "empora",
+      "name": "Empora",
+      "liveUrl": "https://empora.aoneahsan.com",
+      "docsUrl": "https://empora-docs.aoneahsan.com",
+      "platforms": {}
+    },
+    {
+      "id": "habitforge",
+      "name": "HabitForge",
+      "liveUrl": "https://habitforge.aoneahsan.com",
+      "docsUrl": "https://habitforge-docs.aoneahsan.com",
+      "platforms": {
+        "playStore": "https://play.google.com/store/apps/details?id=com.aoneahsan.habitforge"
+      }
+    },
+    {
+      "id": "labflow",
+      "name": "LabFlow",
+      "liveUrl": "https://labflow.aoneahsan.com",
+      "docsUrl": "https://labflow-docs.aoneahsan.com",
+      "platforms": {
+        "playStore": "https://play.google.com/store/apps/details?id=com.aoneahsan.labflow"
+      }
+    },
+    {
+      "id": "lifewell",
+      "name": "LifeWell",
+      "liveUrl": "https://lifewell.aoneahsan.com",
+      "docsUrl": "https://lifewell-docs.aoneahsan.com",
+      "platforms": {
+        "playStore": "https://play.google.com/store/apps/details?id=com.aoneahsan.lifewell"
+      }
+    },
+    {
+      "id": "linux-cleanup",
+      "name": "linux-cleanup",
+      "liveUrl": "https://linux-cleanup.aoneahsan.com/",
+      "docsUrl": "https://linux-cleanup-docs.aoneahsan.com/",
+      "platforms": {
+        "web": "https://linux-cleanup.aoneahsan.com/",
+        "desktop": "https://github.com/aoneahsan/linux-cleanup/releases/latest",
+        "npm": "https://www.npmjs.com/package/linux-cleanup",
+        "docs": "https://linux-cleanup-docs.aoneahsan.com/",
+        "github": "https://github.com/aoneahsan/linux-cleanup"
+      }
+    },
+    {
+      "id": "macleanup",
+      "name": "macleanup",
+      "liveUrl": "https://github.com/aoneahsan/macleanup",
+      "docsUrl": null,
+      "platforms": {}
+    },
+    {
+      "id": "native-update",
+      "name": "Native Update",
+      "liveUrl": "https://nativeupdate.aoneahsan.com",
+      "docsUrl": "https://nativeupdate-docs.aoneahsan.com",
+      "platforms": {
+        "npm": "https://www.npmjs.com/package/native-update"
+      }
+    },
+    {
+      "id": "netcage",
+      "name": "NetCage",
+      "liveUrl": "https://netcage.aoneahsan.com",
+      "docsUrl": "https://netcage-docs.aoneahsan.com",
+      "platforms": {}
+    },
+    {
+      "id": "pregnancypal",
+      "name": "PregnancyPal",
+      "liveUrl": "https://pregnancypal.aoneahsan.com",
+      "docsUrl": "https://pregnancypal-docs.aoneahsan.com",
+      "platforms": {
+        "playStore": "https://play.google.com/store/apps/details?id=com.aoneahsan.pregnancypal"
+      }
+    },
+    {
+      "id": "rentparty",
+      "name": "RentParty",
+      "liveUrl": "https://rentparty.aoneahsan.com",
+      "docsUrl": "https://rentparty-docs.aoneahsan.com",
+      "platforms": {
+        "playStore": "https://play.google.com/store/apps/details?id=com.aoneahsan.rentparty"
+      }
+    },
+    {
+      "id": "smsapp",
+      "name": "SMS App",
+      "liveUrl": "https://smsapp.aoneahsan.com",
+      "docsUrl": "https://smsapp-docs.aoneahsan.com",
+      "platforms": {
+        "playStore": "https://play.google.com/store/apps/details?id=com.aoneahsan.smsapp"
+      }
+    },
+    {
+      "id": "strata-storage",
+      "name": "Strata Storage",
+      "liveUrl": "https://www.npmjs.com/package/strata-storage",
+      "docsUrl": "https://stratastorage-docs.aoneahsan.com",
+      "platforms": {
+        "npm": "https://www.npmjs.com/package/strata-storage"
+      }
+    },
+    {
+      "id": "tilawah",
+      "name": "Tilawah",
+      "liveUrl": "https://tilawah.aoneahsan.com",
+      "docsUrl": null,
+      "platforms": {}
+    },
+    {
+      "id": "trizlink",
+      "name": "Trizlink",
+      "liveUrl": "https://trizlink.com",
+      "docsUrl": "https://docs.trizlink.com",
+      "platforms": {
+        "playStore": "https://play.google.com/store/apps/details?id=com.trizlink.app"
+      }
+    },
+    {
+      "id": "video-controls-plus",
+      "name": "Video Controls Plus",
+      "liveUrl": "https://vcpeai.aoneahsan.com",
+      "docsUrl": "https://vcpeai-docs.aoneahsan.com",
+      "platforms": {
+        "chromeWebStore": "https://chromewebstore.google.com/detail/ihafdbecgnhendhckoknblmcminoikdb"
+      }
+    },
+    {
+      "id": "waylock",
+      "name": "Waylock",
+      "liveUrl": "https://waylock.aoneahsan.com",
+      "docsUrl": "https://waylock-docs.aoneahsan.com",
+      "platforms": {}
+    },
+    {
+      "id": "windowsweep",
+      "name": "windowsweep",
+      "liveUrl": "https://windowsweep.aoneahsan.com",
+      "docsUrl": null,
+      "platforms": {}
+    },
+    {
+      "id": "ztools",
+      "name": "ZTools",
+      "liveUrl": "https://ztools.zaions.com",
+      "docsUrl": "https://ztools-docs.zaions.com",
+      "platforms": {
+        "playStore": "https://play.google.com/store/apps/details?id=com.zaions.ztools",
+        "chromeWebStore": "https://chromewebstore.google.com/detail/ztools-text-utility-tools/olkionpeobbpgmlfigafppbkniomelle"
+      }
+    }
+  ],
+  "fields": "id, name, liveUrl, docsUrl, platforms: what the app reads. Facts, palettes and categories stay in the record; the app renders its own catalogue lines."
+}
