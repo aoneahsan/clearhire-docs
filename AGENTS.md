@@ -30,20 +30,23 @@ Public Docusaurus documentation site for the **ClearHire** app.
 | Build gates | `yarn gates` = fresh strict typecheck + type-aware lint + production build + SEO contract |
 | Baseline | 24 published pages (+ `MANUAL-TASKS.md`, excluded); 0 pages name Firebase/Firestore as the backend; 0 pages claim there is no paid tier (a house rule — never write it). Since 2026-09-12 the build also emits `/feed.xml` from the pages' dates (`src/plugins/discoveryFeed.ts`) and serves an IndexNow key file from `static/` |
 
-## 🔴 Verified product facts (2026-07-21) — do not regress these
+## 🔴 Verified product facts (re-verified 2026-12-03 against the app and live checks) — do not regress these
 
 - **Sign-in is Google-only.** There is no email/password registration.
 - **iOS does not exist** — no build, not in review, no date. Never write "in development".
-- **The browser extension is built (v1.1.1) but published nowhere.** Chrome Web Store submission is
-  pending. It supports **LinkedIn, Indeed, Glassdoor only** (never Workable/Greenhouse/Lever, never
-  "25+ sites"), its data is browser-local and does **not** sync to a ClearHire account, and its
-  analytics are opt-in and off by default. Never link a store URL that does not exist yet.
-- **App analytics** (Firebase, Amplitude, Microsoft Clarity) have **no** user opt-out — only the
-  extension's analytics are opt-in.
-- **Pricing:** three plans — Free, Pro and Team (Free is a plan, not a trial; paid plans are bought on the web, the
-  Android app never sells one); a separate paid **white-label license** also exists. Never write that the app costs nothing.
-- **Versions:** docs describe the 1.10.x line. 1.9.0/1.9.1 were never published — do not cite them.
-  The Play listing is authoritative for the published Android version.
+- **There is no browser extension.** A 1.x prototype was never published to any store and was dropped in 2.0
+  (`docs/features/browser-extension.md` says what to use instead). Never link a store URL for one.
+- **App analytics** (Google Analytics 4, Amplitude, Sentry; Microsoft Clarity on signed-out pages only, stopping at
+  sign-in) run for everyone and have **no** user opt-out (OD-313). The provider list mirrors the app's Privacy Policy.
+- **Pricing:** three plans — Free, Pro and Team. Free is a plan, not a trial. Card payments are off (OD-295): Pro and
+  Team are requested in the app and the ClearHire team sets them up on the account; the Android app never sells one. A
+  separate paid **white-label licence** exists, paid by Wise transfer. Never write that the app costs nothing.
+- **Versions:** the docs describe the rebuild, version 2 and later (2.15.0 reached Google Play on 27 October 2026).
+  1.9.0/1.9.1 were never published — do not cite them. The Play listing is authoritative for the published Android
+  version.
+- **No streaks.** Gamification is challenges, badges, levels and an opt-in leaderboard; points come from finishing a
+  challenge, never from opening the app.
+- **The developer platform is live** since 20 November 2026: API, MCP server, webhooks, calendar feed, two-step sign-in.
 - **Support link** is always
   `https://aoneahsan.com/payment?project-id=clearhire&project-identifier=com.aoneahsan.clearhire`.
 
@@ -108,6 +111,10 @@ Full rule + private/public protocol: `~/.claude/rules/project-config.md`.
 `Gitignore Last Verified: 2026-10-13` — generated `supabase/.temp/` CLI metadata is ignored and stays local; no CLI state is published.
 
 ## Last Updated
+
+2026-12-03 — the verified-facts block re-checked against the app: no browser extension (dropped in 2.0), the
+analytics providers and their no-opt-out rule, plans requested in the app (card payments off), the rebuild's version
+line, no streaks, and the live developer platform. The old block had sent pages back to stale facts.
 
 2026-12-02 — Node 26.14.0, Yarn 4.19.0, latest compatible package graph, strict TypeScript 7, and type-aware Oxlint. Local gates now include eight built-site SEO checks.
 
