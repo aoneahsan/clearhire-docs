@@ -8,68 +8,94 @@ sidebar_label: Quick Start
 
 # ClearHire Quick Start: From Sign-Up to Your First Resume
 
-The ClearHire quick start is a short, numbered path that takes you from creating an account to exporting your first resume in one sitting. It assumes nothing beyond a browser or the Android app, and every step here links to a deeper guide if you want more detail. The goal is a working profile and a downloadable CV in well under an hour.
+The ClearHire quick start is four steps: press **Continue with Google**, answer a first-run screen that asks what you
+are here for and what to call you, fill in your profile, and export a resume built from it. The app puts the first two
+at about a minute. Nothing is published, shared or emailed to anyone while you do them, and your profile stays
+private until you publish it.
 
-You can follow along in the web app at [clearhire.aoneahsan.com](https://clearhire.aoneahsan.com) or in the [Android app](https://play.google.com/store/apps/details?id=com.aoneahsan.clearhire). Both share the same account, so progress syncs.
+Use the web app at [clearhire.aoneahsan.com](https://clearhire.aoneahsan.com) or the
+[Android app](https://play.google.com/store/apps/details?id=com.aoneahsan.clearhire). Both use the same account.
 
-## Step 1: Create your account
+Some of ClearHire needs no account at all. The ATS checker, the salary calculator, the resume templates and anyone’s
+public profile work signed out. Building and exporting a resume, claiming a role for a company to countersign, and
+tracking applications across 12 stages need you signed in.
 
-1. Open the [web app](https://clearhire.aoneahsan.com) or launch ClearHire on Android.
-2. Choose **Continue with Google** — this is the only sign-in method. There is no email-and-password registration; signing in with Google creates your account if you do not have one.
-3. Confirm you are signed in — your name or avatar appears in the header.
+## Step 1: Sign in with Google
 
-Your account is what stores your profile, resumes, applications, and verification requests, so this step is required before you can save anything.
+1. Open the [web app](https://clearhire.aoneahsan.com), or ClearHire on Android.
+2. Press **Continue with Google**. It is the only way in: ClearHire has no password for you to set, and none to
+   reset. The first sign-in creates your account.
+3. On the web, Google sends you back to ClearHire once you have chosen an account. In the Android app, the phone’s
+   own Google sign-in opens instead.
 
-## Step 2: Complete your profile
+## Step 2: Answer the first-run questions
 
-Your profile is the single source of truth that feeds every resume you generate. Fill in as much as you can across the seven sections:
+The first-run screen asks what you are here for: **Looking for work**, **Representing a company** or **Both**. Then
+it asks your name, a little context, and shows a review before you finish. Representing a company needs a work email
+on the company’s own domain.
 
-1. Add at least one **work experience** entry (title, company, dates, and a few bullet points).
-2. Add your **education**.
-3. Add **skills** — these power [job search](/features/job-search) filters and the [ATS checker](/guides/ats-resume-checker).
-4. Optionally add **projects**, **languages**, **certifications**, and **awards**.
+**Skip for now** is allowed. The setup stays available from your profile, and most of ClearHire works with an empty
+profile. Verified employment is the part that does not.
 
-A fuller profile produces a stronger resume and better job matches. See [create your profile](/getting-started/create-your-profile) for what each section is for.
+## Step 3: Fill in your profile
 
-## Step 3: Build and export a resume
+1. Add each role you held under **Experience**: title, company and dates. Month accuracy is enough, because companies
+   confirm the month, not the day. Experience is the only section a company can countersign.
+2. Add **Education** and **Skills**. A screening reader looks at skills first, so name the skill itself rather than
+   its category.
+3. Add **Projects**, **Languages**, **Certifications** and **Awards** where they apply.
+4. Put each section in the order you want. That order is used on your public page and in every resume.
 
-1. Open the [resume builder](/features/resume-builder).
-2. Pick a professional **template**.
-3. Choose which profile **sections** to include and in what order.
-4. **Preview** the result.
-5. **Export** as **PDF** (for sending to employers) or **DOCX** (for further editing).
+[Create your profile](/getting-started/create-your-profile) explains each of the seven sections.
 
-Need help choosing a format? Read [export your resume as PDF or DOCX](/guides/export-resume-pdf-docx). For the full walk-through, see [build your first resume](/getting-started/build-your-first-resume).
+## Step 4: Build and export a resume
 
-## Step 4 (optional): Verify a past role
+1. Open the [resume builder](/features/resume-builder) and start a resume. It is filled from your profile, so nothing
+   is typed twice.
+2. Pick a **template**. Switching one never loses text; the same sections are laid out differently.
+3. Reorder sections, switch them off or edit them in place. The preview draws page breaks where the export will put
+   them.
+4. **Export** as PDF, Word DOCX, Markdown, HTML, JSON or XML, or share a link instead.
 
-If you want a previous job countersigned, open that experience entry and [request employment verification](/guides/request-employment-verification). Your former employer receives the request and can confirm it. It is not an identity check and it is not an endorsement: the company confirmed that you worked there, not that you were good at it.
+[Export your resume as PDF or DOCX](/guides/export-resume-pdf-docx) helps you choose between the two formats
+recruiters ask for. [Build your first resume](/getting-started/build-your-first-resume) is the longer walk-through.
 
 ## What to do after the basics
+
+Want a role countersigned? Open it under Experience and
+[ask the company to confirm it](/guides/request-employment-verification). The company has seven days to answer. A
+countersignature confirms the title, the company and the dates. It is not a reference: the company confirmed that you
+worked there, not that you were good at it.
 
 | Goal | Where to go |
 | --- | --- |
 | Track jobs you apply to | [Application tracking](/features/applications-tracking) |
-| Improve resume keyword match | [ATS resume checker](/guides/ats-resume-checker) |
-| Write a cover letter fast | [Career tools](/features/career-tools) |
-| Review a past employer | [Company reviews](/features/company-reviews) |
-| Post a job (as a company) | [ClearHire for companies](/features/for-companies) |
+| Check a resume against a job advert | [ATS resume checker](/guides/ats-resume-checker) |
+| Find your way around a page | [Page tours](/features/page-tours-and-walkthrough) |
+| Use ClearHire on a phone | [The phone app view](/features/phone-app-view) |
+| Look something up quickly | [ClearHire FAQ](/faq) |
+| Post a job as a company | [ClearHire for companies](/features/for-companies) |
 
 ## FAQ
 
 ### How long does the quick start take?
-Creating an account takes a minute. A useful profile takes 15–30 minutes depending on how much history you add. Exporting a resume after that is near-instant.
+The app puts signing in and the first-run questions at about a minute. The profile takes as long as your history
+does. A resume can be started at any point, and each profile entry appears in it, ready to switch on.
 
-### Can I use Google sign-in on both web and Android?
-Yes. On the web, sign-in uses a Google popup; on Android it uses the native Google sign-in flow. Both land you on the same ClearHire account.
+### Is Google sign-in the same on the web and on Android?
+It reaches the same account. On the web, Google sends you back to ClearHire after you choose an account; on Android,
+the phone’s own Google sign-in opens.
 
 ### Do I have to fill in every profile section?
-No. Only the sections you want on a resume matter. Experience and skills are the most useful to complete first; projects, awards, and certifications are optional.
+No. Fill in what you want on a resume. Awards stays visible even when it is empty, so you know it exists.
 
 ### Will my resume save automatically?
-Your profile data is saved to your account. When you export a resume, the file downloads to your device; the underlying profile content stays in ClearHire so you can regenerate it anytime.
+Your profile and your resumes are saved to your account. An exported file is a copy: editing the resume tomorrow does
+not change the PDF a company already has, which is the argument for sharing a link when you can.
 
-### Is the quick start different on Android?
-The steps are the same. The Android app uses native sign-in and native file handling for exports, but the profile and resume builder work identically.
+### What is ClearHire, in one paragraph?
+A resume builder and job platform where a named person at a past employer can countersign the roles on your
+profile: the title, the company and the dates. [What ClearHire is](/intro) covers what it does and what it will not
+claim.
 
 > Built and maintained by [the ClearHire team](/about-the-author) — [aoneahsan.com](https://aoneahsan.com) · [GitHub](https://github.com/aoneahsan).

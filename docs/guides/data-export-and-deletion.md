@@ -8,64 +8,97 @@ sidebar_label: Data Export & Deletion
 
 # Export or Delete Your ClearHire Data
 
-Data export and deletion in ClearHire are the controls that let you take a copy of your information and permanently remove your account and data when you choose to. ClearHire stores your career data so the product can work across devices, and you remain in control of that data — you can export what you want to keep and delete the rest through the in-app flow.
+To leave ClearHire with your data, export first and delete second. The export is built in your browser at
+`/settings/export`, as one JSON file or a readable folder of CSV files, and it deletes nothing. Deletion takes effect
+immediately and runs in three steps: your uploaded files, then the account and everything in it, then signing you out.
+Nothing can be recovered afterwards. If you only want to stop being findable, turning off your public profile and your
+published resume links does that, and can be undone.
 
-## What ClearHire stores
+## Export your data
 
-Your account holds the data that powers the app, including:
+1. Open **Settings**, go to **Danger zone**, and press **Export my data**. It opens `/settings/export`.
+2. Choose a format:
+   - **JSON · complete**: every field, machine-readable, saved as `clearhire-export-YYYY-MM-DD.json`. This is the one
+     to keep.
+   - **Readable folder**: `clearhire-export-YYYY-MM-DD.zip`, holding a `README.html` and one CSV file for each table
+     that has rows. It opens without any special software and is slightly lossy on nested values.
+3. Press **Prepare my file**. It is built in your browser and saved to your downloads. No copy is uploaded, so there is
+   no link to expire.
 
-- Your [profile](/features/profile-management) (experience, education, projects, skills, languages, certifications, awards)
-- Resumes you build and related settings
-- [Applications](/features/applications-tracking) you track and their stages
-- [Reviews](/features/company-reviews) tied to verified employment
-- [Verification](/features/employment-verification) requests and confirmations
-- Files you upload (stored in FilesHub)
+The export does not count against your monthly export allowance. Only you can make it: nobody at ClearHire can
+generate it on your behalf, no admin screen offers it, and whoever pays for your seat in a Team workspace cannot export
+you.
 
-For the full list of what is stored and which providers are involved, see the [privacy summary](/privacy).
+**What the file holds:** your profile and preferences; the seven profile sections (experience, education, projects,
+skills, languages, certifications and awards); your resumes and cover letters; your portfolio items, portfolio links
+and video resumes; and your usage counts.
 
-## Exporting your data
+**What it does not hold:** your roles are in the file, but whether each was countersigned, declined or is still
+waiting is not. Applications, job alerts, saved tool results, messages and reviews are not in it either. Copy anything
+you need from those screens before you delete. Identity-verification documents are never exported.
 
-Before deleting anything, take copies of what you want to keep:
+## Keep what the export cannot carry
 
-1. **Export your resumes** as [PDF or DOCX](/guides/export-resume-pdf-docx) — these are your most portable artifacts.
-2. **Save important details** from your profile and tracked applications that you may want to reference later.
-3. **Keep records** of any verified roles or reviews you care about.
+- **Your resumes as files.** Export each one you want as a PDF or DOCX; see
+  [export your resume as PDF or DOCX](/guides/export-resume-pdf-docx). Those exports count against your monthly
+  allowance; the data export does not.
+- **Your countersigned records.** Note them down. Their public identifiers stop resolving once the records are gone.
+- **Forum posts you want gone.** Delete those first. After deletion they stay up as “Deleted user”, and nothing links
+  them back to you, so nobody can tell any more which ones were yours.
 
-Exported resume files live on your device and are unaffected by account deletion.
+## Delete your account
 
-## Deleting your account and data
+There are two ways in, and both run the same deletion:
 
-ClearHire provides an in-app account-deletion flow. To remove your account and associated data:
+- **Settings → Danger zone → Delete my account.** Type `DELETE` to confirm, then press **Delete permanently**.
+- **The [data deletion page](https://clearhire.aoneahsan.com/data-deletion)** in the app. It asks you to sign in, so
+  it knows the account is yours, lists what will be destroyed, and asks you to type `DELETE` before the button works.
 
-1. Open your account or settings area in the [web app](https://clearhire.aoneahsan.com) or [Android app](https://play.google.com/store/apps/details?id=com.aoneahsan.clearhire).
-2. Find the **delete account** option in the account/privacy controls.
-3. Confirm the deletion as prompted.
+Deletion then runs in three steps, in this order. The data deletion page shows each one while it runs:
 
-Deletion is significant: once your account and data are removed, the information in ClearHire is gone, so export anything you need first. Files uploaded to FilesHub are removed as part of the deletion of your data.
+1. **Uploaded files.** If this step fails, nothing has been deleted.
+2. **The account and everything in it.** This step either completes or does nothing. If it fails, your uploaded files
+   are gone and everything else is untouched.
+3. **Signed out on this device.**
 
-## Honest notes
+If a step fails, the account still exists and you are still signed in. On the data deletion page, **Retry the
+deletion** runs it again, and if it fails a second time the page gives an address to email, and the deletion is
+completed by hand. Lost access to your
+Google account? The deletion page has **Email a deletion request** under *If you cannot sign in*; expect to be asked
+something only the account holder would know.
 
-- **Export does not happen automatically** when you delete — take your copies first.
-- **Deletion is meant to be permanent.** Treat it as final rather than a pause.
-- **Some records tied to other parties** (for example, a confirmation an employer made) follow ClearHire's data handling; the authoritative rules are in the in-app policy.
+## What deletion keeps
 
-For the binding details on retention and your rights, read the in-app policy at [clearhire.aoneahsan.com/privacy](https://clearhire.aoneahsan.com/privacy), summarized in the [privacy overview](/privacy).
+- **Forum posts and comments** stay, with the author shown as “Deleted user”. Removing them would strand every reply.
+- **Two record types survive your account:** identity-verification disputes, kept as a fraud-prevention record for up
+  to 2 years, and abuse and message reports, kept as a moderation record. Neither contains your profile.
+- **A company’s own record.** A company that countersigned one of your roles keeps its own record of what it
+  confirmed, in its own systems. ClearHire cannot reach into a former employer’s files.
+- **Other people’s messages.** Your side of every thread is deleted. What the other person wrote stays with their
+  account.
+
+The [privacy summary](/privacy) lists what ClearHire stores and which providers are involved. The binding retention
+rules are in the app’s privacy policy at [clearhire.aoneahsan.com/privacy](https://clearhire.aoneahsan.com/privacy).
 
 ## FAQ
 
-### How do I delete my account?
-Use the in-app account-deletion flow in the account or settings area of the web or Android app, then confirm. Export anything you want to keep first.
+### Can I get my account back after deleting it?
+No. There is no recovery window and no backup ClearHire will restore from. Export what you might want later before
+you start.
 
-### Will deleting my account remove my uploaded files?
-Yes. Files stored in FilesHub are removed as part of deleting your data.
+### Does uninstalling the Android app delete my account?
+No. Uninstalling removes the app from your phone and nothing else. Deleting the account works the same from the app
+and from the website.
 
-### Can I get my data back after deletion?
-Deletion is intended to be permanent. There is no built-in undo, so export your resumes and important details beforehand.
+### Do I have to delete everything to stop appearing in search?
+No. Turning off your public profile and any published resume links removes you from public view, and you can turn
+them back on. Deletion cannot be undone.
 
-### How do I keep a copy of my resumes?
-Export them as [PDF or DOCX](/guides/export-resume-pdf-docx). Those files stay on your device after you delete your account.
+### Does exporting change anything in my account?
+No. Taking a copy deletes nothing, no link stops working, and no company loses the confirmation it gave you.
 
-### Where is the authoritative privacy policy?
-In-app at [clearhire.aoneahsan.com/privacy](https://clearhire.aoneahsan.com/privacy). This docs site provides a plain-language [summary](/privacy), not the legal policy.
+### What happens if deletion stops partway?
+The data deletion page names the step that failed, and the account still exists. The order above means nothing is left
+half-deleted; the [ClearHire FAQ](/faq) has the short version.
 
 > Built and maintained by [the ClearHire team](/about-the-author) — [aoneahsan.com](https://aoneahsan.com) · [GitHub](https://github.com/aoneahsan).

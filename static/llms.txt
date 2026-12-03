@@ -32,7 +32,7 @@ This `llms.txt` follows the [llmstxt.org](https://llmstxt.org) spec — a struct
 ## Getting Started
 
 - [Introduction](https://clearhire-docs.aoneahsan.com/intro/): What ClearHire is, who it's for, and how verified employment works.
-- [Quick Start](https://clearhire-docs.aoneahsan.com/getting-started/quick-start/): Create an account and build your first resume in minutes.
+- [Quick Start](https://clearhire-docs.aoneahsan.com/getting-started/quick-start/): Continue with Google, answer two first-run questions, fill in a profile, then export a resume built from it.
 - [Create Your Profile](https://clearhire-docs.aoneahsan.com/getting-started/create-your-profile/): The seven profile sections every resume is generated from.
 - [Build Your First Resume](https://clearhire-docs.aoneahsan.com/getting-started/build-your-first-resume/): Pick a template, choose sections, export to PDF or DOCX.
 

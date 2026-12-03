@@ -8,81 +8,106 @@ sidebar_label: FAQ
 
 # ClearHire FAQ
 
-This ClearHire FAQ is a collection of plain answers to the questions people most often ask about the app — covering pricing, accounts, verification, privacy, resume formats, platforms, and account deletion. If you want depth on a specific feature, follow the links into the [feature pages](/features/resume-builder) and [guides](/guides/export-resume-pdf-docx).
+This FAQ answers what the [app’s own questions page](https://clearhire.aoneahsan.com/faq) leaves open: how a paid
+plan is requested when there is no card form, why a company gets seven days to answer a verification request and a
+person gets three, what the export file holds, and how to reach your job search from a script, a calendar or an AI
+assistant. New to ClearHire? Start with [what ClearHire is](/intro).
 
-## Pricing and access
+## Plans and payment
 
-### Does ClearHire cost anything?
-There are three plans — **Free, Pro and Team** — and Free is a real plan rather than a trial. It
-covers building and exporting resumes, tracking applications, asking for employment verification, the
-career tools and the community, with limits on how many of some things you can hold at once. Pro and
-Team raise those limits; Team applies its limits to every seat in full rather than dividing them
-between seats.
+### How do I get Pro or Team when there is no card form?
+You request it. Settings → Plan has **Request this plan** on the Pro and Team cards, with **Request it monthly
+instead** beside it. The card then shows **Requested on** and the date. An admin sets the plan up on your account,
+and the card changes to **Granted on**. If the answer is no, the card says so, and you can ask again. The whole flow
+is in [requesting a paid plan](/features/paid-plans).
 
-**The current figures live on the pricing page in the app**, which is the only place they are
-authoritative — a price copied into documentation is a price that goes stale without anybody
-noticing.
+### Do companies pay anything?
+Not to be listed, to post roles or to answer a verification request. Listing a company is free and always will be,
+with no company tier and no promoted placement, and posting roles is unlimited on Free. The one paid company feature
+is talent search: finding candidates by countersigned employment, with saved searches, shortlists and contact
+requests. It needs Pro or Team. The rest is in [ClearHire for companies](/features/for-companies).
 
-ClearHire shows first-party promotions for the developer's other apps and uses no third-party ad
-networks. A separate paid white-label licence exists for organizations that want their own branded
-deployment; it has no effect on the public app.
+## Verification clocks
 
-### Do I need an account to use it?
-Yes. Because ClearHire saves your profile, resumes, applications, and verification requests, you sign in so your data persists and syncs across devices. **Sign-in is Google-only** — there is no email-and-password registration. If you do not want to use a Google account, ClearHire is not usable today.
+### Why does a company get seven days and a person only three?
+They are answering different questions. A company is asked to look something up, often in records that are years
+old, so a request you send it runs for seven days. A person is asked whether something about them is true, and
+already knows, so a record a company starts about you waits three days for your answer.
+[Employment verification](/features/employment-verification) sets out both clocks and all five states.
 
-### Does it cost anything for companies?
-Confirming a former employee's record is free and always will be — a company is doing ClearHire a
-favour by answering, and charging for that would be backwards. The [company](/features/for-companies)
-side's own tools sit under the same three plans as everything else, and a company that wants its own
-branded deployment licenses that separately.
+### What can I do while a request is waiting?
+Send a reminder, once every 24 hours; the deadline does not move. Cancel it, which puts the role back to Not claimed
+and leaves no trace at the company. Or wait. There are no read receipts, on purpose, so you see the delivery date and
+the time left, and nothing about who opened it until somebody answers.
 
-## Verification
+### How does a countersigned role look in a DOCX resume?
+As the words “Countersigned by”, the company and the date. Word cannot carry the link back to the record, so a reader
+can check that line only from your shared resume link, which is the one format that can prove anything.
+[The resume builder](/features/resume-builder) covers all six export formats.
 
-### How does employment verification work?
-You request verification of a specific role from your employer; an authorised contact confirms it; the role then shows as Countersigned. See [employment verification](/features/employment-verification) and the [how-to guide](/guides/request-employment-verification).
+## Your data
 
-### Does a countersignature prove I was a good employee?
-No. It confirms the role existed and was acknowledged by the employer. It does not rate performance, confirm salary, or validate seniority.
+### What is in the data export?
+Settings → Danger zone → **Export my data** opens `/settings/export`, which builds the file in your browser. Choose
+**JSON · complete**, saved as `clearhire-export-` plus the date, or **Readable folder**: a `.zip` holding a
+`README.html` and one CSV per table that has rows. It does not count against your monthly export allowance, and only
+you can make it; no admin screen offers it. What the file covers is listed in
+[data export and deletion](/guides/data-export-and-deletion).
 
-### What happens if my employer doesn't respond?
-The request has a timeout and lapses if unanswered. You can send a new request or choose a different contact — a lapsed request is not a rejection.
+### What happens if account deletion stops partway?
+Nothing is left half-deleted. Deletion runs in three steps, in this order: your uploaded files, then the account and
+everything in it, then signing you out on this device. The account is not touched until every file is gone, and the
+database step either completes or does nothing. If a step fails, the data deletion page names it, offers **Retry the
+deletion**, and gives an address to email so it can be finished by hand.
 
-## Privacy and data
+## Other apps
 
-### What data does ClearHire collect?
-It stores your profile, resumes, applications, reviews, and verification data, and uses providers for auth, analytics, and monitoring. See the [privacy summary](/privacy) for specifics.
+### Can I get my applications into a spreadsheet or my own code?
+Yes. Make an access key under Settings → Other apps and call the API. The key can do only what its scopes allow, and
+removing anything is a separate permission you tick yourself. To be told rather than ask, a
+[webhook](/developers/webhooks) tells your server the moment a stage changes. Both start at
+[ClearHire for developers](/developers).
 
-### Can employers see my data?
-You control what you export and send. Verification shares only what is needed with the employer you ask. Companies using [talent search](/features/for-companies) work within ClearHire's matching; you decide what to publish and which resumes to send.
+### Can I see my interviews in Google Calendar or Outlook?
+Yes. A [calendar feed](/developers/calendar-feed) puts your interviews and reminders in Google Calendar, Apple
+Calendar or Outlook. It reads those two things and nothing else.
 
-### Is my resume private?
-Your profile and resumes are tied to your account. A resume becomes visible to an employer only when you send or upload it. You choose who receives it.
+### Can Claude or ChatGPT read my job search?
+Yes, once you connect it to the [ClearHire MCP server](/developers/mcp) and approve what it may do on the consent
+page. Claude, ChatGPT, Claude Code and Cursor can all connect. An assistant acts as you, cannot remove anything until
+you confirm it inside ClearHire, and can never answer a verification request.
 
-### How do I delete my account?
-Use the in-app account-deletion flow in the account or settings area, then confirm. Export your resumes first. Details: [data export and deletion](/guides/data-export-and-deletion).
+## The app itself
 
-## Resumes and tools
+### Does ClearHire have streaks?
+No. Points come from finishing a challenge, never from opening the app, and they are never removed. There is no
+streak to break, nothing decays, and a level is never taken away. The rest is on the
+[challenges, badges and levels](/features/gamification) page.
 
-### PDF or DOCX — which should I use?
-Use PDF to apply (it preserves layout) and DOCX when the file needs editing. See [export PDF or DOCX](/guides/export-resume-pdf-docx).
+### Why does ClearHire look like an app on my phone?
+It picks the layout before the page appears. A phone browser on a touch screen up to 767 px wide, and the Android
+app, get the [phone app view](/features/phone-app-view): a top bar, a tab bar and one action under your thumb. A
+desktop window made narrow keeps the web layout.
 
-### What are reviews based on?
-Reviews are mutual and tied to a verified employment link, so they come from people who actually worked together. See [company reviews](/features/company-reviews).
+### How do I get a tour of the page I am on?
+Press **Take a tour of this page** in the header. The tour explains the page one part at a time, can be skipped at any
+step, and keeps its step in the address, so a link can open it partway through.
+[Page tours](/features/page-tours-and-walkthrough) lists the pages that have one.
 
-## Platforms
+### Is there an iOS app or a browser extension?
+Neither. There is no iOS build and no date for one; on an iPhone or iPad, use the web app in Safari. A browser
+extension was prototyped in the 1.x line, never published, and left out of the rebuild.
+[Browser extensions](/features/browser-extension) says what to use instead.
 
-### Is there an iOS app?
-No. There is no iOS build, and no release date has been set. ClearHire ships on the web and Android; on an iPhone or iPad, use the web app in Safari.
+### Which version is current?
+The rebuild reached Google Play as 2.15.0 on 27 October 2026, on a new database, with nothing carried over from
+earlier versions. The [ClearHire changelog](/changelog) records what it added and dropped. The Play listing shows the
+Android version published today.
 
-### Should I use the web app or the Android app?
-Either — they share one account and data. Use the [web app](https://clearhire.aoneahsan.com) on desktop and the [Android app](https://play.google.com/store/apps/details?id=com.aoneahsan.clearhire) on the go.
-
-### Is there a ClearHire browser extension?
-No. There is nothing to install, and nothing pending. An early prototype existed and was never published; the rebuild left extensions out of scope entirely. See [browser extensions](/features/browser-extension) for what to use instead.
-
-## About
+## Who builds it
 
 ### Who built ClearHire?
-ClearHire is built and maintained by an independent developer, the ClearHire team. See [about the team](/about-the-author).
+ClearHire is built and maintained by an independent developer, the ClearHire team. See
+[about the team](/about-the-author).
 
 > Built and maintained by [the ClearHire team](/about-the-author) — [aoneahsan.com](https://aoneahsan.com) · [GitHub](https://github.com/aoneahsan).

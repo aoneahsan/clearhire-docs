@@ -1,54 +1,83 @@
 ---
 id: ats-resume-checker
 title: "ATS Resume Checker in ClearHire: How to Use It Well"
-description: Learn what an ATS is, how the ClearHire ATS resume checker scores keyword alignment against a job, and how to improve your resume — guidance, not a guarantee.
+description: How the ClearHire ATS checker scores pasted resume text on five printed checks out of 100, and the change that wins back the points on each one.
 slug: /guides/ats-resume-checker
 sidebar_label: ATS Resume Checker
 ---
 
 # Using the ATS Resume Checker
 
-The ClearHire ATS resume checker is a tool that compares your resume against a specific job description and shows how well your keywords and content align with what the role asks for. An ATS — applicant tracking system — is the software many employers use to organize and filter applications, and the checker helps you make sure your resume speaks the same language as the job before you apply.
+The ClearHire ATS checker scores pasted resume text out of 100 on five checks, and the quickest way to raise the score
+is to fix them in the order they cost points: role words are worth 25, length, evidence and strong openings 20 each,
+and structure 15. Every finding says what cost you and the change that wins the points back. This guide goes through
+those changes one check at a time. The [checker itself](https://clearhire.aoneahsan.com/tools/ats-checker) prints the
+rubric and its three bands.
 
-## What an ATS is (and isn't)
+## Before you paste
 
-An applicant tracking system stores applications and helps recruiters search and filter them, often by keywords drawn from the job description. It is not a single universal robot that "rejects" resumes; different employers configure their systems differently. The practical takeaway is the same either way: a resume that clearly reflects the role's real requirements is easier for both software and humans to recognize as a match.
+- **Paste plain text.** Formatting is stripped, because a parser strips it too. Forty words is the floor for a
+  reading worth printing.
+- **Pick the target role**: Support engineer, Software engineer, Data analyst, Product manager or Sales. Or paste the
+  job advert, and the role-words check runs against that advert’s words instead of the generic list.
+- **Nothing is sent anywhere.** The check runs in your browser and needs no account. Saving a reading needs one, and
+  keeps the result, never the resume text.
 
-## How the checker scores
+## Win the points back, check by check
 
-You provide two things — your resume content and the target job description — and the checker evaluates how well they align, focusing on the keywords and skills the role emphasizes. Because it runs client-side as part of ClearHire's [career tools](/features/career-tools), your inputs are processed on your device while you work.
+**Role words, 25 points.** Presence only: a word repeated ten times scores the same as once. The finding lists the
+missing words. Add only the ones that are true of work you actually did; inventing one is worse than missing it.
 
-The output points you to gaps: skills or terms the job stresses that your resume underuses, and areas where your wording could mirror the role more closely.
+**Length, 20 points.** Full marks between 400 and 800 words. Short? Add an outcome to each of your last two roles
+rather than adding another role. Long? Cut the oldest role to two lines and remove anything a job title already
+implies.
 
-## How to improve your score honestly
+**Evidence, 20 points.** Numbers attached to outcomes: a percentage, a count, a duration, a currency figure. Three or
+more is full marks. Pick the two changes you are proudest of and say what moved, by how much and over how long. An
+approximate figure you can defend beats no figure.
 
-1. **Add genuinely matching skills.** If the job asks for a skill you truly have, make sure it is on your [profile](/getting-started/create-your-profile) and resume.
-2. **Mirror the role's language** where it is accurate — use the job's real terms instead of synonyms it may not search for.
-3. **Quantify outcomes** in your bullets so both software and recruiters see substance.
-4. **Cut irrelevant content** that dilutes the match for this specific role.
-5. **Re-check after edits** to confirm the alignment improved, then [export](/guides/export-resume-pdf-docx) and apply.
+**Strong openings, 20 points.** Lines that start with “responsible for”, “duties included”, “worked on” or “helped
+with” lose points. Start with the verb: “Rewrote the escalation path” rather than “Responsible for escalations”.
 
-Avoid keyword stuffing. Cramming in terms you cannot back up reads poorly to humans and does not help you in an interview.
+**Structure, 15 points.** Headings a parser recognises, Experience, Education and Skills, and no table or multi-column
+grid. Use the plain words as headings, in a single column, top to bottom.
 
-## An honest note on guarantees
+## Exports and the structure check
 
-The checker is **guidance, not a guarantee**. It cannot see inside any specific employer's ATS configuration, and a high score does not promise you will pass screening or land an interview. Use it to make your resume clearer and better aligned — then let your real, [verifiable](/features/employment-verification) experience carry the application.
+A resume built in ClearHire reaches a parser in whichever format you export. PDF keeps real text a tracking system can
+read. DOCX approximates the layout, and the Column template becomes a table there, which is the layout the structure
+finding warns about: a parser reads across the whole row, so two columns interleave into one paragraph. For an
+application that goes through a parser, export PDF, or use a template other than Column before exporting DOCX.
+[Export your resume as PDF or DOCX](/guides/export-resume-pdf-docx) compares the two.
+
+## What the score cannot tell you
+
+The check reads words. It has no way to know whether you did the work, which is what a company’s countersignature is
+for; [employment verification](/features/employment-verification) explains it. It cannot see how any employer has set
+up its own tracking system either, so a high score is not a promise of an interview.
+
+For a reading of the whole resume rather than five checks, AI resume review is in the
+[career tools](/features/career-tools), along with the bullet point generator and the action verbs list.
 
 ## FAQ
 
-### Does a high score guarantee I'll pass the employer's ATS?
-No. Every employer configures their system differently. The checker improves alignment and clarity; it cannot guarantee any specific outcome.
+### Does a high score mean I will get through an employer’s ATS?
+No. Every employer sets up its system differently, and the checker sees none of them. A high score means nothing
+mechanical is standing in the way of the resume being read.
 
-### Where does the job description come from?
-You provide it. Paste the target role's description so the checker can compare it against your resume content.
+### What changes when I paste a job advert?
+The role-words check runs against the advert’s own words instead of the generic list for the role you picked. The
+other four checks stay the same. Nothing is sent anywhere either way.
 
-### Will it write better bullet points for me?
-The checker highlights gaps. To draft or refine wording, use the [career tools](/features/career-tools) generators, then review everything for accuracy.
+### Why does repeating a keyword not raise my score?
+Role words count presence only. Ten mentions score the same as one, and a parser that matches on a word finds it the
+first time.
 
-### Is keyword stuffing a good idea to raise my score?
-No. Stuffing reads poorly to humans and fails you in interviews. Add only skills and terms you genuinely have.
+### Is my resume stored when I save a reading?
+No. Saving needs an account and keeps the result, never the resume text, which stays in the browser tab.
 
-### Does my data leave my device when I run the checker?
-Most career-tool processing runs client-side in your browser. For the full picture of what ClearHire stores, see the [privacy summary](/privacy).
+### Will it rewrite my bullet points for me?
+No. Each finding names the change, and you make it. The bullet point generator and the action verbs list in the
+[career tools](/features/career-tools) help with the wording; check every line is true before you send it.
 
 > Built and maintained by [the ClearHire team](/about-the-author) — [aoneahsan.com](https://aoneahsan.com) · [GitHub](https://github.com/aoneahsan).

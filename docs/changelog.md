@@ -1,14 +1,18 @@
 ---
 id: changelog
 title: "ClearHire Changelog: Versions and Notable Releases"
-description: A high-level, honest changelog for ClearHire — the 2.15 rebuild on a new backend, what it added and dropped, and the 1.12.x line before it.
+description: "A high-level, honest changelog for ClearHire: the 2.15 rebuild on a new backend, what it added and dropped, and the 1.12.x line that came before it."
 slug: /changelog
 sidebar_label: Changelog
 ---
 
 # ClearHire Changelog
 
-This ClearHire changelog is a high-level, honest record of the app's notable changes and the capabilities it ships today. It is intentionally brief and factual: it tracks what exists and broadly when, without precise day-level dates or invented version history. For how any single feature works, follow the links into the [feature pages](/features/resume-builder).
+ClearHire runs on the rebuild: version 2.15.0 reached Google Play on 27 October 2026, the web app serves the same
+release, and nothing from earlier versions was carried over, because the rebuild runs on a different database. This
+changelog records what the rebuild added and dropped, the 1.12.x line before it, and what ClearHire does not ship: an
+iOS app or a browser extension. For how any single feature works, follow the links into the
+[feature pages](/features/resume-builder).
 
 ## Current release
 
@@ -54,14 +58,15 @@ The Android app is live on [Google Play](https://play.google.com/store/apps/deta
 
 ### Recent additions
 
-The current release added a few ways ClearHire keeps you informed, plus internal delivery improvements:
+The current release added a few ways ClearHire keeps you informed, the developer platform, and internal delivery improvements:
 
 - **[In-app notifications](/features/notifications)** for application-status changes, employment-verification results, reviews, and occasional admin announcements.
 - **Optional [push notifications](/features/notifications)** you can turn on in Notification Settings — off by default; the app works fully without them.
 - **[Transactional emails](/features/notifications)** about your own account: application receipts, job alerts you saved, employment-verification answers, team invitations and security notices. No marketing email.
-- **Anonymous [profile-view counting](/features/analytics)** — profile views now include signed-out visitors, counted at most once per visitor per day.
+- **Anonymous [profile-view counting](/features/analytics)** — profile views now include signed-out visitors: one count per page view, with nothing stored about who the visitor was.
 - **Over-the-air updates on Android** so web-layer fixes can reach the installed app without waiting for a store release.
 - **[Page tours and How ClearHire works](/features/page-tours-and-walkthrough)**: a tour of the page you are on, from a button in every header, and a public six-step walkthrough of the product.
+- **[The developer platform](/developers)**, live since 20 November 2026: access keys and the API, an MCP server for AI assistants, webhooks, a calendar feed and two-step sign-in. Its own changes are listed in the [developer changelog](/developers/changelog).
 
 ## Capabilities shipped
 
@@ -104,8 +109,8 @@ If either ships, this changelog and the relevant pages will be updated with the 
 ### What version is ClearHire on?
 These docs describe the rebuild, version 2 and later, which the web app runs. For the Android version currently published, check the [Google Play listing](https://play.google.com/store/apps/details?id=com.aoneahsan.clearhire) — it is authoritative and may trail the web app while an update is in review.
 
-### Why aren't there exact release dates?
-This changelog stays honest and high-level. Rather than fabricate precise dates, it records capabilities and the broad year (2026).
+### Why are some entries not dated?
+A date appears where one is on record: 2.15.0 reached Google Play on 27 October 2026, the web app has run the rebuild since September 2026, and the developer platform went live on 20 November 2026. Capabilities without a recorded date are grouped by area instead, so no date is invented.
 
 ### Is iOS in this release?
 No. There is no iOS build at all — it is not in review and has no target date. ClearHire ships on web and Android.

@@ -6,7 +6,7 @@ slug: /developers/authentication
 sidebar_label: Access keys
 keywords: [clearhire access key, clearhire api authentication, clearhire oauth, api scopes, api rate limits]
 last_update:
-  date: 2026-11-20
+  date: 2026-12-03
   author: The ClearHire team
 ---
 
@@ -29,8 +29,8 @@ past.
 
 ## Can you see a key again?
 
-Yes, within **10 minutes of a fresh sign-in**. The same rule covers a webhook signing secret and a calendar
-feed address.
+Yes, within **10 minutes of a fresh sign-in**. The same rule covers a [webhook signing secret](./webhooks.md) and a
+[calendar feed address](./calendar-feed.md).
 
 | When | What happens |
 |---|---|

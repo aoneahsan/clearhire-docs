@@ -8,7 +8,12 @@ sidebar_label: Privacy
 
 # ClearHire Privacy Summary
 
-This ClearHire privacy summary is a plain-language overview of what the app stores, which services it relies on, and the rights you have over your data — written to help you understand the product, not to serve as the legal policy. The authoritative, binding privacy policy lives in the app itself at [clearhire.aoneahsan.com/privacy](https://clearhire.aoneahsan.com/privacy). If anything here differs from that policy, the in-app policy governs.
+ClearHire keeps your profile, resumes, applications, reviews and verification records in a Postgres database on
+Supabase, and your uploaded files and Speak recordings in FilesHub. It uses no third-party ad networks, and its
+analytics providers run for everyone, with no in-app switch to turn product analytics off. This page is a
+plain-language summary, not the legal policy. The binding policy, including the legal specifics on retention,
+processing and your rights, lives in the app at [clearhire.aoneahsan.com/privacy](https://clearhire.aoneahsan.com/privacy),
+and if anything here differs from it, the in-app policy governs.
 
 ## What ClearHire stores
 
@@ -25,7 +30,7 @@ ClearHire stores the data needed to run the product in a Postgres database on Su
 Files you upload (resume files, portfolio files, profile photos) and Speak recordings with their transcripts are
 stored in **FilesHub** rather than in the database.
 
-ClearHire also keeps aggregate [profile-view counts](/features/analytics). For signed-out visitors, view counting uses a per-day identifier to avoid double-counting and does not build a personal profile of the viewer.
+ClearHire also keeps aggregate [profile-view counts](/features/analytics). A view from a signed-out visitor is stored with no identifier at all: one event per page view, marked only as signed out and with roughly where it came from, so nothing builds a profile of the viewer. A reload or a later visit counts again.
 
 ## Services ClearHire uses
 
@@ -74,10 +79,6 @@ You can take your data with you and remove it:
 - **Delete** your account and data through the in-app account-deletion flow.
 
 Step-by-step instructions are in [data export and deletion](/guides/data-export-and-deletion).
-
-## Where the authoritative policy lives
-
-This page is a docs summary for understanding the product. The full, authoritative privacy policy — including legal specifics on retention, processing, and your rights — is maintained in-app at [clearhire.aoneahsan.com/privacy](https://clearhire.aoneahsan.com/privacy). Always treat that policy as the source of truth.
 
 ## FAQ
 

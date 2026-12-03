@@ -41,8 +41,8 @@ starts the tour, and the dismiss control closes the hint.
 - **All steps** lists every step, so you can jump straight to the one you want.
 - **Skip tour**, the close button, or the Escape key ends the tour at any step. You can start it again from the button
   at any time.
-- On a phone the step card is a sheet at the bottom of the screen, and the part of the page it explains scrolls into
-  view.
+- On a phone, in the [phone app view](/features/phone-app-view), the step card is a sheet at the bottom of the screen,
+  and the part of the page it explains scrolls into view.
 - The step number is kept in the address (`?tour=2`), so you can share a link that opens a tour at a given step.
 
 ## The How ClearHire works page

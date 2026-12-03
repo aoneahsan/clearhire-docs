@@ -1,6 +1,6 @@
 ---
 id: phone-app-view
-title: "ClearHire on a Phone: The App View, Tab Bar and Account Sheet"
+title: "ClearHire on a Phone: App View, Tab Bar and Account Sheet"
 description: On a phone ClearHire opens as an app, with a top bar, a tab bar and one action under your thumb. Here is what changes on a phone and what stays the same.
 slug: /features/phone-app-view
 sidebar_label: Phone App View
@@ -22,7 +22,8 @@ ClearHire chooses the layout once, before the page appears, so nothing jumps whi
 
 ## The top bar and the tab bar
 
-The top bar holds the ClearHire name, the **Take a tour of this page** button and the one appearance control. Moving
+The top bar holds the ClearHire name, the **[Take a tour of this page](/features/page-tours-and-walkthrough)** button
+and the one appearance control. Moving
 around happens in the tab bar at the bottom:
 
 | Signed out | Signed in |

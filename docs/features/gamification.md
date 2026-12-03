@@ -1,7 +1,7 @@
 ---
 id: gamification
-title: "Challenges, Badges and Levels in ClearHire"
-description: ClearHire has challenges, badges, levels and an opt-in leaderboard. Points come from finishing a challenge, never from opening the app, and there is no streak to break.
+title: "ClearHire Gamification: Challenges, Badges and Levels"
+description: ClearHire has challenges, badges, levels and an opt-in leaderboard. Points come from finishing a challenge, never from opening the app, and nothing decays.
 slug: /features/gamification
 sidebar_label: Challenges & Levels
 ---
@@ -19,8 +19,8 @@ by a company, a question answered in the forums.
 > There is no streak to break and nothing decays.**
 
 That is not a summary. It is the design's own sentence, and it rules out the two mechanics people
-most expect to find here. **ClearHire has no streaks.** Not a lapsed feature, not a planned one —
-they are a stated non-goal, because a counter that punishes you for a quiet week is measuring your
+most expect to find here. **ClearHire has no streaks.** The 1.x app had a streaks page, and the
+rebuild left it out on purpose: a counter that punishes you for a quiet week is measuring your
 attendance rather than your progress. Nothing you have earned can be taken away by not showing up.
 
 ## The mechanics
@@ -50,8 +50,11 @@ credential.
 ### Levels
 
 Levels rise with points, and each rung unlocks something concrete rather than decorative — more
-resume slots, more verification requests in flight at once. Your level is private unless you turn on
-the one profile line that shows it.
+resume slots, more verification requests in flight at once. A level is never taken away.
+
+Your level, points and badges are never shown on your public profile. The one profile line a level
+adds, at level 6, is optional and says only how long you have been on ClearHire. If you opt in, the
+leaderboard is where other people can see your level.
 
 ### The leaderboard
 
@@ -73,8 +76,9 @@ chose to be listed, and the page says so; it is not a rank among everyone using 
 
 ### Does ClearHire have streaks?
 
-No, and it never has. The design rules them out by name: *"There is no streak to break and nothing
-decays."* Points come from finishing something, not from turning up.
+No. The 1.x app had a streaks page; the rebuild left it out, and the design rules streaks out by
+name: *“There is no streak to break and nothing decays.”* Points come from finishing something, not
+from turning up.
 
 ### Do employers see my badges or level?
 
@@ -95,3 +99,5 @@ it off again.
 
 Yes. Every row that is not your own carries a report control and a block control, and the page
 explains what happens after you use either.
+
+> Built and maintained by [the ClearHire team](/about-the-author) — [aoneahsan.com](https://aoneahsan.com) · [GitHub](https://github.com/aoneahsan).

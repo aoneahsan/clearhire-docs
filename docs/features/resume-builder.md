@@ -1,69 +1,92 @@
 ---
 id: resume-builder
 title: "ClearHire Resume Builder: Templates, PDF, and DOCX"
-description: The ClearHire resume builder turns your profile into formatted CVs with multiple templates, section control, and PDF or DOCX export — all free and in-browser.
+description: The ClearHire resume builder cuts a resume from your profile, with templates, section control, a page-accurate preview, six export formats and a revocable link.
 slug: /features/resume-builder
 sidebar_label: Resume Builder
 ---
 
 # ClearHire Resume Builder
 
-The ClearHire resume builder is the tool that converts your [structured profile](/features/profile-management) into a polished, exportable CV using multiple professional templates, per-section control, and PDF or DOCX output. Because it reads from your profile rather than a separate document, you tailor each resume to a job by choosing what to show — without retyping your history.
+The ClearHire resume builder cuts a resume from your [structured profile](/features/profile-management), and a role a
+company countersigned prints with its mark and the date it was confirmed. An unconfirmed role prints as an ordinary
+line, with no mark and no claim. You export in six formats, PDF, Word DOCX, Markdown, HTML, JSON or XML, or share a
+link that search engines are told to leave alone and that you can revoke at once.
 
-Most of this generation happens client-side in your browser, so building and exporting is fast and works on the [web app](https://clearhire.aoneahsan.com) and the [Android app](https://play.google.com/store/apps/details?id=com.aoneahsan.clearhire) alike.
+## Templates, sections and the preview
 
-## Templates
+- **Templates.** Each card is drawn at the shape it produces. Switching one never loses text; the same sections are
+  laid out differently.
+- **Sections.** Reorder them, switch them off or edit them in place. Turning a section off never deletes what is in it.
+- **The preview.** It is the same markup the export is built from, with the page breaks drawn where the export will
+  put them. If a section’s heading would land at the bottom of one page and its first entry on the next, the preview
+  says so and suggests moving it up or switching another section off.
 
-ClearHire ships several professional templates covering clean single-column layouts and more visual designs. You can switch between them freely; since content lives in your profile, changing templates simply re-renders the same information. A practical rule: choose a simple, single-column template when a role likely uses an applicant tracking system, and reserve more decorative layouts for creative roles where a human reviews first.
+For a guided first run, see [build your first resume](/getting-started/build-your-first-resume).
 
-## Section control
+## Six export formats
 
-You decide what appears on each resume:
-
-- **Toggle sections** on or off (hide Awards or Languages when they are not relevant).
-- **Reorder sections** so the strongest one leads.
-- **Select individual entries** to keep a resume focused and within one to two pages.
-
-This per-job tailoring is the core advantage of building from a profile: one canonical record, many targeted outputs. For a guided first run, see [build your first resume](/getting-started/build-your-first-resume).
-
-## Preview and refine
-
-The live preview shows page breaks, spacing, and length before you export. Use it to confirm dates align, bullets stay concise, and the layout reads cleanly. Refining here is faster than re-exporting repeatedly.
-
-## Export to PDF or DOCX
-
-| Format | Best for | Why |
+| Format | What it keeps | What it costs you |
 | --- | --- | --- |
-| PDF | Applying to employers and job portals | Preserves exact layout on every device |
-| DOCX | Further editing in a word processor | Editable text for you or a recruiter |
+| PDF | The layout exactly, fonts embedded, and real text a tracking system can read | Nobody can edit it afterwards, including you |
+| Word · DOCX | Editable text in Word, Pages or Google Docs | The layout is approximated, the Column template becomes a table, and a countersignature becomes the words “Countersigned by”, the company and the date |
+| Markdown | Plain text with structure, for GitHub, a wiki or a plain-text application box | No layout: columns, rules and the verified strip are gone |
+| HTML | One self-contained file that opens in any browser and prints properly | Some mail clients refuse the attachment |
+| JSON | Every field, nothing rendered | Nobody hiring reads it. It is for you and other software |
+| XML · HR-XML | The shape some older applicant systems import directly | Almost nobody will ask for it |
 
-For step-by-step export and troubleshooting, read [export your resume as PDF or DOCX](/guides/export-resume-pdf-docx).
+Before exporting you can set the paper size, A4 or US Letter, for the two page-based formats, and switch the verified
+strip, your contact details, your photograph and your portfolio links on or off. The photograph is off by default. The
+file goes to your downloads, or into the ClearHire folder in your own Google Drive once Drive is connected.
 
-## Pair it with the ATS checker
+Every format counts the same against a monthly export allowance, and the count resets on the 1st. A failed export is
+not counted. Free exports carry a footer line that Pro removes. [Export your resume as PDF or DOCX](/guides/export-resume-pdf-docx)
+helps you choose between the two formats recruiters ask for.
 
-Before applying, run your resume through the [ATS resume checker](/guides/ats-resume-checker). Paste a job description, see how your keywords align, and adjust your wording or [skills](/features/profile-management) where it is honestly accurate. The checker is guidance — it improves alignment but cannot guarantee any specific employer's system will rank you.
+## Share a link instead
+
+A file that has left is a copy: editing the resume tomorrow does not change the PDF a company already has. A shared
+link does change, and it is the one format where a reader can check each countersignature.
+
+- **It expires when you say:** after 7 days, after 30 days, or never. An expired link says so; it does not show a
+  missing-page error.
+- **It carries noindex,** so search engines leave it alone.
+- **Revoking is immediate and permanent** for that address. Turning sharing back on makes a new address.
+- **It shows** every section you left on, in your order, and which roles are countersigned, by whom and when.
+- **It never shows** your email unless you put it in a section, your other resumes or applications, or any role that
+  is unconfirmed, declined or expired.
+- **You are not told who opened it.** How many links you can have published at once depends on your plan.
 
 ## What the resume builder does not do
 
-- **It does not invent your experience.** It formats what you provide; the facts stay yours.
-- **It does not guarantee interviews.** A clean, keyword-aligned resume helps, but outcomes depend on the role and competition.
-- **It is not a verification of your claims.** A countersignature comes from [employment verification](/features/employment-verification), not from the resume layout.
+- **It does not invent your experience.** It lays out what your profile holds.
+- **It does not verify anything.** A countersignature comes from
+  [employment verification](/features/employment-verification), not from the layout.
+- **It does not promise interviews.** A resume a parser can read is a start; the
+  [ATS resume checker](/guides/ats-resume-checker) shows what stands in the way of that.
 
 ## FAQ
 
 ### Is the resume builder free?
-Yes, on the Free plan, and there is no per-export charge on any plan. What the plans change is how many resumes you can hold at once and how many exports a month — the pricing page in the app carries the current figures.
+Yes, on the Free plan. The plans change how many resumes you can hold, how many exports you get a month and how many
+links you can publish, and Pro removes the footer line from exports. The pricing page in the app carries the current
+figures.
 
-### Can I export to both PDF and DOCX?
-Yes. Export as many times as you like in either format. Use PDF to apply and DOCX when the file needs editing.
+### How many times can I export?
+As many as your monthly allowance allows, whichever format you pick. The count resets on the 1st, and an export that
+fails is not counted.
 
 ### Will my resume look the same on every device?
-PDF preserves layout consistently. DOCX may render slightly differently depending on the word processor and fonts installed.
+A PDF will: the layout and fonts travel with the file. A DOCX is approximated, so typefaces are substituted when the
+reader does not have them and spacing shifts between Word versions. Check it before you send it.
 
 ### How do I show a countersigned role on my resume?
-First confirm the role via [employment verification](/guides/request-employment-verification). The countersignature sits beside the role on your profile and on any resume you publish. In a PDF or DOCX download, turn on the verified strip and each countersigned role prints "Countersigned by" the company, with the date.
+Ask the company first, through [request employment verification](/guides/request-employment-verification). Once
+countersigned, the role prints with its mark and date. In DOCX the mark becomes words, so a reader can check it only
+from your shared link.
 
-### Can I keep multiple tailored resumes?
-You tailor output per job from one profile. The fastest workflow is to adjust the template and section selection for each application rather than maintaining many separate documents.
+### Can I keep several tailored resumes?
+Yes. Each one is cut from the same profile, with its own template, sections and order. How many you can hold at once
+depends on your plan.
 
 > Built and maintained by [the ClearHire team](/about-the-author) — [aoneahsan.com](https://aoneahsan.com) · [GitHub](https://github.com/aoneahsan).

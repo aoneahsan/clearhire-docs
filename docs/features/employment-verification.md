@@ -1,74 +1,105 @@
 ---
 id: employment-verification
 title: "Employment Verification in ClearHire: How It Works"
-description: Employment verification in ClearHire lets a past employer confirm a role on your profile, adding a countersignature. Learn the request flow, timeout, and its limits.
+description: How a claimed role moves through ClearHire’s five verification states, the 7-day and 3-day clocks, where a request goes, and what a countersignature proves.
 slug: /features/employment-verification
 sidebar_label: Employment Verification
 ---
 
 # Employment Verification in ClearHire
 
-Employment verification in ClearHire is the process by which a former or current employer confirms that a specific role on your profile is real, after which that role is countersigned. It is the feature that sets ClearHire apart from ordinary resume tools: instead of asking employers to take your claims on faith, the platform lets the other party to the employment relationship acknowledge it directly.
+Employment verification in ClearHire moves one claimed role through five states, Not claimed, Awaiting an answer,
+Countersigned, Declined and Expired, against two clocks: a company has seven days to answer a request you send, and you
+have three days to answer a record a company starts about you. A countersignature confirms three facts from the
+company’s own records, the job title, the company and the dates, under the name of the person who confirmed them. It
+is not a reference and it is not a background check.
 
-Verification is per role, not per person. Confirming one job countersigns that one experience entry; other roles remain unconfirmed until a company answers for them too.
+Verification is per role. Confirming one job countersigns that one entry; every other role stays as it was.
 
-## How the request flow works
+## The five states
 
-1. In your [profile](/features/profile-management), open the experience entry you want verified.
-2. Start a verification request, identifying the employer or the contact who can confirm the role.
-3. The employer receives the request and reviews it on their side.
-4. If they confirm, the role is **countersigned**, which backs it across ClearHire.
+| State | What it means | On your public profile |
+| --- | --- | --- |
+| Not claimed | On your profile because you typed it there. Nobody has been asked about it. | No |
+| Awaiting an answer | Sent, and inside its deadline. The record says who is being waited on. | No |
+| Countersigned | Confirmed against the company’s own records, by a named person, on a date. | Yes, when your public page is on |
+| Declined | Someone answered and said no. The reason is recorded and shown to you. | No |
+| Expired | The deadline passed with no answer: unconfirmed, never declined. | No |
 
-For a candidate-side, step-by-step walkthrough, see [request employment verification](/guides/request-employment-verification).
+A company that finds the dates or the title wrong can send a correction instead of a flat no. That declines this
+version and returns the values it holds, so you can re-send a claim that matches.
 
-## The employer side and the timeout
+## Two clocks
 
-On the company side, an authorized contact can confirm (or decline) the request through [ClearHire for companies](/features/for-companies). Verification requests are not open forever: the employer-side request has a **timeout**. If the request is not actioned within that window, it lapses rather than lingering indefinitely. You can try again, reach out to the employer directly, or choose a different contact who can confirm the role.
+**You ask a company: seven days.** A company is being asked to look something up, which means finding the right
+person and a record that may be years old. When the seven days pass with no answer, the record becomes Expired and
+stops waiting. **Send again** starts a fresh seven days, as many times as you like, and every attempt stays on the
+record.
 
-This timeout is deliberate. It keeps requests current and avoids a backlog of stale, unanswered asks. Silence expires the request instead of failing it, so a role with no countersignature is not false. It is unconfirmed, which is where every role starts.
+**A company starts a record about you: three days.** You are being asked whether something about you is true, and you
+already know the answer. The shorter window also means a claim about you cannot sit unanswered for a week, shaping
+your record by default.
 
-## What a countersignature proves, and what it does not
+## Where a request goes
 
-A countersignature is a precise, narrow signal. Be honest about its scope when you rely on it.
+You choose one of three routes when you ask:
 
-| A countersignature confirms | A countersignature does NOT confirm |
-| --- | --- |
-| An employment relationship existed | Your performance or how well you did the job |
-| The employer acknowledged the role | Your exact salary or compensation |
-| The role on your profile is real | The seniority implied by your title |
-| It was confirmed by the other party | Anything about roles you did not verify |
+1. **The address the company registered with ClearHire.** It reaches whoever there handles verification. You are not
+   told who that is, or when they open it.
+2. **A specific person you worked with,** on a work email at the company’s own domain. Use this when the registered
+   address has already lapsed once. They still answer from the company’s records, not from memory.
+3. **An email invitation,** when the company is not on ClearHire. One named person on the company’s domain gets a
+   single link to answer this one claim. They are not signed up or added to a mailing list. If they confirm, the
+   company gets a page built from that one confirmation.
 
-In short: verification proves the relationship, not the rating. Treat it as proof of "this happened," not "this person was excellent."
+A personal email address cannot countersign anything, and the domain is checked before sending. You can add a note
+to help the verifier find you, such as a team, a manager or an employee number, and attach a contract, payslip or offer
+letter as evidence: PDF, PNG, JPG or WebP, up to 10 MB, at least 1000 px on the long edge. Only the verifier sees
+either, and the evidence is deleted when the request closes.
 
-## Why this matters for trust
+## While you wait
 
-Because both [company reviews](/features/company-reviews) and employee reviews in ClearHire are tied to a verified employment link, verification also underpins the platform's review system. Feedback comes from people who genuinely worked together, which is more meaningful than anonymous, unconnected reviews. A countersigned record gives each review a real basis.
+You can see that the request was delivered and on what date, the deadline and how much of it is left, and the
+decision once it is made, with the name and job title of whoever made it. You cannot see whether anyone opened it.
+There are no read receipts, on purpose: a read receipt on a request like this turns into pressure on somebody doing
+you a favour.
 
-## Practical tips
+- **Send a reminder,** once every 24 hours. The deadline does not move.
+- **Cancel the request.** The role goes back to Not claimed, is not declined, and leaves no trace at the company.
 
-- **Verify your most important roles first** — the ones a hiring manager will scrutinize.
-- **Pick a contact who can actually confirm** the role (HR or a direct manager), so the request does not time out unanswered.
-- **Re-request if it lapses.** A timeout is not a rejection; you can send a fresh request.
-- **Keep claims honest.** Verification only confirms reality, so describe roles accurately.
+## After an answer
+
+- **A countersigned role prints with its mark** and the date the company confirmed it, on a resume built from your
+  profile. In DOCX the mark becomes the words “Countersigned by”, the company and the date.
+- **A company can dispute a record it countersigned.** That flags the record and shows both positions. You are told by
+  email and in the app, with the reason given. It cannot delete its confirmation silently.
+- **You can delete any record that is not countersigned.** Deleting a countersigned one removes it from your profile,
+  and the company keeps its own copy of what it confirmed.
+
+The app’s guide, [how employment verification works](https://clearhire.aoneahsan.com/help/verification), sets out
+what the company is asked and what a confirmation asserts, in the words of the terms.
 
 ## FAQ
 
 ### Who can confirm my employment?
-An authorized contact at the employer — typically HR or a manager who can vouch that the role existed. They confirm through the company side of ClearHire.
+Someone with access to the company’s employment records: whoever handles the registered address, or a named person
+on the company’s own domain. A company answering an invitation needs no ClearHire account.
 
 ### What happens if my employer never responds?
-The request times out and lapses. You can send a new request, choose a different contact, or follow up with the employer outside the app.
+After seven days the record becomes Expired, which is unconfirmed rather than declined, and nothing about it is shown
+to anyone. Send it again, or try a named person instead; two lapsed attempts usually mean the address, not the
+answer.
 
-### Does a countersignature mean I was a good employee?
-No. It confirms the role existed and was acknowledged. It says nothing about performance, salary, or seniority — see the table above.
-
-### Can I verify a role from a company that no longer exists?
-Verification depends on a contact who can confirm the role. If no such contact is reachable, that role may stay unconfirmed, which is not a mark against you.
+### Can I verify a role at a company that no longer exists?
+If the company no longer exists, the role stays unconfirmed. That is a limit of the product rather than a mark
+against you, and most people have several unconfirmed roles.
 
 ### Is verification required to use ClearHire?
-No. You can build a [profile](/features/profile-management), generate [resumes](/features/resume-builder), and apply to jobs without verifying anything. Verification is an optional trust layer.
+No. It is optional and per role. You can build a [profile](/features/profile-management), cut
+[resumes](/features/resume-builder) and apply for jobs without it.
 
 ### Does verification share my private data with the employer?
-It shares only what is necessary to confirm the role between you and the employer you ask. See the [privacy summary](/privacy) for how verification data is handled.
+The company sees the role you are asking about, your note and any evidence you attach. Not your other roles, not your
+applications and not your profile. The [privacy summary](/privacy) covers the rest.
 
 > Built and maintained by [the ClearHire team](/about-the-author) — [aoneahsan.com](https://aoneahsan.com) · [GitHub](https://github.com/aoneahsan).
