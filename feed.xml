@@ -5,8 +5,15 @@
     <link>https://clearhire-docs.aoneahsan.com/</link>
     <description><![CDATA[The manual for ClearHire: resumes built from one profile, and roles a named person at the company has countersigned. What each part does, and what it will not claim.]]></description>
     <language>en</language>
-    <lastBuildDate>Thu, 03 Dec 2026 12:08:55 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 19:45:08 GMT</lastBuildDate>
     <atom:link href="https://clearhire-docs.aoneahsan.com/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Exporting or Deleting Your ClearHire Data and Account</title>
+      <link>https://clearhire-docs.aoneahsan.com/guides/data-export-and-deletion</link>
+      <guid isPermaLink="true">https://clearhire-docs.aoneahsan.com/guides/data-export-and-deletion</guid>
+      <pubDate>Thu, 03 Dec 2026 19:45:08 GMT</pubDate>
+      <description><![CDATA[How to export your ClearHire data and how to delete your account and data using the in-app account-deletion flow, with a pointer to the full privacy policy.]]></description>
+    </item>
     <item>
       <title>ClearHire Changelog: Versions and Notable Releases</title>
       <link>https://clearhire-docs.aoneahsan.com/changelog</link>
@@ -97,13 +104,6 @@
       <guid isPermaLink="true">https://clearhire-docs.aoneahsan.com/guides/ats-resume-checker</guid>
       <pubDate>Thu, 03 Dec 2026 12:08:55 GMT</pubDate>
       <description><![CDATA[How the ClearHire ATS checker scores pasted resume text on five printed checks out of 100, and the change that wins back the points on each one.]]></description>
-    </item>
-    <item>
-      <title>Exporting or Deleting Your ClearHire Data and Account</title>
-      <link>https://clearhire-docs.aoneahsan.com/guides/data-export-and-deletion</link>
-      <guid isPermaLink="true">https://clearhire-docs.aoneahsan.com/guides/data-export-and-deletion</guid>
-      <pubDate>Thu, 03 Dec 2026 12:08:55 GMT</pubDate>
-      <description><![CDATA[How to export your ClearHire data and how to delete your account and data using the in-app account-deletion flow, with a pointer to the full privacy policy.]]></description>
     </item>
     <item>
       <title>ClearHire: Verified-Employment Resume Builder</title>
