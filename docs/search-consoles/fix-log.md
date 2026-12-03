@@ -3,6 +3,18 @@
 Newest entry first. One section per issue. `live-verified` is ours; `indexed` belongs to Google. This folder is
 excluded from the published site (`docusaurus.config.ts:202`).
 
+## Docs release beside app Release 1c.1: the data export guide lists what the file holds · 2026-12-04 · commit `599ed6d` (gh-pages `0d416c7`)
+
+Status: live-verified, google-pending. Published 2026-12-03 (UTC) after the app's Release 1c.1 went live, so the guide
+describes the export people can actually take. Gates: the build, then `seo:contract` 11 of 11. Live
+`assets/js/main.3b7fdfe4.js` and `runtime~main.141ec60b.js` have the same SHA-256 as the local build (`6f11f6db…` and
+`491242bf…`). 8 live renders, the changed guide among them at 1440 and 390: zero failures, every page on
+`main.3b7fdfe4.js` (19:48:29Z). IndexNow 200 for the guide (19:48:40Z).
+
+| Item | What changed | Live proof (command → result) |
+|---|---|---|
+| App ISSUE-053 · data export guide | `docs/guides/data-export-and-deletion.md` lists what the file holds and what it leaves out, matching the live export (23 tables; the other half of a conversation, a company's countersignature, other people's reviews and identity documents left out) | `curl -s -o /dev/null -w '%{http_code}' https://clearhire-docs.aoneahsan.com/guides/data-export-and-deletion/` → 200 |
+
 ## Docs release beside app Release 1c: answer-first pages, career tools after OD-310, the link law · 2026-12-03 · commit `cdf697d` (gh-pages `beac8db`)
 
 Status: live-verified, google-pending. Published 2026-12-03 after the app's Release 1c went live. Live
