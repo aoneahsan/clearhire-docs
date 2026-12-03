@@ -3,6 +3,22 @@
 Newest entry first. One section per issue. `live-verified` is ours; `indexed` belongs to Google. This folder is
 excluded from the published site (`docusaurus.config.ts:202`).
 
+## Docs release beside app Release 1c: answer-first pages, career tools after OD-310, the link law · 2026-12-03 · commit `cdf697d` (gh-pages `beac8db`)
+
+Status: live-verified, google-pending. Published 2026-12-03 after the app's Release 1c went live. Live
+`assets/js/main.8d08e46e.js` and `runtime~main.eca5975f.js` have the same SHA-256 as the local build (`2c37c7a6…` and
+`66264994…`). The fresh build was rendered locally and then live at 1440 and 390 on 12 pages: `/`, `/intro/`, `/faq/`,
+`/privacy/`, `/features/career-tools/`, both changed guides, `/ecosystem/`, `/about-developer/`, `/apps/`, `/sitemap/`
+and `/compare/`. All answered 200 with zero console errors and no sideways scroll, each with one self-canonical and
+`index, follow`. A made-up address answered 404. IndexNow 200 for 85 URLs (16:46Z).
+
+| Item | What changed | Live proof (command → result) |
+|---|---|---|
+| clearhire-docs#1 box 1 · home | answers "What is ClearHire?" first | `curl -s https://clearhire-docs.aoneahsan.com/ \| grep -o 'What is ClearHire?'` → match |
+| App ISSUE-039 · FAQ | the pricing answer no longer links `aoneahsan.com/payment`; the about pages keep the approved support link | `curl -s https://clearhire-docs.aoneahsan.com/faq/ \| grep -c 'aoneahsan.com/payment'` → 0 |
+| OD-310 · career tools | the four tools that moved open ZTools, do-follow | `curl -s …/features/career-tools/ \| grep -oE '<a [^>]*ztools\.zaions\.com[^>]*>'` → 4 tool links and the ZTools home, each `rel=noopener` only |
+| Link law | every outside link in Markdown goes through one policy (`src/seo/linkPolicy.ts`); ours do-follow, others `nofollow noopener noreferrer` | `yarn seo:contract` (build contract) green before publish |
+
 ## SA-P22 — More from Zaions, `/ecosystem/`, `/about-developer/`, footer credit · 2026-12-02 · commit `c85a23a` (gh-pages `f50cdef`)
 
 Status: live-verified, google-pending. Published 2026-12-02: live `assets/js/main.6d705077.js` = local build (SHA-256
@@ -18,15 +34,15 @@ footer advances every 10 s, holds on hover and Pause, and never moves under redu
 
 ## clearhire-docs#1 — [SEO][URGENT][PENDING] URL-level indexing + AEO fix list · 2026-11-27 · commit `31aab6b` (gh-pages `a9edfbe`)
 
-Status: partly done — fixed boxes live-verified, google-pending; docs-home copy written 2026-12-03 and publishing with
-the app's Release 1c (box 1); box 5 pending (below).
+Status: partly done — fixed boxes live-verified, google-pending; box 1 (docs-home copy) published 2026-12-03 with
+gh-pages `beac8db`; box 5 pending (below).
 Published 2026-11-27; IndexNow 200. Live: `/faq` → 301 `/faq/`; `/faq/` canonical
 `https://clearhire-docs.aoneahsan.com/faq/` (one); `"@type":"FAQPage"` in the raw HTML.
 
 | Box | SA | What was wrong (evidence) | Root fix (file:line) | Contract test | Live proof (command → result) |
 |---|---|---|---|---|---|
 | Owner law · one slash form | SA-P26 | `trailingSlash: false` wrote `page.html`; GitHub Pages 404s `/page/` | `docusaurus.config.ts:144` (`trailingSlash: true`); sitemap listing dates in the slashed form `:252`, `:262`; `static/llms.txt` links slashed | `src/seo/buildContract.test.ts` "slashed form, each one a built page", "no page.html", "llms.txt" | pending deploy: `curl -sI https://clearhire-docs.aoneahsan.com/faq` → 301 to `/faq/`; `/faq/` → 200 |
-| 1 · home not indexed | SA-P32 | home copy is generic feature cards | `src/pages/index.tsx`: an answer under "What is ClearHire?", six cards each linking the page that explains it, a description and tagline (`docusaurus.config.ts:56`) only this site can carry; the false "streaks" claim gone from the home, the changelog, analytics and `llms.txt` (2026-12-03, OD-307 terms). Links in already exist: app footer "Docs" (do-follow), docs home → app, Google Play, aoneahsan.com | one self-canonical, no noindex | pending the docs publish after app Release 1c: `curl -s https://clearhire-docs.aoneahsan.com/ \| grep -o 'What is ClearHire?'` |
+| 1 · home not indexed | SA-P32 | home copy is generic feature cards | `src/pages/index.tsx`: an answer under "What is ClearHire?", six cards each linking the page that explains it, a description and tagline (`docusaurus.config.ts:56`) only this site can carry; the false "streaks" claim gone from the home, the changelog, analytics and `llms.txt` (2026-12-03, OD-307 terms). Links in already exist: app footer "Docs" (do-follow), docs home → app, Google Play, aoneahsan.com | one self-canonical, no noindex | live 2026-12-03 (gh-pages `beac8db`): `curl -s https://clearhire-docs.aoneahsan.com/ \| grep -o 'What is ClearHire?'` → match |
 | 2 · 34 compare pages | SA-P32 | each page already carries the rival's dated prices, a migration path, what you give up and nofollow source links | no change (owner law: stay indexed and submitted) | canonical + no noindex on all | — |
 | 3 · 3 white-label pages | SA-P32 | audit asked for noindex | overruled (below) | no noindex | — |
 | 4 · feeds / `.md` mirrors | SA-P33 | the build has no `.md` mirror; `feed.xml` as "crawled, not indexed" is expected | none needed (GitHub Pages cannot send headers in any case) | — | — |
@@ -52,8 +68,8 @@ Overruled by owner law (2026-11-27):
 
 Done since: compare facts re-read from each rival's own pages on 1 December 2026 and live (`curl -s
 https://clearhire-docs.aoneahsan.com/compare/blind/ | grep -o 'Read on 1 December 2026'` → match, 2026-12-03).
-| Sitemap resubmission | every URL moved to the slashed form | owner (GSC, Bing) + main session (IndexNow) | resubmit `sitemap.xml` after deploy |
-| Deploy, live proof, IndexNow | main session owns git and deploy | main session | build → GitHub Pages → retest below |
+| Sitemap resubmission | IndexNow is done (2026-11-27, 2026-12-02, and 2026-12-03 with 85 URLs, HTTP 200); the console side needs a signed-in session | owner's desktop session | resubmit `sitemap.xml` in Search Console and Bing, as the root `SEARCH-ENGINE-DESKTOP-HANDOFF.md` asks |
+| ~~Deploy, live proof, IndexNow~~ | done 2026-11-27, 2026-12-02 and 2026-12-03 (gh-pages `beac8db`, see the newest entry) | — | — |
 
 ### Retest
 

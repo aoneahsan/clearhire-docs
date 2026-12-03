@@ -17,7 +17,7 @@ Unknown until B2. Submit `https://clearhire-docs.aoneahsan.com/sitemap.xml` and 
 ## 4. IndexNow
 
 - Key file at the site root, served from `static/` (`cbe3….txt`). Its value is not copied here.
-- Last pings: 2026-12-02, 200 for 85 URLs (SA-P22 release); 2026-11-27, 200 (`fix-log.md`).
+- Last pings: 2026-12-03 16:46Z, 200 for 85 URLs (gh-pages `beac8db`); 2026-12-02, 200 for 85 URLs (SA-P22 release); 2026-11-27, 200 (`fix-log.md`).
 
 ## 5. Priority URLs
 
