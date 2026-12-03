@@ -18,14 +18,15 @@ footer advances every 10 s, holds on hover and Pause, and never moves under redu
 
 ## clearhire-docs#1 — [SEO][URGENT][PENDING] URL-level indexing + AEO fix list · 2026-11-27 · commit `31aab6b` (gh-pages `a9edfbe`)
 
-Status: partly done — fixed boxes live-verified, google-pending; docs-home copy Pending (below).
+Status: partly done — fixed boxes live-verified, google-pending; docs-home copy written 2026-12-03 and publishing with
+the app's Release 1c (box 1); box 5 pending (below).
 Published 2026-11-27; IndexNow 200. Live: `/faq` → 301 `/faq/`; `/faq/` canonical
 `https://clearhire-docs.aoneahsan.com/faq/` (one); `"@type":"FAQPage"` in the raw HTML.
 
 | Box | SA | What was wrong (evidence) | Root fix (file:line) | Contract test | Live proof (command → result) |
 |---|---|---|---|---|---|
 | Owner law · one slash form | SA-P26 | `trailingSlash: false` wrote `page.html`; GitHub Pages 404s `/page/` | `docusaurus.config.ts:144` (`trailingSlash: true`); sitemap listing dates in the slashed form `:252`, `:262`; `static/llms.txt` links slashed | `src/seo/buildContract.test.ts` "slashed form, each one a built page", "no page.html", "llms.txt" | pending deploy: `curl -sI https://clearhire-docs.aoneahsan.com/faq` → 301 to `/faq/`; `/faq/` → 200 |
-| 1 · home not indexed | SA-P32 | home copy is generic feature cards | Pending content (see below); links in already exist: app footer "Docs" (do-follow), docs home → app, Google Play, aoneahsan.com | one self-canonical, no noindex | — |
+| 1 · home not indexed | SA-P32 | home copy is generic feature cards | `src/pages/index.tsx`: an answer under "What is ClearHire?", six cards each linking the page that explains it, a description and tagline (`docusaurus.config.ts:56`) only this site can carry; the false "streaks" claim gone from the home, the changelog, analytics and `llms.txt` (2026-12-03, OD-307 terms). Links in already exist: app footer "Docs" (do-follow), docs home → app, Google Play, aoneahsan.com | one self-canonical, no noindex | pending the docs publish after app Release 1c: `curl -s https://clearhire-docs.aoneahsan.com/ \| grep -o 'What is ClearHire?'` |
 | 2 · 34 compare pages | SA-P32 | each page already carries the rival's dated prices, a migration path, what you give up and nofollow source links | no change (owner law: stay indexed and submitted) | canonical + no noindex on all | — |
 | 3 · 3 white-label pages | SA-P32 | audit asked for noindex | overruled (below) | no noindex | — |
 | 4 · feeds / `.md` mirrors | SA-P33 | the build has no `.md` mirror; `feed.xml` as "crawled, not indexed" is expected | none needed (GitHub Pages cannot send headers in any case) | — | — |
@@ -46,10 +47,11 @@ Overruled by owner law (2026-11-27):
 
 | Box | Why not done | Who | Next action |
 |---|---|---|---|
-| 1 · home copy | new above-the-fold words need the Story Bible voice and the owner's go-ahead on the content batch | owner, then agent | confirm the batch plan |
-| 5 · 26 pages' unique angle | content batch | owner, then agent | same |
-| Compare facts | last checked 2026-11-07, past the 14-day refresh | agent (`/comparison-hub`) | refresh from each rival's own pages |
+| 5 · 26 pages' unique angle | content batch, covered by OD-307 (SEO-required copy on existing pages) | agent | Release 1d, with SA-P32's white-label text |
 | Ten locales | the site ships `en` only; this fix added no reader-facing string | owner (`/languages` run) | — |
+
+Done since: compare facts re-read from each rival's own pages on 1 December 2026 and live (`curl -s
+https://clearhire-docs.aoneahsan.com/compare/blind/ | grep -o 'Read on 1 December 2026'` → match, 2026-12-03).
 | Sitemap resubmission | every URL moved to the slashed form | owner (GSC, Bing) + main session (IndexNow) | resubmit `sitemap.xml` after deploy |
 | Deploy, live proof, IndexNow | main session owns git and deploy | main session | build → GitHub Pages → retest below |
 

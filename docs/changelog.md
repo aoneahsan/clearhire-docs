@@ -73,8 +73,8 @@ The following describe what is available in ClearHire today, grouped by area rat
 - **Employment verification** with a request flow, employer confirmation, timeout, and a countersignature — see [employment verification](/features/employment-verification).
 - **Job search** with location, remote, salary, and skill filters, plus saved searches and alerts — see [job search](/features/job-search).
 - **Application tracking** from applied to offer — see [application tracking](/features/applications-tracking).
-- **Career tools** including the ATS checker, cover-letter/bio/pitch generators, interview prep, salary insights, coding challenges, career paths, and optimizers — see [career tools](/features/career-tools).
-- **Gamification** with badges, levels, streaks, and leaderboards — see [gamification](/features/gamification).
+- **Career tools**: the ATS check, interview rehearsal, a salary calculator, letters and guides, most of them without an account. Four tools open ZTools instead — see [career tools](/features/career-tools).
+- **Gamification** with challenges, badges, levels and an opt-in leaderboard, and no streaks — see [gamification](/features/gamification).
 - **Analytics** for profile views, resume downloads, and application progress — see [analytics](/features/analytics).
 - **Notifications and emails** — in-app notifications, optional push, and a few transactional emails — see [notifications and emails](/features/notifications).
 
@@ -102,7 +102,7 @@ If either ships, this changelog and the relevant pages will be updated with the 
 ## FAQ
 
 ### What version is ClearHire on?
-These docs describe the 1.12.x line, which the web app runs. For the Android version currently published, check the [Google Play listing](https://play.google.com/store/apps/details?id=com.aoneahsan.clearhire) — it is authoritative and may trail the web app while an update is in review.
+These docs describe the rebuild, version 2 and later, which the web app runs. For the Android version currently published, check the [Google Play listing](https://play.google.com/store/apps/details?id=com.aoneahsan.clearhire) — it is authoritative and may trail the web app while an update is in review.
 
 ### Why aren't there exact release dates?
 This changelog stays honest and high-level. Rather than fabricate precise dates, it records capabilities and the broad year (2026).

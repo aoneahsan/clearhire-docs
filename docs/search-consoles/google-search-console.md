@@ -43,7 +43,7 @@ slashless `/faq` was crawled on 2026-09-21 and was not indexed either.
 
 | Console line | SA pattern | State |
 |---|---|---|
-| Home crawled, not indexed (`clearhire-docs#1` box 1) | SA-P32 | Home copy still generic feature cards: content pending (`fix-log.md`). |
+| Home crawled, not indexed (`clearhire-docs#1` box 1) | SA-P32 | New home copy written 2026-12-03 (answer under "What is ClearHire?", six linked cards, unique tagline and description); publishes with app Release 1c, then G2 asks for its indexing (`fix-log.md`). |
 | Slashed URLs unknown | none (discovery lag after SA-P26) | In the sitemap since 2026-11-27; Google last read it on 2026-11-29. G2 asks for indexing of the priority URLs. |
 | `/white-label/` discovered, not indexed | SA-P32 | Stays indexable (owner law, 2026-11-27); unique text in Release 1d (SA-P32 white-label pass). |
 

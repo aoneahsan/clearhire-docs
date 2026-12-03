@@ -23,7 +23,7 @@ ClearHire's differentiator is verified employment: a former or current employer 
 - **Web:** live at https://clearhire.aoneahsan.com
 - **Android:** live on Google Play (https://play.google.com/store/apps/details?id=com.aoneahsan.clearhire). Check the listing for the published version.
 - **iOS:** does not exist. No build, no review, no date.
-- **Browser extension:** built (v1.1.1) but NOT published to any store. Supports LinkedIn, Indeed, and Glassdoor only; its data stays local to the browser and does not sync to a ClearHire account.
+- **Browser extension:** none. A 1.x prototype was never published to any store and is not part of ClearHire 2.0.
 - **Sign-in:** Google only. There is no email-and-password registration.
 - **Verification** confirms that an employment relationship existed and was acknowledged. It does not rate performance, seniority, or salary.
 
@@ -39,16 +39,16 @@ This `llms.txt` follows the [llmstxt.org](https://llmstxt.org) spec — a struct
 ## Features
 
 - [Profile Management](https://clearhire-docs.aoneahsan.com/features/profile-management/): Experience, education, projects, skills, languages, certifications, and awards in one structured record.
-- [Resume Builder](https://clearhire-docs.aoneahsan.com/features/resume-builder/): Multiple templates, section control, and PDF/DOCX export.
+- [Resume Builder](https://clearhire-docs.aoneahsan.com/features/resume-builder/): Templates, section control, and six export formats, PDF and DOCX among them.
 - [Employment Verification](https://clearhire-docs.aoneahsan.com/features/employment-verification/): Request and grant verification; how the timeout and the countersignature work.
 - [Job Search](https://clearhire-docs.aoneahsan.com/features/job-search/): Filters, saved searches, and job alerts.
 - [Application Tracking](https://clearhire-docs.aoneahsan.com/features/applications-tracking/): Track every application through its stages.
 - [Company & Employee Reviews](https://clearhire-docs.aoneahsan.com/features/company-reviews/): Mutual reviews tied to verified employment.
 - [Career Tools](https://clearhire-docs.aoneahsan.com/features/career-tools/): the tool catalogue by group (resume, interviews, pay, job search, career direction, personal brand), the four tools that open ZTools, and the two AI screens.
-- [Gamification](https://clearhire-docs.aoneahsan.com/features/gamification/): Badges, levels, streaks, and leaderboards.
+- [Gamification](https://clearhire-docs.aoneahsan.com/features/gamification/): Challenges, badges, levels and an opt-in leaderboard. No streaks: points come from finishing a challenge, never from opening the app.
 - [Analytics](https://clearhire-docs.aoneahsan.com/features/analytics/): Profile views, resume downloads, and application metrics.
 - [For Companies](https://clearhire-docs.aoneahsan.com/features/for-companies/): Company profiles, job posting, applicant tracking, and verification.
-- [Browser Extension](https://clearhire-docs.aoneahsan.com/features/browser-extension/): LinkedIn profile capture and application auto-fill on LinkedIn, Indeed, and Glassdoor. Built but NOT published to any store.
+- [Browser Extension](https://clearhire-docs.aoneahsan.com/features/browser-extension/): Not part of ClearHire 2.0. The 1.x prototype was never published; the page says what to use instead.
 
 ## Guides
 
@@ -65,7 +65,7 @@ This `llms.txt` follows the [llmstxt.org](https://llmstxt.org) spec — a struct
 - [White-label questions](https://clearhire-docs.aoneahsan.com/white-label/faq/): Code, the buyout royalty, exclusivity, paying by Wise transfer, platforms, custom work.
 - Prices: https://clearhire.aoneahsan.com/white-label/pricing (read from the licensing service; not repeated in these docs)
 
-## Developers (switching on with the next release; not live on 19 November 2026)
+## Developers (live since 20 November 2026)
 
 - [Overview](https://clearhire-docs.aoneahsan.com/developers/): The API, MCP server, webhooks and calendar feed; full access to the seeker's own account, read-only access to a company's jobs and their applications.
 - [Access keys](https://clearhire-docs.aoneahsan.com/developers/authentication/): Bearer keys or OAuth, scopes (write includes read, remove never implied), 30/90/365-day expiry, the 10-minute reveal rule, 120 requests a minute per key plus a plan-set daily total, the error envelope.

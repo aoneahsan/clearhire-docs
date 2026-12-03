@@ -13,33 +13,44 @@ const PLAY_URL = platformHref('android');
 
 type Feature = {
   title: string;
+  to: string;
   body: string;
 };
 
+/**
+ * One card per part of the product, each opening the page that explains it. 🔴 Every figure here is one the app itself
+ * prints (the 7-day window, twelve stages, six export formats): change it in the app first, then here.
+ */
 const FEATURES: Feature[] = [
   {
-    title: 'Verified employment history',
-    body: 'Request verification from a past employer; once they confirm, the role is countersigned. Companies see the company that confirmed the role and the date it signed.',
+    title: 'Countersigned employment',
+    to: '/features/employment-verification',
+    body: 'You claim a role and the company has 7 days to answer, from an address on its own domain. A confirmed role carries the name and job title of the person who confirmed it. No answer and the claim expires: unconfirmed, never declined.',
   },
   {
-    title: 'One profile, many resumes',
-    body: 'Fill out a structured profile once — experience, education, projects, skills, languages, certifications, awards — then generate professional CVs from it and export to PDF or DOCX.',
+    title: 'Resumes cut from one profile',
+    to: '/features/resume-builder',
+    body: 'Write your history once, then make a resume for each job you go after. A countersigned role is marked as one on every resume that includes it. Six export formats, PDF and DOCX among them, and each says what it loses.',
   },
   {
-    title: 'Job search and alerts',
-    body: 'Search roles with filters for location, remote, salary, and skills. Save searches and turn on alerts so new matches reach you without re-running the same query.',
+    title: 'A job board that says who signs',
+    to: '/features/job-search',
+    body: 'Search by title, skill or company, then narrow by location, pay, contract and experience. The filter worth knowing is verified employer: a company that has countersigned at least one former employee’s record. It is not a rating.',
   },
   {
-    title: 'Application tracking',
-    body: 'Track every job you apply to through stages from applied to offer. Companies get a pipeline view of applicants; you get a clear board of where each application stands.',
+    title: 'Every application on one board',
+    to: '/features/applications-tracking',
+    body: 'Jobs you applied for through ClearHire and jobs you applied for anywhere else sit in one list, across twelve stages. The stage is your own filing and nobody else sees it. Where an employer answers in ClearHire, its last answer sits beside it.',
   },
   {
-    title: 'Mutual reviews',
-    body: 'Candidates review companies and companies review employees, tied to a verified employment link — so reviews come from people who actually worked together.',
+    title: 'Reviews that stop at one reply',
+    to: '/features/company-reviews',
+    body: 'You can review a company that countersigned your employment, and it can review you. Each review gets one reply from the other side, and then it ends. No thread, no votes.',
   },
   {
     title: 'Career tools',
-    body: 'An ATS check, interview practice, a salary estimate that prints its arithmetic, and streaks and badges that keep your job hunt moving. They run in your browser and send nothing anywhere.',
+    to: '/features/career-tools',
+    body: 'An ATS check against a real posting, interview rehearsal, a salary estimate that prints its arithmetic, and letters for the awkward moments. Most need no account, and the catalogue runs in your browser.',
   },
 ];
 
@@ -76,10 +87,30 @@ function HomepageHeader(): ReactNode {
   );
 }
 
+function HomepageAnswer(): ReactNode {
+  return (
+    <section className={styles.answer} aria-labelledby="what-is-clearhire">
+      <div className="container">
+        <h2 id="what-is-clearhire" className={styles.sectionTitle}>What is ClearHire?</h2>
+        <p>
+          A resume builder and job board built around one claim a resume cannot make about itself: that you held this
+          title, at this company, between these dates. You claim a role. A named person at that company answers from its
+          records, and their name, job title and the date stay on the record.
+        </p>
+        <p>
+          A role nobody has confirmed is not false. It is unconfirmed, and it says so. The{' '}
+          <Link to="/intro">introduction</Link> covers who it is for and what it will not claim.
+        </p>
+      </div>
+    </section>
+  );
+}
+
 function HomepageFeatures(): ReactNode {
   return (
-    <section className={styles.featuresWrap}>
+    <section className={styles.featuresWrap} aria-labelledby="where-each-part">
       <div className="container">
+        <h2 id="where-each-part" className={styles.sectionTitle}>Where each part is explained</h2>
         <div className="row">
           {FEATURES.map((f) => (
             <div
@@ -88,7 +119,9 @@ function HomepageFeatures(): ReactNode {
               style={{ marginBottom: '1.5rem' }}
             >
               <div className={styles.featureCard}>
-                <h3 className={styles.featureTitle}>{f.title}</h3>
+                <h3 className={styles.featureTitle}>
+                  <Link to={f.to}>{f.title}</Link>
+                </h3>
                 <p className={styles.featureBody}>{f.body}</p>
               </div>
             </div>
@@ -121,10 +154,11 @@ export default function Home(): ReactNode {
   return (
     <Layout
       title={`${siteConfig.title} — Resumes & countersigned employment`}
-      description="Documentation for ClearHire: build resumes, prove your employment history, search jobs, track applications, and exchange mutual reviews. Web and Android."
+      description="How ClearHire works: resumes cut from one profile, roles a named person at the company countersigns, a job board, a 12-stage tracker and reviews."
     >
       <HomepageHeader />
       <main>
+        <HomepageAnswer />
         <HomepageFeatures />
         <AuthorStrip />
       </main>

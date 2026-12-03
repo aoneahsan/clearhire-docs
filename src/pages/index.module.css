@@ -27,8 +27,32 @@
   flex-wrap: wrap;
 }
 
+/* "What is ClearHire?": the answer a search result quotes, read as the manual's first paragraph (2026-12-03). */
+.answer {
+  padding: 3rem 0 0;
+}
+
+.answer :global(.container) {
+  max-width: 760px;
+}
+
+.answer p {
+  font-size: 1.05rem;
+  line-height: 1.65;
+  margin: 0 0 1rem;
+}
+
+.sectionTitle {
+  font-size: clamp(1.35rem, 2.6vw, 1.75rem);
+  margin: 0 0 1rem;
+}
+
+.featuresWrap .sectionTitle {
+  margin-bottom: 1.5rem;
+}
+
 .featuresWrap {
-  padding: 4rem 0;
+  padding: 2.5rem 0 4rem;
   background: var(--ifm-background-color);
 }
 
@@ -51,6 +75,18 @@
   margin: 0 0 0.5rem;
   font-size: 1.125rem;
   font-weight: 600;
+}
+
+.featureTitle a {
+  color: inherit;
+  text-decoration: underline;
+  text-decoration-color: var(--ifm-color-primary-lighter);
+  text-underline-offset: 0.2em;
+}
+
+.featureTitle a:hover,
+.featureTitle a:focus-visible {
+  color: var(--ifm-color-primary);
 }
 
 .featureBody {

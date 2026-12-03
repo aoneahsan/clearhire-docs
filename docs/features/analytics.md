@@ -54,7 +54,7 @@ Yes. Profile views include anonymous visitors, counted at most once per visitor 
 A download is recorded when your resume file is retrieved. It is a useful proxy for genuine interest in your candidacy.
 
 ### How is analytics different from gamification?
-[Gamification](/features/gamification) motivates consistent activity with badges and streaks. Analytics measures real outcomes like views and downloads so you can make decisions.
+[Gamification](/features/gamification) gives points for finishing a challenge, never for opening the app, and has no streaks. Analytics counts what happened to your work: profile views, resume downloads, and how long each application stage has taken.
 
 ### Does ClearHire use third-party analytics internally?
 ClearHire uses analytics and monitoring providers to run the product. See the [privacy summary](/privacy) for the list and what is collected.
