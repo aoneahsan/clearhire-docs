@@ -31,11 +31,15 @@ you.
 
 **What the file holds:** your profile and preferences; the seven profile sections (experience, education, projects,
 skills, languages, certifications and awards); your resumes and cover letters; your portfolio items, portfolio links
-and video resumes; and your usage counts.
+and video resumes; your applications and job alerts; your saved tool results and AI runs; your employment records,
+with whether each was confirmed, declined or is still waiting and the reason a company gave when it declined; the
+outcome of an identity verification, meaning verified or not and when; the messages you sent; the reviews you wrote;
+and your usage counts.
 
-**What it does not hold:** your roles are in the file, but whether each was countersigned, declined or is still
-waiting is not. Applications, job alerts, saved tool results, messages and reviews are not in it either. Copy anything
-you need from those screens before you delete. Identity-verification documents are never exported.
+**What it does not hold:** messages someone sent you, because they are the sender's; a company's reply to your review,
+and reviews other people wrote; notes a company keeps for itself about a decision; and identity-verification
+documents, which are never exported. You can still read the messages and reviews in the app, so copy anything you need
+from those screens before you delete.
 
 ## Keep what the export cannot carry
 
