@@ -56,14 +56,21 @@ next time you open the product.
 
 ## Transactional emails
 
-ClearHire sends a few transactional emails tied to specific actions:
+ClearHire emails you only about something you did, or something that happened to your own account:
 
-- **Welcome** email when you first sign in.
-- **Contact-form reply** routing when you message the team.
-- **Account-deletion confirmation** after you delete your account.
-- **Identity-verification result** when your verification is decided.
+- **Applications:** a receipt when you apply to a job through ClearHire.
+- **Job alerts:** a digest of new postings for an alert you saved.
+- **Employment verification:** the employer you ask gets the request; you get their answer when they confirm or
+  decline the role, and a message when a company starts a record about you.
+- **Work address:** a link to confirm your work email for a company.
+- **Teams:** an invitation when someone adds you to their team.
+- **Account security:** a notice when a recovery code is used to sign in, or two-step sign-in is turned off.
+- **Developer access:** a notice when an access key, a webhook, a calendar feed or a connected app is added,
+  replaced or stopped on your account.
+- **Announcements:** the system announcements described above.
 
-ClearHire does **not** send marketing or promotional email, and there is no newsletter.
+A message you send through the contact form goes to the ClearHire team. ClearHire does **not** send marketing or
+promotional email, and there is no newsletter.
 
 ## What notifications do not do
 
@@ -77,7 +84,7 @@ ClearHire does **not** send marketing or promotional email, and there is no news
 Open **Notification Settings** in ClearHire and toggle push for your device or browser. It is off until you turn it on, and you can turn it off again at any time.
 
 ### Will ClearHire email me marketing?
-No. ClearHire sends only transactional emails — welcome, contact-form reply, account-deletion confirmation, and identity-verification result.
+No. Every email ClearHire sends is about your own account or something you did: an application receipt, a job alert you saved, an employment-verification answer, a team invitation, a security or developer-access notice, or a system announcement.
 
 ### What can I get in-app notifications about?
 Application-status changes, employment-verification results, reviews tied to your verified employment, and occasional admin announcements.

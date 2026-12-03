@@ -19,8 +19,11 @@ ClearHire stores the data needed to run the product in a Postgres database on Su
 - [Applications](/features/applications-tracking) you track and their stages
 - [Reviews](/features/company-reviews) tied to verified employment
 - [Verification](/features/employment-verification) requests and confirmations
+- Resume reviews and job matches you run, kept until the resume they ran on, or your account, is deleted. A job match
+  keeps the posting's first line as its title, never the posting
 
-Files you upload (for projects or portfolio) are stored in **FilesHub** rather than in the database.
+Files you upload (resume files, portfolio files, profile photos) and Speak recordings with their transcripts are
+stored in **FilesHub** rather than in the database.
 
 ClearHire also keeps aggregate [profile-view counts](/features/analytics). For signed-out visitors, view counting uses a per-day identifier to avoid double-counting and does not build a personal profile of the viewer.
 
@@ -30,19 +33,26 @@ To operate, ClearHire relies on a small set of providers:
 
 | Provider | Purpose |
 | --- | --- |
+| Google Sign-In | Signing in. ClearHire receives your name, email and profile picture, never your password |
 | Supabase | The database, authentication, and the server functions the app runs on |
-| Google Analytics 4 | Product analytics |
-| Amplitude | Product analytics |
-| Microsoft Clarity | Product and usage insight |
-| Sentry | Error monitoring |
+| FilesHub | Files you upload, Speak recordings and their transcripts, and transactional email |
+| Cloudflare | Serving the website. It sees the IP address of each request, as any web host does |
 | OneSignal | Push notifications, if you turn them on |
-| FilesHub | Storage for uploaded files and transactional email delivery |
+| Google Play | Distributing and updating the Android app |
+| Sentry | Crash and error reporting |
+| Amplitude | Product analytics: which features are used, and where a flow is abandoned |
+| Microsoft Clarity | Session replay and heatmaps on pages you can open without signing in. It stops when you sign in |
+| Google Analytics 4 | Aggregate traffic: which pages are reached, from where, and on what device |
+| Anthropic | AI features: the text you send to an AI tool (a resume to review, a posting to match) and Speak transcripts. It does not train its models on them |
+| Groq | Turning a Speak recording into text. It does not train its models on the audio or the words |
+| OpenAI | The AI fallback when Anthropic is unavailable, and every AI request when you use your own OpenAI key. It does not train its models on API requests |
+| Your browser's speech recognition | The first transcript of a Speak recording. Chrome sends the audio to Google's speech service; ClearHire receives only the words |
 
 This list is kept in step with the provider table in the
 [in-app privacy policy](https://clearhire.aoneahsan.com/privacy), which is the binding one. If the
 two ever disagree, that policy is right and this page is out of date.
 
-ClearHire sends a small number of transactional emails through FilesHub — welcome, contact-form reply, account-deletion confirmation, and identity-verification result. It sends no marketing email. See [notifications and emails](/features/notifications).
+ClearHire sends transactional email through FilesHub, each one about your own account or something you did: application receipts, alerts you saved, employment-verification requests and answers, team invitations, and security notices. It sends no marketing email. The full list is in [notifications and emails](/features/notifications).
 
 These help the app function, understand usage, and stay reliable. ClearHire does **not** use third-party advertising networks; the only promotions shown are first-party ads for the developer's other apps.
 
@@ -54,7 +64,7 @@ These help the app function, understand usage, and stay reliable. ClearHire does
 
 ClearHire shows promotions for the developer's other apps only — including a promo card that opens shortly after launch. There are no third-party ad networks, which means your data is not sold or shared to power external ad targeting.
 
-Be aware that the analytics providers listed above still run regardless of the promotions: Microsoft Clarity in particular records usage sessions. There is no in-app toggle to switch product analytics off.
+The analytics providers listed above run for everyone, whatever promotions you see. Microsoft Clarity records sessions only on pages you can open without signing in, and stops when you sign in. There is no in-app toggle to switch product analytics off.
 
 ## Your rights: export and delete
 
@@ -79,6 +89,9 @@ No. ClearHire uses no third-party ad networks and shows only first-party promoti
 
 ### Where are my uploaded files stored?
 Uploaded files are stored in FilesHub. Other data (profile, resumes, applications, reviews) is stored in the Supabase database.
+
+### Does ClearHire send my resume to an AI provider?
+Only when you run an AI tool. Resume review and job match send that text to Anthropic, or to OpenAI when Anthropic is unavailable or you use your own OpenAI key. Anthropic does not train its models on it, and OpenAI does not train on API requests. The result is kept until you delete the resume it ran on, or your account.
 
 ### What is shared during verification?
 Only what is necessary for the employer to confirm the role. See [employment verification](/features/employment-verification).
