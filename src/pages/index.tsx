@@ -4,6 +4,7 @@ import Link from '@docusaurus/Link';
 import useDocusaurusContext from '@docusaurus/useDocusaurusContext';
 import Layout from '@theme/Layout';
 
+import {OwnLink} from '@site/src/components/ecosystem/parts';
 import {OTHER_PLATFORMS, platformHref} from '@site/src/data/platforms';
 import styles from './index.module.css';
 
@@ -38,7 +39,7 @@ const FEATURES: Feature[] = [
   },
   {
     title: 'Career tools',
-    body: 'An ATS resume checker, cover-letter and bio generators, interview prep, salary insights, and gamified streaks and badges that keep your job hunt moving.',
+    body: 'An ATS check, interview practice, a salary estimate that prints its arithmetic, and streaks and badges that keep your job hunt moving. They run in your browser and send nothing anywhere.',
   },
 ];
 
@@ -59,14 +60,14 @@ function HomepageHeader(): ReactNode {
           >
             Quick Start
           </Link>
-          <Link className="button button--outline button--lg" href={APP_URL}>
+          <OwnLink className="button button--outline button--lg" href={APP_URL}>
             Open the app
-          </Link>
+          </OwnLink>
         </div>
         <p className={styles.also}>
           <span>Also on</span>
           {OTHER_PLATFORMS.filter((platform) => !platform.primary).map((platform) => (
-            <Link key={platform.id} href={platform.href}>{platform.name}</Link>
+            <OwnLink key={platform.id} href={platform.href}>{platform.name}</OwnLink>
           ))}
           <Link to="/apps">All apps →</Link>
         </p>
@@ -103,12 +104,12 @@ function AuthorStrip(): ReactNode {
     <section className={styles.authorStrip}>
       <div className="container">
         <p>
-          Three plans: <Link href={`${APP_URL}/pricing`}>Free, Pro and Team</Link>. Free is a plan, not a trial. Get it on{' '}
-          <Link href={PLAY_URL}>Google Play</Link> or open it on the{' '}
-          <Link href={APP_URL}>web</Link>. Built and maintained by{' '}
+          Three plans: <OwnLink href={`${APP_URL}/pricing`}>Free, Pro and Team</OwnLink>. Free is a plan, not a trial. Get it on{' '}
+          <OwnLink href={PLAY_URL}>Google Play</OwnLink> or open it on the{' '}
+          <OwnLink href={APP_URL}>web</OwnLink>. Built and maintained by{' '}
           <Link to="/about-the-author">the ClearHire team</Link> —{' '}
-          <Link href="https://aoneahsan.com">aoneahsan.com</Link> ·{' '}
-          <Link href="https://github.com/aoneahsan">GitHub</Link>
+          <OwnLink href="https://aoneahsan.com">aoneahsan.com</OwnLink> ·{' '}
+          <OwnLink href="https://github.com/aoneahsan">GitHub</OwnLink>
         </p>
       </div>
     </section>

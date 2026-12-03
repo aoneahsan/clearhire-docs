@@ -1,19 +1,23 @@
 /**
- * Shared parts of the More from Zaions pages on the docs site: one do-follow link to our own sites, and one page head.
+ * Shared parts of the docs site's own pages (home, `/apps`, the More from Zaions pages): one do-follow link to our own
+ * sites, and one page head.
  */
 import Link from '@docusaurus/Link';
 import type { ReactNode } from 'react';
+
+import { OWN_REL } from '@site/src/seo/linkPolicy';
 
 import { t } from './data';
 import styles from './ecosystem.module.css';
 
 /**
  * A link to one of our own sites or products: do-follow (`rel="noopener"` only — never `nofollow`, and never the
- * `noreferrer` Docusaurus adds to an external `<Link>`), a new tab, and the new tab said aloud (WCAG 3.2.5).
+ * `noreferrer` Docusaurus adds to an external `<Link>`), a new tab, and the new tab said aloud (WCAG 3.2.5). Only for
+ * our own URLs: `buildContract.test.ts` fails the build when one of these points anywhere else.
  */
 export function OwnLink({ href, className, children }: { readonly href: string; readonly className?: string; readonly children: ReactNode }): ReactNode {
   return (
-    <a href={href} target="_blank" rel="noopener" className={className}>
+    <a href={href} target="_blank" rel={OWN_REL} className={className}>
       {children}
       <span className={styles.srOnly}> {t('common:link.newTab')}</span>
     </a>

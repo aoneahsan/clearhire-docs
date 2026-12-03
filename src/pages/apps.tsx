@@ -1,8 +1,8 @@
 import type {ReactNode} from 'react';
 import Head from '@docusaurus/Head';
-import Link from '@docusaurus/Link';
 import Layout from '@theme/Layout';
 import Heading from '@theme/Heading';
+import {OwnLink} from '@site/src/components/ecosystem/parts';
 import {APPS_PAGE, CURRENT_SURFACE, PLATFORMS, type Platform} from '@site/src/data/platforms';
 import styles from './apps.module.css';
 
@@ -50,7 +50,7 @@ export default function Apps(): ReactNode {
                 <p>{platform.text}</p>
                 {current
                   ? <span className={styles.here}>You're reading it</span>
-                  : <Link className={platform.primary ? 'button button--primary' : 'button button--secondary'} href={platform.href}>{platform.cta}</Link>}
+                  : <OwnLink className={platform.primary ? 'button button--primary' : 'button button--secondary'} href={platform.href}>{platform.cta}</OwnLink>}
               </article>
             );
           })}

@@ -13,6 +13,7 @@ import config from '../../docusaurus.config';
 import roster from '../data/ecosystem.json';
 import { CURRENT_PRODUCT_ID } from '../data/ecosystemMeta';
 import { faqPairs } from '../plugins/faqSchema';
+import { isOwnUrl } from './linkPolicy';
 
 const BUILD = join(process.cwd(), 'build');
 const ORIGIN = 'https://clearhire-docs.aoneahsan.com';
@@ -28,6 +29,11 @@ function walk(dir: string): string[] {
 /** `https://host/a/b/` is served from `a/b/index.html`. */
 const fileFor = (url: string): string => `${url.slice(ORIGIN.length + 1)}index.html`;
 const count = (html: string, pattern: RegExp): number => html.match(pattern)?.length ?? 0;
+/** One attribute of a built tag; the minifier drops the quotes wherever it can. */
+const attrOf = (tag: string, name: string): string | undefined => {
+  const m = new RegExp(`\\s${name}=(?:"([^"]*)"|'([^']*)'|([^\\s>]+))`).exec(tag);
+  return m === null ? undefined : (m[1] ?? m[2] ?? m[3]);
+};
 const ldBlocks = (html: string): string[] =>
   [...html.matchAll(/<script type="application\/ld\+json"[^>]*>([\s\S]*?)<\/script>/g)].map((m) => m[1] ?? '');
 
@@ -122,5 +128,49 @@ describe('the built docs site, as a crawler reads it', () => {
     const links = [...read('llms.txt').matchAll(/\((https:\/\/clearhire-docs\.aoneahsan\.com\/[^)]*)\)/g)].map((m) => m[1] ?? '');
     expect(links.length).toBeGreaterThan(10);
     expect(links.filter((url) => !url.endsWith('/') || !existsSync(join(BUILD, fileFor(url))))).toStrictEqual([]);
+  });
+
+  it('sends every outside link by the link law: ours with noopener alone, everyone else with nofollow', () => {
+    const wrong: string[] = [];
+    let checked = 0;
+    for (const file of walk(BUILD).filter((name) => name.endsWith('.html'))) {
+      /* Scripts are left out: Docusaurus's wrong-baseUrl notice carries a docusaurus.io link as a string, never a link. */
+      const html = read(file).replace(/<script\b[\s\S]*?<\/script>/g, '');
+      for (const [tag] of html.matchAll(/<a\b[^>]*>/g)) {
+        const href = attrOf(tag, 'href');
+        if (href === undefined || !/^https?:\/\//i.test(href)) continue;
+        checked += 1;
+        const rel = new Set((attrOf(tag, 'rel') ?? '').split(/\s+/).filter(Boolean));
+        const lawful = isOwnUrl(href) ? rel.size === 1 && rel.has('noopener') : rel.has('nofollow') && rel.has('noopener');
+        if (!lawful) wrong.push(`${file}: ${href} rel="${[...rel].join(' ')}"`);
+      }
+    }
+    expect(checked).toBeGreaterThan(1000);
+    expect(wrong.length, wrong.slice(0, 12).join('\n')).toBe(0);
+  });
+});
+
+describe('the link policy', () => {
+  it('knows ours from everyone else', () => {
+    const ours = [
+      'https://aoneahsan.com',
+      'https://clearhire.aoneahsan.com/pricing',
+      'https://ztools.zaions.com/bio-generator',
+      'https://github.com/aoneahsan/clearhire-docs',
+      'https://linkedin.com/in/aoneahsan',
+      'https://www.npmjs.com/~aoneahsan',
+      'https://play.google.com/store/apps/details?id=com.aoneahsan.clearhire',
+      'https://trizlink.com',
+    ];
+    const theirs = [
+      'https://www.standardwebhooks.com/',
+      'https://lxvdadoeyghxqyanpyla.supabase.co/functions/v1/api/v1',
+      'https://github.com/facebook/docusaurus',
+      'https://www.linkedin.com/help/linkedin/answer/a1359065',
+      'https://play.google.com/store/apps/details?id=com.linkedin.android',
+      'https://notaoneahsan.com',
+    ];
+    expect(ours.filter((href) => !isOwnUrl(href))).toStrictEqual([]);
+    expect(theirs.filter((href) => isOwnUrl(href))).toStrictEqual([]);
   });
 });

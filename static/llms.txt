@@ -1,6 +1,6 @@
 # ClearHire — Documentation Index
 
-> ClearHire is a resume builder and verified-employment job platform. You fill out one structured profile, generate professional resumes from it (PDF/DOCX), and request employment verification from past employers so the company countersigns each role it confirms. It adds job search with alerts, application tracking, mutual candidate-company reviews, and career tools (ATS checker, cover-letter generator, interview prep). Available on the web and on Android. Three plans: Free, Pro and Team. Free is a plan, not a trial. App: https://clearhire.aoneahsan.com. Made by an independent developer, the ClearHire team (https://aoneahsan.com).
+> ClearHire is a resume builder and verified-employment job platform. You fill out one structured profile, generate professional resumes from it (PDF/DOCX), and request employment verification from past employers so the company countersigns each role it confirms. It adds job search with alerts, application tracking, mutual candidate-company reviews, and career tools that run in the browser (ATS check, interview practice, a salary estimate that shows its arithmetic). Available on the web and on Android. Three plans: Free, Pro and Team. Free is a plan, not a trial. App: https://clearhire.aoneahsan.com. Made by an independent developer, the ClearHire team (https://aoneahsan.com).
 
 
 ## Get ClearHire
@@ -44,7 +44,7 @@ This `llms.txt` follows the [llmstxt.org](https://llmstxt.org) spec — a struct
 - [Job Search](https://clearhire-docs.aoneahsan.com/features/job-search/): Filters, saved searches, and job alerts.
 - [Application Tracking](https://clearhire-docs.aoneahsan.com/features/applications-tracking/): Track every application through its stages.
 - [Company & Employee Reviews](https://clearhire-docs.aoneahsan.com/features/company-reviews/): Mutual reviews tied to verified employment.
-- [Career Tools](https://clearhire-docs.aoneahsan.com/features/career-tools/): ATS checker, cover-letter and bio generators, interview prep, salary insights.
+- [Career Tools](https://clearhire-docs.aoneahsan.com/features/career-tools/): the tool catalogue by group (resume, interviews, pay, job search, career direction, personal brand), the four tools that open ZTools, and the two AI screens.
 - [Gamification](https://clearhire-docs.aoneahsan.com/features/gamification/): Badges, levels, streaks, and leaderboards.
 - [Analytics](https://clearhire-docs.aoneahsan.com/features/analytics/): Profile views, resume downloads, and application metrics.
 - [For Companies](https://clearhire-docs.aoneahsan.com/features/for-companies/): Company profiles, job posting, applicant tracking, and verification.

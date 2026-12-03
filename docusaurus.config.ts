@@ -11,6 +11,7 @@ import {APPS_LASTMOD, OTHER_PLATFORMS, platformHref} from './src/data/platforms'
 import ownerProfile from './src/data/owner-profile.json';
 import ecosystemCopy from './src/data/ecosystem-copy.en.json';
 import { ECOSYSTEM_LASTMOD } from './src/data/ecosystemMeta';
+import { relFor } from './src/seo/linkPolicy';
 
 // ---------------------------------------------------------------------------
 // ClearHire — Documentation site config
@@ -34,6 +35,8 @@ const FOOTER_CREDIT = [
   `<a href="/about-developer/">${ecosystemCopy.common.footer.aboutDeveloper}</a>`,
   `<a href="/ecosystem/">${ecosystemCopy.common.footer.moreFromZaions}</a>`,
 ].join(' · ');
+/** A navbar or footer item that leaves the site, with the link law's `rel` (`src/seo/linkPolicy.ts`), never the theme's. */
+const outbound = (label: string, href: string): { label: string; href: string; rel: string } => ({ label, href, rel: relFor(href) });
 
 /**
  * Whether blog/ holds a post yet. Until it does, the blog stays off: an empty blog page would sit in sitemap.xml with
@@ -383,13 +386,12 @@ const config: Config = {
           label: 'Get ClearHire',
           position: 'right',
           items: [
-            ...OTHER_PLATFORMS.map((platform) => ({ label: platform.name, href: platform.href })),
+            ...OTHER_PLATFORMS.map((platform) => outbound(platform.name, platform.href)),
             { label: 'All apps', to: '/apps' },
           ],
         },
         {
-          href: 'https://github.com/aoneahsan/clearhire-docs',
-          label: 'GitHub',
+          ...outbound('GitHub', 'https://github.com/aoneahsan/clearhire-docs'),
           position: 'right',
         },
       ],
@@ -400,7 +402,7 @@ const config: Config = {
         {
           title: 'Get ClearHire',
           items: [
-            ...OTHER_PLATFORMS.map((platform) => ({ label: platform.name, href: platform.href })),
+            ...OTHER_PLATFORMS.map((platform) => outbound(platform.name, platform.href)),
             { label: 'All apps', to: '/apps' },
           ],
         },
@@ -435,10 +437,10 @@ const config: Config = {
         {
           title: 'Built by the ClearHire team',
           items: [
-            { label: 'aoneahsan.com', href: 'https://aoneahsan.com' },
-            { label: 'LinkedIn', href: 'https://linkedin.com/in/aoneahsan' },
-            { label: 'GitHub', href: 'https://github.com/aoneahsan' },
-            { label: 'npm packages', href: 'https://www.npmjs.com/~aoneahsan' },
+            outbound('aoneahsan.com', 'https://aoneahsan.com'),
+            outbound('LinkedIn', 'https://linkedin.com/in/aoneahsan'),
+            outbound('GitHub', 'https://github.com/aoneahsan'),
+            outbound('npm packages', 'https://www.npmjs.com/~aoneahsan'),
           ],
         },
       ],
