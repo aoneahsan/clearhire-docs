@@ -5,98 +5,238 @@
     <link>https://clearhire-docs.aoneahsan.com/</link>
     <description><![CDATA[The manual for ClearHire: resumes built from one profile, and roles a named person at the company has countersigned. What each part does, and what it will not claim.]]></description>
     <language>en</language>
-    <lastBuildDate>Thu, 03 Dec 2026 19:45:08 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 08:03:39 GMT</lastBuildDate>
     <atom:link href="https://clearhire-docs.aoneahsan.com/feed.xml" rel="self" type="application/rss+xml" />
-    <item>
-      <title>Exporting or Deleting Your ClearHire Data and Account</title>
-      <link>https://clearhire-docs.aoneahsan.com/guides/data-export-and-deletion</link>
-      <guid isPermaLink="true">https://clearhire-docs.aoneahsan.com/guides/data-export-and-deletion</guid>
-      <pubDate>Thu, 03 Dec 2026 19:45:08 GMT</pubDate>
-      <description><![CDATA[How to export your ClearHire data and how to delete your account and data using the in-app account-deletion flow, with a pointer to the full privacy policy.]]></description>
-    </item>
     <item>
       <title>ClearHire Changelog: Versions and Notable Releases</title>
       <link>https://clearhire-docs.aoneahsan.com/changelog</link>
       <guid isPermaLink="true">https://clearhire-docs.aoneahsan.com/changelog</guid>
-      <pubDate>Thu, 03 Dec 2026 12:08:55 GMT</pubDate>
-      <description><![CDATA[A high-level, honest changelog for ClearHire: the 2.15 rebuild on a new backend, what it added and dropped, and the 1.12.x line that came before it.]]></description>
+      <pubDate>Fri, 04 Dec 2026 08:03:39 GMT</pubDate>
+      <description><![CDATA[ClearHire’s release history: 2.15.0, the rebuild that reached Google Play on 27 October 2026, what it added and dropped, and the 1.12.x line before it.]]></description>
     </item>
     <item>
-      <title>ClearHire FAQ: Pricing, Accounts, Verification, Data</title>
+      <title>ClearHire FAQ: Plan Requests, Two Clocks, Export, Streaks</title>
       <link>https://clearhire-docs.aoneahsan.com/faq</link>
       <guid isPermaLink="true">https://clearhire-docs.aoneahsan.com/faq</guid>
-      <pubDate>Thu, 03 Dec 2026 12:08:55 GMT</pubDate>
-      <description><![CDATA[Answers to common ClearHire questions about pricing, accounts, employment verification, privacy, resume formats, platforms, account deletion, and who built it.]]></description>
+      <pubDate>Fri, 04 Dec 2026 08:03:39 GMT</pubDate>
+      <description><![CDATA[Straight answers about ClearHire: getting Pro with no card form, why a company gets seven days and you three, the data export, calendar feeds and streaks.]]></description>
     </item>
     <item>
-      <title>Analytics in ClearHire: Profile Views and Downloads</title>
+      <title>ClearHire Analytics: Measured, Derived or Not Counted</title>
       <link>https://clearhire-docs.aoneahsan.com/features/analytics</link>
       <guid isPermaLink="true">https://clearhire-docs.aoneahsan.com/features/analytics</guid>
-      <pubDate>Thu, 03 Dec 2026 12:08:55 GMT</pubDate>
-      <description><![CDATA[Analytics in ClearHire show your profile views, resume downloads, and application progress, turning job-search activity into signals you can act on.]]></description>
+      <pubDate>Fri, 04 Dec 2026 08:03:39 GMT</pubDate>
+      <description><![CDATA[ClearHire analytics labels every figure Measured, Derived or Not counted across four screens: applications, profile, resumes and search. A dash means unknown.]]></description>
     </item>
     <item>
-      <title>Employment Verification in ClearHire: How It Works</title>
+      <title>ClearHire Application Tracking: Twelve Stages, Five Phases</title>
+      <link>https://clearhire-docs.aoneahsan.com/features/applications-tracking</link>
+      <guid isPermaLink="true">https://clearhire-docs.aoneahsan.com/features/applications-tracking</guid>
+      <pubDate>Fri, 04 Dec 2026 08:03:39 GMT</pubDate>
+      <description><![CDATA[ClearHire tracks every application, sent through it or logged from elsewhere, across twelve stages in five board phases, with each move kept in its history.]]></description>
+    </item>
+    <item>
+      <title>ClearHire and Browser Extensions: There Is No Extension</title>
+      <link>https://clearhire-docs.aoneahsan.com/features/browser-extension</link>
+      <guid isPermaLink="true">https://clearhire-docs.aoneahsan.com/features/browser-extension</guid>
+      <pubDate>Fri, 04 Dec 2026 08:03:39 GMT</pubDate>
+      <description><![CDATA[ClearHire has no browser extension. A prototype that captured LinkedIn profiles and filled in forms was never published; jobs from elsewhere are added by hand.]]></description>
+    </item>
+    <item>
+      <title>ClearHire Company Reviews: One Review, One Reply, No Score</title>
+      <link>https://clearhire-docs.aoneahsan.com/features/company-reviews</link>
+      <guid isPermaLink="true">https://clearhire-docs.aoneahsan.com/features/company-reviews</guid>
+      <pubDate>Fri, 04 Dec 2026 08:03:39 GMT</pubDate>
+      <description><![CDATA[In ClearHire you review a company only if it countersigned your role. A moderator reads it first, the company may reply once, and no rating is ever averaged.]]></description>
+    </item>
+    <item>
+      <title>ClearHire Employment Verification: Five States, Two Clocks</title>
       <link>https://clearhire-docs.aoneahsan.com/features/employment-verification</link>
       <guid isPermaLink="true">https://clearhire-docs.aoneahsan.com/features/employment-verification</guid>
-      <pubDate>Thu, 03 Dec 2026 12:08:55 GMT</pubDate>
+      <pubDate>Fri, 04 Dec 2026 08:03:39 GMT</pubDate>
       <description><![CDATA[How a claimed role moves through ClearHire’s five verification states, the 7-day and 3-day clocks, where a request goes, and what a countersignature proves.]]></description>
     </item>
     <item>
-      <title>ClearHire for Companies: Post Jobs, Verify, and Hire</title>
+      <title>ClearHire for Companies: Free Listing, Paid Talent Search</title>
       <link>https://clearhire-docs.aoneahsan.com/features/for-companies</link>
       <guid isPermaLink="true">https://clearhire-docs.aoneahsan.com/features/for-companies</guid>
-      <pubDate>Thu, 03 Dec 2026 12:08:55 GMT</pubDate>
-      <description><![CDATA[ClearHire for companies covers company profiles, job posting, applicant tracking, talent search, employee reviews, and employment verification in one place.]]></description>
+      <pubDate>Fri, 04 Dec 2026 08:03:39 GMT</pubDate>
+      <description><![CDATA[Companies list, post roles, run applicants and answer verification on ClearHire for free. Only talent search, reading countersigned roles, needs Pro or Team.]]></description>
     </item>
     <item>
-      <title>ClearHire Gamification: Challenges, Badges and Levels</title>
+      <title>ClearHire Challenges and Levels: Five Tasks, No Streaks</title>
       <link>https://clearhire-docs.aoneahsan.com/features/gamification</link>
       <guid isPermaLink="true">https://clearhire-docs.aoneahsan.com/features/gamification</guid>
-      <pubDate>Thu, 03 Dec 2026 12:08:55 GMT</pubDate>
-      <description><![CDATA[ClearHire has challenges, badges, levels and an opt-in leaderboard. Points come from finishing a challenge, never from opening the app, and nothing decays.]]></description>
+      <pubDate>Fri, 04 Dec 2026 08:03:39 GMT</pubDate>
+      <description><![CDATA[ClearHire has five challenges, eight badges and six levels, from 0 to 4,500 points. Points come from finished work, never from visits, and nothing decays.]]></description>
     </item>
     <item>
       <title>Job Search in ClearHire: Filters, Alerts, Saved Searches</title>
       <link>https://clearhire-docs.aoneahsan.com/features/job-search</link>
       <guid isPermaLink="true">https://clearhire-docs.aoneahsan.com/features/job-search</guid>
-      <pubDate>Thu, 03 Dec 2026 12:08:55 GMT</pubDate>
+      <pubDate>Fri, 04 Dec 2026 08:03:39 GMT</pubDate>
       <description><![CDATA[Job search in ClearHire filters roles by verified employer, place, remote, pay and level, with saved searches and alerts. How each filter works, and its limits.]]></description>
     </item>
     <item>
-      <title>ClearHire Page Tours and the How ClearHire Works Page</title>
+      <title>ClearHire Notifications and Emails: In-App, Push, and Email</title>
+      <link>https://clearhire-docs.aoneahsan.com/features/notifications</link>
+      <guid isPermaLink="true">https://clearhire-docs.aoneahsan.com/features/notifications</guid>
+      <pubDate>Fri, 04 Dec 2026 08:03:39 GMT</pubDate>
+      <description><![CDATA[ClearHire tells you about your own account in the app, in announcements at three levels of loudness, and in a few emails. Push is off unless you turn it on.]]></description>
+    </item>
+    <item>
+      <title>ClearHire Page Tours and the Six Steps of How It Works</title>
       <link>https://clearhire-docs.aoneahsan.com/features/page-tours-and-walkthrough</link>
       <guid isPermaLink="true">https://clearhire-docs.aoneahsan.com/features/page-tours-and-walkthrough</guid>
-      <pubDate>Thu, 03 Dec 2026 12:08:55 GMT</pubDate>
-      <description><![CDATA[ClearHire's page tours walk you through one page at a time, and the How ClearHire works page covers the product in six steps. Here is how both work.]]></description>
+      <pubDate>Fri, 04 Dec 2026 08:03:39 GMT</pubDate>
+      <description><![CDATA[Eight ClearHire pages carry a tour behind Take a tour of this page, and each step is named here. How ClearHire works covers the product in six public steps.]]></description>
+    </item>
+    <item>
+      <title>ClearHire Pro and Team: Prices, Limits and Plan Requests</title>
+      <link>https://clearhire-docs.aoneahsan.com/features/paid-plans</link>
+      <guid isPermaLink="true">https://clearhire-docs.aoneahsan.com/features/paid-plans</guid>
+      <pubDate>Fri, 04 Dec 2026 08:03:39 GMT</pubDate>
+      <description><![CDATA[ClearHire Pro is $90 a year or $9 a month, Team $70 a seat a year from three seats. Both are requested in the app and set up by the team. There is no card form.]]></description>
     </item>
     <item>
       <title>ClearHire on a Phone: App View, Tab Bar and Account Sheet</title>
       <link>https://clearhire-docs.aoneahsan.com/features/phone-app-view</link>
       <guid isPermaLink="true">https://clearhire-docs.aoneahsan.com/features/phone-app-view</guid>
-      <pubDate>Thu, 03 Dec 2026 12:08:55 GMT</pubDate>
-      <description><![CDATA[On a phone ClearHire opens as an app, with a top bar, a tab bar and one action under your thumb. Here is what changes on a phone and what stays the same.]]></description>
+      <pubDate>Fri, 04 Dec 2026 08:03:39 GMT</pubDate>
+      <description><![CDATA[On a phone, ClearHire’s dashboard leads with the company closest to its seven-day deadline, then four tiles and a four-tab bar. What the app view changes.]]></description>
     </item>
     <item>
-      <title>ClearHire Resume Builder: Templates, PDF, and DOCX</title>
+      <title>ClearHire Profile Management: Seven Sections, One Record</title>
+      <link>https://clearhire-docs.aoneahsan.com/features/profile-management</link>
+      <guid isPermaLink="true">https://clearhire-docs.aoneahsan.com/features/profile-management</guid>
+      <pubDate>Fri, 04 Dec 2026 08:03:39 GMT</pubDate>
+      <description><![CDATA[Your ClearHire profile holds the seven sections every resume is cut from. Only Experience can be countersigned, and nothing is public until you publish it.]]></description>
+    </item>
+    <item>
+      <title>ClearHire Resume Builder: Six Formats, Countersigned Roles</title>
       <link>https://clearhire-docs.aoneahsan.com/features/resume-builder</link>
       <guid isPermaLink="true">https://clearhire-docs.aoneahsan.com/features/resume-builder</guid>
-      <pubDate>Thu, 03 Dec 2026 12:08:55 GMT</pubDate>
+      <pubDate>Fri, 04 Dec 2026 08:03:39 GMT</pubDate>
       <description><![CDATA[The ClearHire resume builder cuts a resume from your profile, with templates, section control, a page-accurate preview, six export formats and a revocable link.]]></description>
     </item>
     <item>
-      <title>Create Your ClearHire Profile: 7 Sections Explained</title>
-      <link>https://clearhire-docs.aoneahsan.com/getting-started/create-your-profile</link>
-      <guid isPermaLink="true">https://clearhire-docs.aoneahsan.com/getting-started/create-your-profile</guid>
-      <pubDate>Thu, 03 Dec 2026 12:08:55 GMT</pubDate>
-      <description><![CDATA[Your ClearHire profile has seven sections that feed every resume and job match. Learn what each section captures, plus tips for completeness and privacy.]]></description>
+      <title>Your First ClearHire Resume: Profile to PDF in Six Steps</title>
+      <link>https://clearhire-docs.aoneahsan.com/getting-started/build-your-first-resume</link>
+      <guid isPermaLink="true">https://clearhire-docs.aoneahsan.com/getting-started/build-your-first-resume</guid>
+      <pubDate>Fri, 04 Dec 2026 08:03:39 GMT</pubDate>
+      <description><![CDATA[Your first ClearHire resume is cut from your profile: pick a template, set the sections, read the page-accurate preview, export, then check it against a job.]]></description>
     </item>
     <item>
-      <title>ClearHire Quick Start: Account, Profile, and Resume</title>
+      <title>Create Your ClearHire Profile: Seven Sections Explained</title>
+      <link>https://clearhire-docs.aoneahsan.com/getting-started/create-your-profile</link>
+      <guid isPermaLink="true">https://clearhire-docs.aoneahsan.com/getting-started/create-your-profile</guid>
+      <pubDate>Fri, 04 Dec 2026 08:03:39 GMT</pubDate>
+      <description><![CDATA[What each of the seven ClearHire profile sections holds, which one a company can countersign, and how the order you set carries into every resume.]]></description>
+    </item>
+    <item>
+      <title>ClearHire Quick Start: Google Sign-In to a First Resume</title>
       <link>https://clearhire-docs.aoneahsan.com/getting-started/quick-start</link>
       <guid isPermaLink="true">https://clearhire-docs.aoneahsan.com/getting-started/quick-start</guid>
-      <pubDate>Thu, 03 Dec 2026 12:08:55 GMT</pubDate>
-      <description><![CDATA[A quick-start guide to ClearHire — create an account, complete your profile, and build and export your first resume in a few short, numbered steps.]]></description>
+      <pubDate>Fri, 04 Dec 2026 08:03:39 GMT</pubDate>
+      <description><![CDATA[Four steps from Continue with Google to an exported ClearHire resume: the first-run questions, a seven-section profile, then PDF, DOCX or four other formats.]]></description>
+    </item>
+    <item>
+      <title>ClearHire Data Export and Deletion: JSON, CSV, Three Steps</title>
+      <link>https://clearhire-docs.aoneahsan.com/guides/data-export-and-deletion</link>
+      <guid isPermaLink="true">https://clearhire-docs.aoneahsan.com/guides/data-export-and-deletion</guid>
+      <pubDate>Fri, 04 Dec 2026 08:03:39 GMT</pubDate>
+      <description><![CDATA[ClearHire exports your account as one JSON file or a folder of CSV files and deletes nothing. Deleting runs in three steps the moment you confirm, for good.]]></description>
+    </item>
+    <item>
+      <title>ClearHire Resume Export: When to Send PDF and When DOCX</title>
+      <link>https://clearhire-docs.aoneahsan.com/guides/export-resume-pdf-docx</link>
+      <guid isPermaLink="true">https://clearhire-docs.aoneahsan.com/guides/export-resume-pdf-docx</guid>
+      <pubDate>Fri, 04 Dec 2026 08:03:39 GMT</pubDate>
+      <description><![CDATA[A ClearHire PDF keeps the layout and fonts; a DOCX stays editable, turns the Column template into a table and spells a countersignature out in words.]]></description>
+    </item>
+    <item>
+      <title>Request Employment Verification: Three Routes, Seven Days</title>
+      <link>https://clearhire-docs.aoneahsan.com/guides/request-employment-verification</link>
+      <guid isPermaLink="true">https://clearhire-docs.aoneahsan.com/guides/request-employment-verification</guid>
+      <pubDate>Fri, 04 Dec 2026 08:03:39 GMT</pubDate>
+      <description><![CDATA[Ask a company to countersign one role in ClearHire: pick its registered address, a named colleague or an invitation, add a note or evidence, allow seven days.]]></description>
+    </item>
+    <item>
+      <title>ClearHire Privacy Summary: Storage, Verification, Export</title>
+      <link>https://clearhire-docs.aoneahsan.com/privacy</link>
+      <guid isPermaLink="true">https://clearhire-docs.aoneahsan.com/privacy</guid>
+      <pubDate>Fri, 04 Dec 2026 08:03:39 GMT</pubDate>
+      <description><![CDATA[What ClearHire stores, the services it uses, what a company sees when you ask it to confirm a role, and how to export your account or delete it in three steps.]]></description>
+    </item>
+    <item>
+      <title>ClearHire for Developers: Your Job Search in Your Own Tools</title>
+      <link>https://clearhire-docs.aoneahsan.com/developers</link>
+      <guid isPermaLink="true">https://clearhire-docs.aoneahsan.com/developers</guid>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[Your ClearHire job search can reach a script, an AI assistant, your own server or a calendar app. Each way in is opened by you, and none can countersign.]]></description>
+    </item>
+    <item>
+      <title>ClearHire API Keys: Six Scope Groups and the 10-Minute Rule</title>
+      <link>https://clearhire-docs.aoneahsan.com/developers/authentication</link>
+      <guid isPermaLink="true">https://clearhire-docs.aoneahsan.com/developers/authentication</guid>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[ClearHire access keys reach your account in six scope groups, show again only within 10 minutes of a fresh sign-in, and expire in a year once they can write.]]></description>
+    </item>
+    <item>
+      <title>ClearHire Calendar Feed: Interviews and Reminders as ICS</title>
+      <link>https://clearhire-docs.aoneahsan.com/developers/calendar-feed</link>
+      <guid isPermaLink="true">https://clearhire-docs.aoneahsan.com/developers/calendar-feed</guid>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[Subscribe to ClearHire interviews, reminders or both from Google Calendar, Apple Calendar or Outlook. Each interview shows your label and the company.]]></description>
+    </item>
+    <item>
+      <title>ClearHire Developer Changelog: Every Change to the v1 API</title>
+      <link>https://clearhire-docs.aoneahsan.com/developers/changelog</link>
+      <guid isPermaLink="true">https://clearhire-docs.aoneahsan.com/developers/changelog</guid>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[Changes to ClearHire’s v1 API, MCP server, webhooks, calendar feed and two-step sign-in, newest first, starting with Idempotency-Key on every create route.]]></description>
+    </item>
+    <item>
+      <title>ClearHire MCP Server: What an Assistant Can and Cannot Do</title>
+      <link>https://clearhire-docs.aoneahsan.com/developers/mcp</link>
+      <guid isPermaLink="true">https://clearhire-docs.aoneahsan.com/developers/mcp</guid>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[Connect Claude, ChatGPT, Claude Code or Cursor to ClearHire. An assistant can log and move your applications; it can never countersign a role or apply for you.]]></description>
+    </item>
+    <item>
+      <title>ClearHire Webhooks: Stage Changes, Signatures and Retries</title>
+      <link>https://clearhire-docs.aoneahsan.com/developers/webhooks</link>
+      <guid isPermaLink="true">https://clearhire-docs.aoneahsan.com/developers/webhooks</guid>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[ClearHire webhooks post to your server when an application changes stage, an interview or reminder moves, or a job alert is edited. Signed and retried for days.]]></description>
+    </item>
+    <item>
+      <title>ClearHire White-Label: Resumes, Jobs and Countersigned Roles</title>
+      <link>https://clearhire-docs.aoneahsan.com/white-label</link>
+      <guid isPermaLink="true">https://clearhire-docs.aoneahsan.com/white-label</guid>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[Run ClearHire under your name: its resume builder, career tools, job board and countersigned employment records, on web and Android, hosted and updated by us.]]></description>
+    </item>
+    <item>
+      <title>ClearHire White-Label FAQ: Employers, Sign-In, API and Code</title>
+      <link>https://clearhire-docs.aoneahsan.com/white-label/faq</link>
+      <guid isPermaLink="true">https://clearhire-docs.aoneahsan.com/white-label/faq</guid>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[What buyers ask about a ClearHire white-label licence: the code, the royalty, Wise transfer, platforms, whether employers need accounts, sign-in and the API.]]></description>
+    </item>
+    <item>
+      <title>ClearHire White-Label Updates: Setup, Releases and Renewals</title>
+      <link>https://clearhire-docs.aoneahsan.com/white-label/setup-and-updates</link>
+      <guid isPermaLink="true">https://clearhire-docs.aoneahsan.com/white-label/setup-and-updates</guid>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[How a ClearHire white-label copy goes live on your domain, how ClearHire takes a release on web and Android, and how renewals add three, six or twelve months.]]></description>
+    </item>
+    <item>
+      <title>Verify a ClearHire White-Label Licence by Key or by Domain</title>
+      <link>https://clearhire-docs.aoneahsan.com/white-label/verify-a-licence</link>
+      <guid isPermaLink="true">https://clearhire-docs.aoneahsan.com/white-label/verify-a-licence</guid>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[Check a ClearHire copy by key or by domain, and see how a licensed copy checks itself when it starts or the Android app resumes, and what a failed check does.]]></description>
     </item>
     <item>
       <title>ATS Resume Checker in ClearHire: How to Use It Well</title>
@@ -113,32 +253,11 @@
       <description><![CDATA[ClearHire is a resume builder and verified-employment job platform where past employers confirm your roles. Learn what it does, who it serves, and its limits.]]></description>
     </item>
     <item>
-      <title>ClearHire Privacy Summary: What It Stores and Shares</title>
-      <link>https://clearhire-docs.aoneahsan.com/privacy</link>
-      <guid isPermaLink="true">https://clearhire-docs.aoneahsan.com/privacy</guid>
-      <pubDate>Thu, 03 Dec 2026 12:08:55 GMT</pubDate>
-      <description><![CDATA[A plain-language summary of what ClearHire stores, the providers it uses, how verification data is shared, and your export and deletion rights.]]></description>
-    </item>
-    <item>
-      <title>ClearHire Notifications and Emails: In-App, Push, and Email</title>
-      <link>https://clearhire-docs.aoneahsan.com/features/notifications</link>
-      <guid isPermaLink="true">https://clearhire-docs.aoneahsan.com/features/notifications</guid>
-      <pubDate>Thu, 03 Dec 2026 10:21:18 GMT</pubDate>
-      <description><![CDATA[How ClearHire keeps you informed — in-app notifications for your activity, system announcements with three levels of loudness, optional receive-only push, and a few transactional emails.]]></description>
-    </item>
-    <item>
       <title>ClearHire Career Tools: Resume, Interview and Pay Tools</title>
       <link>https://clearhire-docs.aoneahsan.com/features/career-tools</link>
       <guid isPermaLink="true">https://clearhire-docs.aoneahsan.com/features/career-tools</guid>
       <pubDate>Thu, 03 Dec 2026 09:59:52 GMT</pubDate>
       <description><![CDATA[ClearHire career tools check a resume, rehearse interviews, estimate pay and draft letters in your browser. What each group does, and what none of them claim.]]></description>
-    </item>
-    <item>
-      <title>ClearHire Access Keys: Scopes, OAuth and Rate Limits</title>
-      <link>https://clearhire-docs.aoneahsan.com/developers/authentication</link>
-      <guid isPermaLink="true">https://clearhire-docs.aoneahsan.com/developers/authentication</guid>
-      <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
-      <description><![CDATA[How your code proves it may reach your ClearHire account: access keys and scopes, the 10-minute rule for seeing a key again, expiry, OAuth, limits and errors.]]></description>
     </item>
     <item>
       <title>Moving to ClearHire from another CV tool or job board</title>
@@ -421,13 +540,6 @@
       <description><![CDATA[Using ClearHire beside ZipRecruiter: its plans page names three plans and prints no prices, so this guide covers what changes on our side. Facts checked 1 December 2026.]]></description>
     </item>
     <item>
-      <title>ClearHire for Developers: API, MCP, Webhooks and Feeds</title>
-      <link>https://clearhire-docs.aoneahsan.com/developers</link>
-      <guid isPermaLink="true">https://clearhire-docs.aoneahsan.com/developers</guid>
-      <pubDate>Fri, 20 Nov 2026 00:00:00 GMT</pubDate>
-      <description><![CDATA[Four ways to take your ClearHire job search somewhere else: a script, an AI assistant, your own server or a calendar app, and what none of them can ever do.]]></description>
-    </item>
-    <item>
       <title>The ClearHire API: Base Address, OpenAPI and Pagination</title>
       <link>https://clearhire-docs.aoneahsan.com/developers/api</link>
       <guid isPermaLink="true">https://clearhire-docs.aoneahsan.com/developers/api</guid>
@@ -435,88 +547,11 @@
       <description><![CDATA[The ClearHire REST API at one versioned base address, with cursor pagination at 20 rows a page by default and 50 at most, and an OpenAPI file of every route.]]></description>
     </item>
     <item>
-      <title>ClearHire Calendar Feed: Interviews in Your Calendar</title>
-      <link>https://clearhire-docs.aoneahsan.com/developers/calendar-feed</link>
-      <guid isPermaLink="true">https://clearhire-docs.aoneahsan.com/developers/calendar-feed</guid>
-      <pubDate>Fri, 20 Nov 2026 00:00:00 GMT</pubDate>
-      <description><![CDATA[Subscribe to your ClearHire interviews and reminders from Google Calendar, Apple Calendar or Outlook with a private, read-only feed address you can revoke.]]></description>
-    </item>
-    <item>
-      <title>ClearHire Developer Changelog: API, MCP and Webhooks</title>
-      <link>https://clearhire-docs.aoneahsan.com/developers/changelog</link>
-      <guid isPermaLink="true">https://clearhire-docs.aoneahsan.com/developers/changelog</guid>
-      <pubDate>Fri, 20 Nov 2026 00:00:00 GMT</pubDate>
-      <description><![CDATA[Every change to the ClearHire API, MCP server, webhooks, calendar feed and two-step sign-in, newest first, so a script that worked last month still works.]]></description>
-    </item>
-    <item>
-      <title>How to Connect an AI Assistant to ClearHire Through MCP</title>
-      <link>https://clearhire-docs.aoneahsan.com/developers/mcp</link>
-      <guid isPermaLink="true">https://clearhire-docs.aoneahsan.com/developers/mcp</guid>
-      <pubDate>Fri, 20 Nov 2026 00:00:00 GMT</pubDate>
-      <description><![CDATA[Connect Claude, ChatGPT, Claude Code or Cursor to your ClearHire account through MCP, choose what it may do on the consent page, and confirm every removal.]]></description>
-    </item>
-    <item>
       <title>Two-Step Sign-In for Your ClearHire Account Explained</title>
       <link>https://clearhire-docs.aoneahsan.com/developers/two-step-sign-in</link>
       <guid isPermaLink="true">https://clearhire-docs.aoneahsan.com/developers/two-step-sign-in</guid>
       <pubDate>Fri, 20 Nov 2026 00:00:00 GMT</pubDate>
-      <description><![CDATA[Turn on two-step sign-in for ClearHire with an authenticator app, keep recovery codes for a lost phone, choose whether to remember a browser; admins must use it.]]></description>
-    </item>
-    <item>
-      <title>ClearHire Webhooks: Events, Signatures and Retries</title>
-      <link>https://clearhire-docs.aoneahsan.com/developers/webhooks</link>
-      <guid isPermaLink="true">https://clearhire-docs.aoneahsan.com/developers/webhooks</guid>
-      <pubDate>Fri, 20 Nov 2026 00:00:00 GMT</pubDate>
-      <description><![CDATA[ClearHire webhooks tell your server when an application, interview, reminder or job alert changes. Standard Webhooks signing, with Node, Python and PHP code.]]></description>
-    </item>
-    <item>
-      <title>ClearHire White-Label Licence: Your Name on Web and Android</title>
-      <link>https://clearhire-docs.aoneahsan.com/white-label</link>
-      <guid isPermaLink="true">https://clearhire-docs.aoneahsan.com/white-label</guid>
-      <pubDate>Sat, 14 Nov 2026 00:00:00 GMT</pubDate>
-      <description><![CDATA[A ClearHire white-label licence runs it under your name and domain on web and Android. We host and update it; the code moves only with a buyout.]]></description>
-    </item>
-    <item>
-      <title>ClearHire White-Label FAQ: Code, Exclusivity and Platforms</title>
-      <link>https://clearhire-docs.aoneahsan.com/white-label/faq</link>
-      <guid isPermaLink="true">https://clearhire-docs.aoneahsan.com/white-label/faq</guid>
-      <pubDate>Sat, 14 Nov 2026 00:00:00 GMT</pubDate>
-      <description><![CDATA[What buyers ask about a ClearHire white-label licence: the code, the buyout royalty, who else may license it, paying by Wise transfer, platforms and custom work.]]></description>
-    </item>
-    <item>
-      <title>ClearHire White-Label Setup, Updates and Renewals Explained</title>
-      <link>https://clearhire-docs.aoneahsan.com/white-label/setup-and-updates</link>
-      <guid isPermaLink="true">https://clearhire-docs.aoneahsan.com/white-label/setup-and-updates</guid>
-      <pubDate>Sat, 14 Nov 2026 00:00:00 GMT</pubDate>
-      <description><![CDATA[How a ClearHire white-label copy goes live on your domain, what the six included months of updates cover, and how renewals add three, six or twelve.]]></description>
-    </item>
-    <item>
-      <title>Verify a ClearHire White-Label Licence by Key or by Domain</title>
-      <link>https://clearhire-docs.aoneahsan.com/white-label/verify-a-licence</link>
-      <guid isPermaLink="true">https://clearhire-docs.aoneahsan.com/white-label/verify-a-licence</guid>
-      <pubDate>Fri, 13 Nov 2026 00:00:00 GMT</pubDate>
-      <description><![CDATA[Check whether a copy of ClearHire is licensed: paste its key or domain on the verify page and read our licensing service's answer, not the site's claim.]]></description>
-    </item>
-    <item>
-      <title>ClearHire Paid Plans: Requesting Pro or Team in the App</title>
-      <link>https://clearhire-docs.aoneahsan.com/features/paid-plans</link>
-      <guid isPermaLink="true">https://clearhire-docs.aoneahsan.com/features/paid-plans</guid>
-      <pubDate>Thu, 29 Oct 2026 12:35:12 GMT</pubDate>
-      <description><![CDATA[ClearHire's Pro and Team plans are requested in the app and set up on your account by the ClearHire team. Here is how a request works and what you see after it.]]></description>
-    </item>
-    <item>
-      <title>Export a ClearHire Resume as PDF or DOCX Step by Step</title>
-      <link>https://clearhire-docs.aoneahsan.com/guides/export-resume-pdf-docx</link>
-      <guid isPermaLink="true">https://clearhire-docs.aoneahsan.com/guides/export-resume-pdf-docx</guid>
-      <pubDate>Sat, 26 Sep 2026 14:03:39 GMT</pubDate>
-      <description><![CDATA[Step-by-step guide to exporting a ClearHire resume as PDF or DOCX, when to choose each format, and how to fix common export and formatting problems.]]></description>
-    </item>
-    <item>
-      <title>How to Request Employment Verification in ClearHire</title>
-      <link>https://clearhire-docs.aoneahsan.com/guides/request-employment-verification</link>
-      <guid isPermaLink="true">https://clearhire-docs.aoneahsan.com/guides/request-employment-verification</guid>
-      <pubDate>Sat, 26 Sep 2026 14:03:39 GMT</pubDate>
-      <description><![CDATA[A step-by-step guide to requesting employment verification in ClearHire — how to send a request, what the employer sees, and how the request timeout behaves.]]></description>
+      <description><![CDATA[ClearHire two-step sign-in uses an authenticator app and single-use recovery codes, can remember a browser for 7 days, and is required of every admin account.]]></description>
     </item>
     <item>
       <title>About the ClearHire Team: An Independent Developer</title>
@@ -524,41 +559,6 @@
       <guid isPermaLink="true">https://clearhire-docs.aoneahsan.com/about-the-author</guid>
       <pubDate>Sat, 26 Sep 2026 11:30:51 GMT</pubDate>
       <description><![CDATA[ClearHire is built and maintained by an independent developer, the ClearHire team. What that means for you, where the other apps are, and how to get in touch.]]></description>
-    </item>
-    <item>
-      <title>Application Tracking in ClearHire: Applied to Offer</title>
-      <link>https://clearhire-docs.aoneahsan.com/features/applications-tracking</link>
-      <guid isPermaLink="true">https://clearhire-docs.aoneahsan.com/features/applications-tracking</guid>
-      <pubDate>Sat, 26 Sep 2026 11:30:51 GMT</pubDate>
-      <description><![CDATA[Application tracking in ClearHire organizes every job you apply to through stages from applied to offer, so you always know where each opportunity stands.]]></description>
-    </item>
-    <item>
-      <title>Company Reviews in ClearHire: Tied to Real Employment</title>
-      <link>https://clearhire-docs.aoneahsan.com/features/company-reviews</link>
-      <guid isPermaLink="true">https://clearhire-docs.aoneahsan.com/features/company-reviews</guid>
-      <pubDate>Sat, 26 Sep 2026 11:30:51 GMT</pubDate>
-      <description><![CDATA[Company reviews in ClearHire are mutual and tied to a verified employment link, so feedback comes from people who actually worked together. Here is how.]]></description>
-    </item>
-    <item>
-      <title>Profile Management in ClearHire: One Career Record</title>
-      <link>https://clearhire-docs.aoneahsan.com/features/profile-management</link>
-      <guid isPermaLink="true">https://clearhire-docs.aoneahsan.com/features/profile-management</guid>
-      <pubDate>Sat, 26 Sep 2026 11:30:51 GMT</pubDate>
-      <description><![CDATA[Profile management in ClearHire keeps your career in seven structured sections that feed resumes, job search, and verification. See how it works and its limits.]]></description>
-    </item>
-    <item>
-      <title>Build Your First Resume in ClearHire: Step by Step</title>
-      <link>https://clearhire-docs.aoneahsan.com/getting-started/build-your-first-resume</link>
-      <guid isPermaLink="true">https://clearhire-docs.aoneahsan.com/getting-started/build-your-first-resume</guid>
-      <pubDate>Sat, 26 Sep 2026 11:30:51 GMT</pubDate>
-      <description><![CDATA[Learn to build your first resume in ClearHire — pick a template, choose profile sections, preview the layout, and export to PDF or DOCX in a few steps.]]></description>
-    </item>
-    <item>
-      <title>ClearHire and Browser Extensions: There Is No Extension</title>
-      <link>https://clearhire-docs.aoneahsan.com/features/browser-extension</link>
-      <guid isPermaLink="true">https://clearhire-docs.aoneahsan.com/features/browser-extension</guid>
-      <pubDate>Sat, 05 Sep 2026 13:57:55 GMT</pubDate>
-      <description><![CDATA[ClearHire does not ship a browser extension. An earlier prototype captured LinkedIn profiles and auto-filled application forms; it was never published and is not part of ClearHire today.]]></description>
     </item>
   </channel>
 </rss>
