@@ -1,7 +1,7 @@
 ---
 id: create-your-profile
-title: "Create Your ClearHire Profile: 7 Sections Explained"
-description: Your ClearHire profile has seven sections that feed every resume and job match. Learn what each section captures, plus tips for completeness and privacy.
+title: "Create Your ClearHire Profile: Seven Sections Explained"
+description: "What each of the seven ClearHire profile sections holds, which one a company can countersign, and how the order you set carries into every resume."
 slug: /getting-started/create-your-profile
 sidebar_label: Create Your Profile
 ---
@@ -63,7 +63,9 @@ stored and which providers are involved; the binding policy is in the app at
 
 ### Do I need to complete all seven sections?
 No. Most of ClearHire works with an empty profile; verified employment is the part that does not. Fill in what you
-want on a resume, and leave the rest.
+want on a resume, and leave the rest. If you like a finish line, the *Finish your profile*
+[challenge](/features/gamification) counts six parts: a headline, a summary, your skills, one link, your education and
+a photo.
 
 ### Can I have more than one version of my experience?
 No, and you do not need one. Each resume switches sections off or reorders them, and turning a section off never

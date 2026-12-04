@@ -1,74 +1,83 @@
 ---
 id: build-your-first-resume
-title: "Build Your First Resume in ClearHire: Step by Step"
-description: Learn to build your first resume in ClearHire — pick a template, choose profile sections, preview the layout, and export to PDF or DOCX in a few steps.
+title: "Your First ClearHire Resume: Profile to PDF in Six Steps"
+description: "Your first ClearHire resume is cut from your profile: pick a template, set the sections, read the page-accurate preview, export, then check it against a job."
 slug: /getting-started/build-your-first-resume
 sidebar_label: Build Your First Resume
 ---
 
-# Build Your First Resume in ClearHire
+# Build your first resume in ClearHire
 
-Building your first resume in ClearHire means turning your [structured profile](/getting-started/create-your-profile) into a formatted, exportable CV by choosing a template, selecting which sections to show, previewing the result, and downloading it. Because the content already lives in your profile, this step is mostly about presentation: how your existing experience, education, and skills should look on the page for a specific opportunity.
+Your first ClearHire resume is cut from your [profile](/getting-started/create-your-profile), so building it is
+arranging, not typing: pick a template, choose and order the sections, read the preview, export the file, and check
+it against the job you want. If your profile is empty, fill in Experience first; it is the section the rest of the
+resume hangs on, and the only one a company can countersign.
 
-If you have not built a profile yet, do that first — the resume builder has nothing to format without it.
+## Six steps from profile to file
 
-## Step 1: Open the resume builder
+### Step 1: Open the resume builder
 
-Open the [resume builder](/features/resume-builder) from your dashboard. You will see your profile content ready to be arranged, plus a gallery of professional templates.
+Open the [resume builder](/features/resume-builder) and start a resume. Every section of your profile is already in
+it, in the order your profile gives them.
 
-## Step 2: Pick a template
+### Step 2: Pick a template
 
-Choose a template that fits the role and industry. ClearHire offers multiple professional layouts; a clean, single-column design is a safe default for roles that pass through applicant tracking systems, while a more visual layout can suit design or creative roles. You can switch templates later without losing content, since the content comes from your profile.
+Each template card is drawn at the shape it produces, so you choose by looking rather than by name. Switching later
+never loses text: the same sections are laid out differently. One thing to know before you send a Word file: in DOCX
+the Column template becomes a table.
 
-## Step 3: Choose which sections to include
+### Step 3: Choose and order the sections
 
-Not every job needs every section. Use section control to:
+Reorder the sections, switch some off, or edit them in place. Turning a section off never deletes what is in it, so
+a second resume for a different job can switch it back on.
 
-1. Toggle sections on or off (for example, hide **Awards** for an entry-level application).
-2. Reorder sections so the most relevant one sits near the top.
-3. Select which individual entries appear, tailoring the resume to the job.
+### Step 4: Read the preview
 
-This per-job tailoring is the main reason a structured profile beats a static document — you adapt the output without rewriting the source.
+The preview is the same markup the export is built from, with the page breaks drawn where the file will put them. If
+a section’s heading would land at the foot of one page and its first entry on the next, the preview says so and
+suggests moving it up or switching another section off.
 
-## Step 4: Preview
+### Step 5: Export
 
-Preview the resume to check spacing, page breaks, and length. Aim for clarity: most resumes read best at one to two pages. Confirm that dates line up, bullets are concise, and the most important experience is visible without scrolling.
+Export as PDF or Word DOCX, or as Markdown, HTML, JSON or XML. Before you do, set the paper size, A4 or US Letter, and
+decide whether the verified strip, your contact details, your photograph and your portfolio links go in. The
+photograph starts switched off. A PDF keeps the layout exactly; a DOCX can be edited and approximates it, and a
+countersignature in it becomes the words “Countersigned by”, the company and the date.
+[Export a resume as PDF or DOCX](/guides/export-resume-pdf-docx) helps you choose.
 
-## Step 5: Export
+### Step 6: Check it against a job
 
-When you are happy with the layout, export:
-
-- **PDF** — the right choice for sending to employers and uploading to job portals, because it preserves the exact layout everywhere.
-- **DOCX** — the right choice when you (or a recruiter) need to edit the text in a word processor afterward.
-
-For format trade-offs and troubleshooting, see [export your resume as PDF or DOCX](/guides/export-resume-pdf-docx).
-
-## Step 6: Check it against a job
-
-Before you apply, run the resume through the [ATS resume checker](/guides/ats-resume-checker). Paste the job description, see how your keywords align, and adjust your [skills](/getting-started/create-your-profile) or bullet wording where it makes honest sense. The checker offers guidance, not a guarantee of passing any specific employer's system.
+Paste the resume’s text into the [ATS resume checker](/guides/ats-resume-checker), with a target role or the job
+advert itself. It scores five checks out of 100 and names the change that wins each lost point back. It is a reading
+of your text, not a promise about any one employer’s system.
 
 ## Tips for a strong first resume
 
-- **Lead with relevance.** Put the experience that matches the job first.
-- **Keep bullets tight.** One line each, focused on results.
-- **Match the language of the role.** Mirror real keywords from the job post — without stuffing.
-- **Export PDF to apply, DOCX to collaborate.** Pick the format for the task at hand.
+- **Get a role countersigned before you print it.** A countersigned role prints with its mark and the date; ask
+  through [request employment verification](/guides/request-employment-verification).
+- **Lead with the role that matches the job.** Section order is yours, and it carries into the file.
+- **Keep one resume per kind of job.** Each is cut from the same profile with its own template, sections and order,
+  so the facts are typed once however many you keep.
 
 ## FAQ
 
 ### Where does the resume content come from?
-Entirely from your [profile](/getting-started/create-your-profile). The builder formats and arranges that content; it does not store separate copies you must maintain.
+From your [profile](/getting-started/create-your-profile). The builder arranges that content rather than asking you
+to type it again.
 
 ### Can I make different resumes for different jobs?
-Yes. Tailor each one by choosing a template, toggling sections, and selecting entries. The underlying profile stays the same.
+Yes. Each has its own template, sections and order. How many you can hold at once depends on your
+[plan](/features/paid-plans).
 
 ### Which export format should I use?
-Use PDF to apply (it preserves layout) and DOCX when the file needs further editing. Details are in the [export guide](/guides/export-resume-pdf-docx).
+PDF to apply, because the layout and fonts travel with the file. DOCX when someone needs to edit it, after checking
+it, since typefaces are substituted on a machine that lacks them.
 
 ### Does ClearHire write the resume for me?
-No. ClearHire formats your real information and offers tools like the [ATS checker](/guides/ats-resume-checker) and [cover-letter generator](/features/career-tools). The facts and wording remain yours, which keeps the resume honest.
+No. The facts and the wording are yours. The [ATS checker](/guides/ats-resume-checker) and the other
+[career tools](/features/career-tools) read what you wrote; they do not invent it.
 
 ### Will switching templates lose my edits?
-No. Content is stored in your profile, so changing the template re-renders the same information in a new layout.
+No. Switching re-lays the same sections in a new shape. Nothing is deleted.
 
 > Built and maintained by [the ClearHire team](/about-the-author) — [aoneahsan.com](https://aoneahsan.com) · [GitHub](https://github.com/aoneahsan).

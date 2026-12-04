@@ -1,68 +1,75 @@
 ---
 id: profile-management
-title: "Profile Management in ClearHire: One Career Record"
-description: Profile management in ClearHire keeps your career in seven structured sections that feed resumes, job search, and verification. See how it works and its limits.
+title: "ClearHire Profile Management: Seven Sections, One Record"
+description: "Your ClearHire profile holds the seven sections every resume is cut from. Only Experience can be countersigned, and nothing is public until you publish it."
 slug: /features/profile-management
 sidebar_label: Profile Management
 ---
 
-# Profile Management in ClearHire
+# Profile management in ClearHire
 
-Profile management in ClearHire is the system that stores your career as structured data across seven sections — experience, education, projects, skills, languages, certifications, and awards — so it can be reused across resumes, job matching, and verification. It replaces the habit of keeping your "real" resume in one document and copy-pasting from it; in ClearHire, the profile is the canonical record and every output is generated from it.
+Your ClearHire profile is the one record every resume is cut from: seven sections, written once, in the order you give
+them. Only Experience can carry a company’s countersignature; everything else is your own claim and is shown as one.
+Nothing on it is public until you publish it.
 
-## The seven sections at a glance
+## The seven sections
 
-| Section | Purpose |
+| Section | What it holds |
 | --- | --- |
-| Experience | Employment history; each role can be verified by an employer |
-| Education | Degrees and programs |
-| Projects | Work outside formal jobs, with links and files |
-| Skills | Keywords for search and ATS matching |
-| Languages | Spoken/written languages and proficiency |
-| Certifications | Credentials and issuers |
-| Awards | Recognition and honors |
+| Experience | The roles you held. The only section a company can countersign |
+| Education | Where you studied, and what |
+| Projects | Work that is not a job, with a link where there is one |
+| Skills | The skills themselves, grouped as you group them |
+| Languages | The languages you speak, and how well |
+| Certifications | What you hold, who issued it and until when |
+| Awards | What you were given, and by whom |
 
-For a section-by-section walkthrough aimed at first-time setup, see [create your profile](/getting-started/create-your-profile).
+Above the sections sit your name, headline, summary, location and pronouns. A section-by-section walkthrough for a
+first sitting is in [create your profile](/getting-started/create-your-profile).
 
-## How the profile powers the rest of ClearHire
+## Where the profile goes
 
-- **Resumes:** The [resume builder](/features/resume-builder) reads your profile and lets you pick which sections and entries to show per job, then exports to PDF or DOCX.
-- **Job search:** Your [skills](/features/job-search) and experience inform filtering and matching.
-- **Verification:** Each experience entry can be countersigned once confirmed through [employment verification](/features/employment-verification).
-- **Career tools:** The [ATS checker](/guides/ats-resume-checker), cover-letter generator, and other [career tools](/features/career-tools) operate on your profile data.
-- **Analytics:** Your [analytics](/features/analytics) reflect activity tied to your profile, such as profile views and resume downloads.
+- **Every resume.** The [resume builder](/features/resume-builder) starts each resume from these sections, in your
+  order. A resume can switch a section off without deleting anything from the profile.
+- **Your public page.** Once you publish it, it shows your sections and the countersigned marks on your roles, and
+  it sits at the address set by your username. Publishing is a choice you make in ClearHire; no access key or
+  assistant can make it for you.
+- **Talent search.** Companies on Pro or Team search public job-seeker profiles, and see a role as confirmed only when
+  the company named on it said so. A claim still waiting for an answer never shows there; see
+  [ClearHire for companies](/features/for-companies).
+- **Analytics.** The [profile screen](/features/analytics) counts views each week and, roughly, where they came from.
 
-## Editing and keeping it current
+## Finish your profile
 
-You can add, edit, reorder, and remove entries at any time. Because outputs are generated on demand, an edit to your profile is immediately available to the next resume you build — there is no separate file to update. The most valuable habit is to update your experience and skills whenever a role changes, so a current CV is always one export away.
+The *Finish your profile* challenge counts six parts: a headline, a summary, your skills, one link, your education
+and a photo. A reader forms an opinion from the first two lines, which is why the headline and the summary lead the
+list. It is one of five [challenges](/features/gamification), and finishing it earns the *Profile complete* badge.
 
-## What profile management does not do
+Work you want to show in more detail goes in your portfolio, where every piece has a place for the role you actually
+played in it.
 
-Honesty matters here. Profile management:
+## What the profile does not do
 
-- **Does not validate your claims by itself.** Entering a job title does not make it verified; verification is a separate, employer-driven step.
-- **Does not auto-import your history.** You add your own entries (or refine generated text); ClearHire does not silently scrape external accounts.
-- **Does not guarantee job matches.** Skills improve relevance, but matching depends on available jobs and employer criteria.
-
-## Privacy and control
-
-Your profile lives in your ClearHire account and is stored in ClearHire's Postgres database on Supabase. You decide which resumes to export and send, and verification shares only what is needed with the employer you ask. Files you attach (for projects or portfolio) are uploaded to FilesHub storage. For the full picture, read the [privacy summary](/privacy) and, for the binding terms, the in-app policy at [clearhire.aoneahsan.com/privacy](https://clearhire.aoneahsan.com/privacy). To export or remove your data, see [data export and deletion](/guides/data-export-and-deletion).
+- **It does not verify anything by itself.** Typing a job title makes it your claim. It reads as verified only once
+  the company answers, through [employment verification](/features/employment-verification).
+- **It does not import your history.** There is no scraper and no [browser extension](/features/browser-extension);
+  every entry is one you wrote.
+- **It does not publish itself.** Until you switch the public page on, the profile is yours alone.
 
 ## FAQ
 
 ### Is the profile the same as a resume?
-No. The profile is the structured source of truth; a resume is a formatted output generated from selected profile sections in the [resume builder](/features/resume-builder).
+No. The profile is the record; a resume is one arrangement of it, with its own template, sections and order.
 
-### How many experience entries can I add?
-Add as many as you need to represent your history. You choose which appear on any given resume, so a long profile does not force a long CV.
+### Why can only Experience be countersigned?
+A company can answer for the job it gave you: the title, the company and the dates. Nobody at that company can answer
+for your degree or your languages, so ClearHire does not ask them to.
 
-### Can I attach files to my profile?
-Yes, in the projects/portfolio area. Files are stored in FilesHub. See [career tools](/features/career-tools) for how portfolio items surface.
-
-### Do skills have to match a job exactly?
-No, but accurate skills improve [job search](/features/job-search) relevance and your score in the [ATS checker](/guides/ats-resume-checker). List skills you genuinely have rather than padding.
+### Can I change the order of my roles?
+Yes. The order you set is the order your public page and every resume start from.
 
 ### What happens to my profile when I delete my account?
-It is removed as part of the in-app account-deletion flow. Export anything you want to keep first — see [data export and deletion](/guides/data-export-and-deletion).
+It goes with the account. A company’s copy of a role it countersigned stays with the company as its own record.
+Export first if you want a copy: [data export and deletion](/guides/data-export-and-deletion).
 
 > Built and maintained by [the ClearHire team](/about-the-author) — [aoneahsan.com](https://aoneahsan.com) · [GitHub](https://github.com/aoneahsan).

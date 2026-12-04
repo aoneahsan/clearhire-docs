@@ -1,11 +1,11 @@
 ---
 id: faq
-title: "ClearHire White-Label FAQ: Code, Exclusivity and Platforms"
-description: "What buyers ask about a ClearHire white-label licence: the code, the buyout royalty, who else may license it, paying by Wise transfer, platforms and custom work."
+title: "ClearHire White-Label FAQ: Employers, Sign-In, API and Code"
+description: "What buyers ask about a ClearHire white-label licence: the code, the royalty, Wise transfer, platforms, whether employers need accounts, sign-in and the API."
 slug: /white-label/faq
 sidebar_label: Questions
 last_update:
-  date: 2026-11-14
+  date: 2026-12-04
   author: ClearHire team
 ---
 
@@ -48,6 +48,23 @@ fund an Apple developer account. ClearHire has no browser extension, package or 
 ### Can we buy the mobile app without the web app?
 Yes. Each platform is priced on its own, and buying both takes a bundle discount shown on the
 [pricing page](https://clearhire.aoneahsan.com/white-label/pricing).
+
+## Your people and their employers
+
+### Do employers need an account to answer a countersign request?
+No. They answer from a link in the email: confirm the role, send back the title and dates they hold, or decline with
+a reason. The person who answers is never named in public, because the company is accountable for the answer. A
+request nobody answers in seven days is marked unconfirmed, never declined, and it can be sent again.
+
+### Can people sign in without a Google account?
+Not today. Sign-in is Google only, so there is no password for anyone to hold or leak. Another way to sign in would
+be custom work, quoted on its own.
+
+### Can our own systems connect to it?
+ClearHire has a [REST API](/developers/api), an [MCP server](/developers/mcp) for Claude, ChatGPT, Claude Code and
+Cursor, [signed webhooks](/developers/webhooks) and [calendar feeds](/developers/calendar-feed). The API and the MCP
+server act as the person who connected them, so they reach no more than that person can see in ClearHire. Company
+postings and applicants are read-only through them, and employment records are not in the API or the webhooks.
 
 ## Changes and costs
 

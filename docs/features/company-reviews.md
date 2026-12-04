@@ -1,59 +1,113 @@
 ---
 id: company-reviews
-title: "Company Reviews in ClearHire: Tied to Real Employment"
-description: Company reviews in ClearHire are mutual and tied to a verified employment link, so feedback comes from people who actually worked together. Here is how.
+title: "ClearHire Company Reviews: One Review, One Reply, No Score"
+description: "In ClearHire you review a company only if it countersigned your role. A moderator reads it first, the company may reply once, and no rating is ever averaged."
 slug: /features/company-reviews
 sidebar_label: Company Reviews
 ---
 
-# Company Reviews in ClearHire
+# Company reviews in ClearHire
 
-Company reviews in ClearHire are written assessments of employers that are connected to a verified employment relationship, so the people leaving feedback are those who genuinely worked there. The same mechanism runs in both directions: candidates review companies, and companies review employees. Because each review is tied to a [verified employment link](/features/employment-verification), the system favors accountability over anonymous, unconnected opinions.
+ClearHire company reviews run both ways, and each direction stands on a countersigned role. You can review a company
+that confirmed your employment from its own records, and that company can write to you about working together. Each
+review gets one reply from the other side, and then it closes: no thread, no votes and no company score. The gate is
+narrow on purpose. Nobody reviews an employer they never had, and a company cannot argue that the author never worked
+there, because it already confirmed that in writing.
 
-## Mutual reviews tied to verified employment
+## Who can review whom
 
-The defining idea is mutuality grounded in a real relationship:
+| | You, about a company | A company, about you |
+| --- | --- | --- |
+| Who can write | Anyone with a role that company countersigned | An administrator of a company that countersigned one of your roles |
+| How many | One review per company, however many roles you had there | One per role it countersigned |
+| What it holds | A one-line summary, a rating from one to five, “Would you recommend working here?” and the review itself | “Would you work with them again?”, a one-line summary and a paragraph |
+| Signed as | A countersigned former employee. Your name is never shown | The company and the named person who wrote it |
+| Who reads it | Anyone, on the company’s page, once a moderator has cleared it | You and that company, nobody else |
 
-- A candidate who worked at a company can review that employer.
-- A company can review an employee who worked there.
-- Both sides connect to the same verified employment link, so reviews reflect an actual working relationship.
+The two directions differ on purpose. A person rates a company out of five, because a company is an institution and
+someone deciding whether to apply is trying to weigh it. A company never scores a person out of anything. It answers
+one question and writes to them.
 
-This differs from open review sites where anyone can post about any company. Here, the connection between reviewer and reviewed is the foundation, which raises the signal of each review.
+## What is checked, and what is only an opinion
 
-## What you can review
+Three things are checked before a word is written, and the database enforces them, not the page:
 
-- **As a job seeker:** share your experience of an employer — culture, management, day-to-day reality — to help other candidates.
-- **As a company:** provide feedback on an employee tied to a verified role through [ClearHire for companies](/features/for-companies).
+- **That the employment happened.** A review must stand on a role of yours that the company countersigned.
+- **The attribution.** The department and year under your review come from the countersigned record, not from
+  anything you type.
+- **One each way.** A second review of the same company, or a second reply to the same review, is refused.
 
-Reviews sit beside your [profile](/features/profile-management) and your [countersigned roles](/features/employment-verification): each review is tied to a countersigned record, so feedback comes from people who actually worked together.
+The words themselves are not checked, and ClearHire does not claim they are accurate. A countersigned author means
+the job was real, not that the account of it is. Nor is there a company score. Ratings appear on each review and as a
+spread on the company’s page, never averaged into one number. The recommend question is counted, yes against no, and
+never turned into a percentage. Companies are not ranked, sorted or badged by their reviews, and reviews are listed by
+date alone.
 
-## Writing useful reviews
+## From a draft to a closed exchange
 
-- **Be specific and fair.** Concrete observations help more than vague praise or complaints.
-- **Stick to your real experience.** Reviews are tied to a relationship for a reason — keep them honest.
-- **Focus on what's useful to the other side.** Future candidates and future employers are the audience.
+1. **Write it.** Pick the company from the list of those that countersigned a role of yours; no other company
+   appears there. The review itself takes up to 4,000 characters, with formatting off.
+2. **A moderator reads it**, usually within two working days. Until it clears, nobody else can see it, including the
+   company. Moderation removes two things only: details that identify a named individual, and abuse, threats or
+   slurs. A review is never held back for being negative.
+3. **It publishes** on the company’s page.
+4. **The company replies once**, publicly, under the review and as the company. A reply is optional, with no deadline.
+5. **It closes.** Nobody can add anything after the reply: not you, not the company, not a visitor and not the
+   ClearHire team.
 
-## What company reviews do not do
+You can edit your review later. Any change to the words, the rating or the recommend answer sends it back to a
+moderator, and it is hidden until it clears again; the original posting date stays, with the edit date beside it.
+You can also withdraw it at any point. Withdrawn before it clears, it leaves no trace. Withdrawn after, your words and
+the company’s reply go together.
 
-- **They are not anonymous free-for-alls.** Reviews are tied to verified employment, not posted by unconnected strangers.
-- **They are not a guarantee of accuracy.** A review is one person's honest perspective, not an audited fact.
-- **They do not replace verification.** A review reflects opinion; [employment verification](/features/employment-verification) confirms the relationship existed.
+## When a company writes about you
+
+A review a company writes about you is private. It sits on your record and nowhere else: not on your public
+[profile](/features/profile-management), not on a resume, not visible to another employer and not shown to anyone you
+apply to. Only you and the company that wrote it can read it.
+
+- **It is signed.** The company is named, and so is the person there who wrote it, as on a countersignature. There is
+  no anonymous route for a company to write about an individual.
+- **It cannot be edited** once sent. You are told when one arrives, never while it is being written.
+- **You may reply once**, privately in the same way, and then the exchange closes.
+- **You cannot remove it.** It is the company’s account of working together, as a countersignature is its account of
+  the dates. Deleting your account removes it from ClearHire; the company keeps its own copy.
+
+Most companies never write one, because nothing prompts them to. An empty list says nothing about you.
+
+## Reports and removal
+
+A review comes down for one of three reasons: its author withdraws it, a moderator finds that it names an individual
+or is abusive, or the account behind it is deleted. No payment and no plan changes that, in either
+direction, and “we disagree with it” is not a reason.
+
+To report one, say what the problem is (it identifies a named individual; abuse, threats or a slur; it is not about
+you or not your employment; it discloses something confidential; or something else) and quote the part you mean. A
+person reads every report, usually within two working days, and the review stays up meanwhile, so a report cannot be
+used to silence someone. You are told the outcome either way, and the author is not shown your report.
 
 ## FAQ
 
 ### Can anyone review any company?
-No. Reviews are tied to a verified employment link, so you review an employer you actually worked for, and a company reviews an employee who actually worked there.
+No. You can review only a company that countersigned one of your roles, and the database refuses any other. To make a
+company reviewable, [request employment verification](/guides/request-employment-verification) for the role first.
 
-### Are reviews anonymous?
-Reviews are grounded in a real working relationship rather than anonymous posting. This accountability is what makes them more meaningful than open, unconnected reviews.
+### Is my name on a review I write?
+No. It is credited to a countersigned former employee, with the department and year from your record. On a team of
+six that line can still point to you, which is worth knowing before you write.
 
-### Can a company review me?
-Yes. The system is mutual: companies can leave reviews for employees tied to a verified role, just as you can review companies.
+### Can the company read my review before it publishes?
+No. Until a moderator clears it, only you can see it. The company sees it when everyone else does, and it cannot reply
+to a review it cannot see.
 
-### Does a review affect my countersigned record?
-No. A [countersignature](/features/employment-verification) confirms the role existed; a review is separate, subjective feedback. One does not change the other.
+### Does a review change my countersigned record?
+No. A [countersignature](/features/employment-verification) confirms the title, the company and the dates; a review is
+an opinion about working there. One never changes the other. [ClearHire for companies](/features/for-companies) covers
+the company’s side of both.
 
-### What if I disagree with a review about me?
-Reviews are individual perspectives tied to a real relationship. Your best response is a profile with [countersigned roles](/features/employment-verification) and honest reviews of your own, each tied to a countersigned record.
+### What happens to reviews when I delete my account?
+Reviews you wrote are deleted, with any reply underneath them. Reviews written about you are deleted from ClearHire
+too, though the company keeps its own copy. [Data export and deletion](/guides/data-export-and-deletion) covers the
+rest of what deletion removes.
 
 > Built and maintained by [the ClearHire team](/about-the-author) — [aoneahsan.com](https://aoneahsan.com) · [GitHub](https://github.com/aoneahsan).

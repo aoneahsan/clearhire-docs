@@ -1,11 +1,11 @@
 ---
 id: setup-and-updates
-title: "ClearHire White-Label Setup, Updates and Renewals Explained"
-description: "How a ClearHire white-label copy goes live on your domain, what the six included months of updates cover, and how renewals add three, six or twelve."
+title: "ClearHire White-Label Updates: Setup, Releases and Renewals"
+description: "How a ClearHire white-label copy goes live on your domain, how ClearHire takes a release on web and Android, and how renewals add three, six or twelve months."
 slug: /white-label/setup-and-updates
 sidebar_label: Setup and updates
 last_update:
-  date: 2026-11-14
+  date: 2026-12-04
   author: ClearHire team
 ---
 
@@ -32,6 +32,19 @@ arrives by email.
 | --- | --- |
 | Fixes, security patches and the features ClearHire itself gains, deployed to your copy | Changes made only for you, which are [custom work](https://clearhire.aoneahsan.com/white-label/custom-work) |
 | New releases of the Android app, if you hold the mobile platform | Your own domain, store accounts and any paid service you add |
+
+## How ClearHire takes a release
+
+These are the mechanics ClearHire runs on today, on the web and in its Android app.
+
+- **On the web**, a new build takes over as soon as the browser has it. A page opened in the last ten seconds
+  reloads at once. Any other page keeps running and picks the build up on its next link, so nobody loses a
+  half-typed form to an update.
+- **On Android**, a change to the web layer arrives over the air. A release that needs a newer app binary goes
+  through Google Play's in-app update, and the store page opens when neither can start.
+- **Every release carries a level and a reason.** An urgent release stops an older version at once and shows the
+  reason. A normal one shows a notice first, and stops the older version from its next start. When the release
+  record cannot be read, the app opens anyway, unless an earlier start already saw a release that version is behind.
 
 ## The included six months
 

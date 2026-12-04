@@ -1,7 +1,7 @@
 ---
 id: data-export-and-deletion
-title: "Exporting or Deleting Your ClearHire Data and Account"
-description: How to export your ClearHire data and how to delete your account and data using the in-app account-deletion flow, with a pointer to the full privacy policy.
+title: "ClearHire Data Export and Deletion: JSON, CSV, Three Steps"
+description: "ClearHire exports your account as one JSON file or a folder of CSV files and deletes nothing. Deleting runs in three steps the moment you confirm, for good."
 slug: /guides/data-export-and-deletion
 sidebar_label: Data Export & Deletion
 ---

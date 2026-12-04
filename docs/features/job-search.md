@@ -49,7 +49,8 @@ Turn on an alert and the search runs on a schedule:
 | Daily | The day’s matches in one message at 07:00 UTC. A day with no matches sends nothing |
 | Weekly | One message on Monday morning |
 
-An alert reaches you by email, in the app, or as a push notification on a browser you allowed. You can pause any alert
+An alert reaches you by email, in the app, or as a [push notification](/features/notifications) on a browser you
+allowed. You can pause any alert
 without losing the search, and changing how often it runs never re-sends anything you have already been told about.
 
 ## From search to application

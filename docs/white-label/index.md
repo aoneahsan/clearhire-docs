@@ -1,11 +1,11 @@
 ---
 id: index
-title: "ClearHire White-Label Licence: Your Name on Web and Android"
-description: "A ClearHire white-label licence runs it under your name and domain on web and Android. We host and update it; the code moves only with a buyout."
+title: "ClearHire White-Label: Resumes, Jobs and Countersigned Roles"
+description: "Run ClearHire under your name: its resume builder, career tools, job board and countersigned employment records, on web and Android, hosted and updated by us."
 slug: /white-label
 sidebar_label: Overview
 last_update:
-  date: 2026-11-14
+  date: 2026-12-04
   author: ClearHire team
 ---
 
@@ -28,6 +28,38 @@ A licence covers the platforms you pay for. ClearHire ships two today, so those 
 | Android + iOS app | The Android app under your name, published in your own Play account. iOS follows when you provide or fund an Apple developer account. |
 
 There is no browser extension, npm package or desktop app to license, because ClearHire does not ship one.
+
+## What a licensed copy carries
+
+A licence is ClearHire itself under your name, so your people get what ClearHire has today, limits included.
+
+- **Countersigned employment.** A person claims a role and names who can answer it, at a work address on the
+  company's own domain. The company replies from a link in the email, with no account to make. A request nobody
+  answers in seven days is marked unconfirmed, never declined. How it works:
+  [employment verification](/features/employment-verification).
+- **Resumes that software can read.** The [resume builder](/features/resume-builder) exports PDF, DOCX, Markdown,
+  HTML, JSON and HR-XML. The PDF holds real text, so an applicant tracking system can read it.
+- **Career tools.** The ATS checker, the STAR method builder, the salary calculator and the career direction quiz,
+  among the [others](/features/career-tools). Most need no account.
+- **Jobs and applications.** A role scheduled for later goes live within a minute of its time. A closed role stops
+  taking applications but keeps its page, so nobody mid-application lands on a 404. People track applications sent
+  somewhere else in the same list.
+- **The employer side.** A company that claims its listing writes its description, adds offices, posts roles and
+  chooses who receives verification requests. It cannot edit, hide or remove anyone's employment record.
+- **A developer platform.** A [REST API](/developers/api) and an [MCP server](/developers/mcp) for Claude, ChatGPT,
+  Claude Code and Cursor, both acting as the person who connected them, plus [signed webhooks](/developers/webhooks)
+  and calendar feeds. Employment records are not in the API or the webhooks, and a model cannot delete anything
+  until the person confirms it in ClearHire.
+
+## What a rebrand changes
+
+A rebrand is your name, your logo and your colours, on every page and in every email a copy sends. That includes the
+countersign request a former employer opens, so the name at the top of it is your organisation's.
+
+In ClearHire's code, the emails take their name, address, logo and colours from one brand module. Mail clients
+cannot read the app's colour tokens, so each colour is converted once to hex, with a dark set beside the light one,
+and the logo goes out as a PNG because Gmail drops SVG images. Anything beyond the name, logo and colours, such as a
+new feature or another way to sign in, is custom work.
 
 ## Licence or buyout
 

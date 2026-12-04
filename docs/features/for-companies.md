@@ -1,7 +1,7 @@
 ---
 id: for-companies
-title: "ClearHire for Companies: Post Jobs, Verify, and Hire"
-description: ClearHire for companies covers company profiles, job posting, applicant tracking, talent search, employee reviews, and employment verification in one place.
+title: "ClearHire for Companies: Free Listing, Paid Talent Search"
+description: "Companies list, post roles, run applicants and answer verification on ClearHire for free. Only talent search, reading countersigned roles, needs Pro or Team."
 slug: /features/for-companies
 sidebar_label: For Companies
 ---
@@ -56,6 +56,11 @@ score. See [company reviews](/features/company-reviews).
 Talent search reads what a named company confirmed, not what a person typed about themselves. It searches public
 job-seeker profiles, meaning people whose public page is on, by name or headline and by place, with a **Verified
 employment only** switch. Saved searches, shortlists and contact requests come with it.
+
+Three states never appear in it: a claim still awaiting a company, one a company declined, and one that expired
+unanswered. Each stays between the candidate and that company. You see the roles a company confirmed and the
+candidate’s own claims, nothing in between, so paying for Pro never lets you watch somebody’s request while it is
+open.
 
 A contact request never gives you an email address or a phone number. The candidate sees your company name, your
 name, the role and your message. They can accept, which opens a thread, or decline, in which case you see only that it

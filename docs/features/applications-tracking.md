@@ -1,62 +1,79 @@
 ---
 id: applications-tracking
-title: "Application Tracking in ClearHire: Applied to Offer"
-description: Application tracking in ClearHire organizes every job you apply to through stages from applied to offer, so you always know where each opportunity stands.
+title: "ClearHire Application Tracking: Twelve Stages, Five Phases"
+description: "ClearHire tracks every application, sent through it or logged from elsewhere, across twelve stages in five board phases, with each move kept in its history."
 slug: /features/applications-tracking
 sidebar_label: Application Tracking
 ---
 
-# Application Tracking in ClearHire
+# Application tracking in ClearHire
 
-Application tracking in ClearHire is the feature that organizes every job you apply to into clear stages — from applied through to offer — so you can see the status of each opportunity in one place. Instead of juggling spreadsheets, email threads, and memory, you log each application and move it along a pipeline as things progress.
+ClearHire’s application tracker holds every job you have applied for, through ClearHire or anywhere else, in one list
+and on one board with twelve stages. Each card keeps its own history, so you can see when it moved and whether the
+move was yours or the company’s. No plan limits how many applications you track.
 
-## Stages from applied to offer
+## Two kinds of application
 
-A typical job hunt runs many applications at once, each at a different point. Tracking them as stages keeps the picture clear:
+- **Sent through ClearHire.** You applied to a posting in [job search](/features/job-search). The application keeps
+  what you actually sent: your answers to the company’s questions, in full, and the resume version it received. If
+  you edit that resume afterwards, the page says how many changes you have made since and that none of them reached
+  the company.
+- **Logged from elsewhere.** You applied on a company’s own site or through another job board, then pressed
+  **Track an application from elsewhere**. It sits in the same list, on the same board, with the same twelve stages.
 
-| Stage | What it means |
+## The twelve stages
+
+The board groups the stages into five phases:
+
+| Phase | Stages |
 | --- | --- |
-| Applied | You submitted your application |
-| In review / screening | The employer is reviewing |
-| Interview | One or more interview rounds underway |
-| Offer | An offer has been extended |
+| Considering | Saved, Preparing |
+| Applied | Applied, Acknowledged, Screening |
+| Interviewing | Assessment, Interview 1, Interview 2, Final |
+| Deciding | Offer |
+| Closed | Closed, Archived |
 
-You advance each application as it moves, so your dashboard always reflects reality. The exact labels and flow follow the app, but the principle is a single pipeline from start to outcome.
+*Saved* and *Preparing* come before you apply, so they are yours alone. An archived application leaves the list
+until you tick **Show archived**, and **Move back to the list** returns it. A closed one stays, because an application
+that ended is still a true answer about where it stands.
 
-## Why tracking helps
+## Who moves a card
 
-- **Nothing slips.** You know who you applied to and when, so follow-ups happen on time.
-- **You see momentum.** A glance shows how many roles are active and where they stand.
-- **You prioritize.** Time goes to the opportunities furthest along or most promising.
+You move your own cards, and moving one changes your stage and nothing else: it tells the employer nothing and does
+not withdraw the application. Withdrawing is its own button, because it does tell them.
 
-## How it connects to the rest of ClearHire
+On an application sent through ClearHire, an admin at that company can move it as well, to any stage after the two
+pre-submission ones. Every move, from either side, lands in the card’s history, *Everything that happened*, marked
+with who made it. If you moved a card on a phone with no signal and the company moved it in the meantime, ClearHire
+shows the clash and lets you retry, rather than quietly writing over their move.
 
-- Find roles in [job search](/features/job-search), then log them here.
-- Tailor and export a CV in the [resume builder](/features/resume-builder) for each application.
-- Review your activity in [analytics](/features/analytics), which can reflect application progress alongside profile views and resume downloads.
+## What each application holds
 
-## What application tracking does not do
+Open one and it lays out where it stands, its history, your notes, what you sent, the posting, its interviews, its
+messages and the people at the company. *People at the company* fills in as people appear on the application, and
+you can add your own. *Messages* holds what was sent through ClearHire; an email you exchanged elsewhere is not
+there and never will be. Interviews are recorded round by round, each with its outcome once its time has passed.
 
-- **It does not apply for you.** You submit applications; ClearHire records and organizes them.
-- **It does not read your inbox.** Stage changes are yours to update; the tracker reflects what you log.
-- **Nothing captures applications for you.** There is no [browser extension](/features/browser-extension) and no automatic import; every application here is one you added.
-- **It does not guarantee responses.** Tracking improves your follow-through, not an employer's reply rate.
+Three other parts of ClearHire read the board. The *Track ten applications* and *Review your board three weeks
+running* [challenges](/features/gamification) count from it. [Analytics](/features/analytics) draws how many
+applications sit at each stage and how long each stage has taken. And the [webhooks](/developers/webhooks) page
+lists the event each move sends to a server of your own.
 
 ## FAQ
 
-### Do I have to update stages manually?
-Yes. You add each application and move it along as it progresses. There is no automatic capture into this tracker from any source — ClearHire has no [browser extension](/features/browser-extension) and no importer.
+### Does moving a card tell the employer?
+No. A card is your filing. Only **Withdraw**, on an application sent through ClearHire, tells them something.
 
-### Can I track applications to jobs found outside ClearHire?
-The tracker is most directly tied to roles in the app, but its value is organizing your whole search. Logging external applications keeps your pipeline complete.
+### Can a company see my board?
+No. A company sees the applications sent to its own postings, on its applicant screen. Your board, your other
+applications and the ones you logged from elsewhere are not part of that.
 
-### How many applications can I track?
-Track as many as your search requires. The point of a pipeline is to handle many concurrent applications without losing the thread.
+### Does ClearHire read my inbox or import applications?
+No. There is no inbox reading, no importer and no [browser extension](/features/browser-extension). Every application
+here is one you sent through ClearHire or added yourself.
 
-### Does tracking notify employers?
-No. Your pipeline is private to you. Employers see your application through their own [applicant tracking](/features/for-companies), not your personal tracker.
-
-### What happens to my tracked applications if I delete my account?
-They are removed with the rest of your data per the in-app deletion flow. Export first if you want a record — see [data export and deletion](/guides/data-export-and-deletion).
+### What happens to my applications if I delete my account?
+They go with the rest of your account. Export them first if you want a copy: the
+[data export guide](/guides/data-export-and-deletion) lists what the file holds.
 
 > Built and maintained by [the ClearHire team](/about-the-author) — [aoneahsan.com](https://aoneahsan.com) · [GitHub](https://github.com/aoneahsan).

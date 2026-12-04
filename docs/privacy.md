@@ -1,7 +1,7 @@
 ---
 id: privacy
-title: "ClearHire Privacy Summary: What It Stores and Shares"
-description: A plain-language summary of what ClearHire stores, the providers it uses, how verification data is shared, and your export and deletion rights.
+title: "ClearHire Privacy Summary: Storage, Verification, Export"
+description: "What ClearHire stores, the services it uses, what a company sees when you ask it to confirm a role, and how to export your account or delete it in three steps."
 slug: /privacy
 sidebar_label: Privacy
 ---
@@ -63,7 +63,12 @@ These help the app function, understand usage, and stay reliable. ClearHire does
 
 ## How verification data is shared
 
-[Employment verification](/features/employment-verification) involves two parties: you and the employer you ask. When you request verification, ClearHire shares only what is necessary for that employer to confirm the role. The confirmation result (the verified status of the role) is then reflected for you. Verification is about confirming a relationship, not exposing unrelated personal data.
+[Employment verification](/features/employment-verification) involves two parties: you and the company you ask. The
+person answering sees the one role you asked about, your note and any document you attached, and nothing else on your
+profile. The document is deleted when the request closes. A confirmation records the confirmer's name, job title and
+the date on your role, and the company keeps its own copy of what it confirmed, which stays with the company even if
+you later delete your account. A request that expires or is declined stays between you and that company, and is never
+shown to employers in talent search.
 
 ## First-party promotions only
 
@@ -73,12 +78,14 @@ The analytics providers listed above run for everyone, whatever promotions you s
 
 ## Your rights: export and delete
 
-You can take your data with you and remove it:
+- **Export** your account at `/settings/export`, as one JSON file or a readable folder of CSV files. Building it
+  deletes nothing, and it works on every plan.
+- **Delete** your account in three steps, in order, the moment you confirm: your uploaded files, then the account and
+  everything in it, then signing you out. Nothing can be recovered afterwards.
+- **Stop being findable** without deleting anything by turning off your public profile and your published resume links.
 
-- **Export** your resumes as [PDF or DOCX](/guides/export-resume-pdf-docx) and keep copies of key details.
-- **Delete** your account and data through the in-app account-deletion flow.
-
-Step-by-step instructions are in [data export and deletion](/guides/data-export-and-deletion).
+What the export holds and leaves out, and the deletion steps in full, are in
+[data export and deletion](/guides/data-export-and-deletion).
 
 ## FAQ
 
@@ -95,9 +102,11 @@ Uploaded files are stored in FilesHub. Other data (profile, resumes, application
 Only when you run an AI tool. Resume review and job match send that text to Anthropic, or to OpenAI when Anthropic is unavailable or you use your own OpenAI key. Anthropic does not train its models on it, and OpenAI does not train on API requests. The result is kept until you delete the resume it ran on, or your account.
 
 ### What is shared during verification?
-Only what is necessary for the employer to confirm the role. See [employment verification](/features/employment-verification).
+The one role you asked about, your note and any document you attached, to the person answering. The document is
+deleted when the request closes. See [employment verification](/features/employment-verification).
 
 ### How do I remove my data?
-Use the in-app account-deletion flow. Export first if you want copies — see [data export and deletion](/guides/data-export-and-deletion).
+Use **Settings → Danger zone → Delete my account**. It runs in three steps the moment you confirm, and cannot be undone. Export first if you want a
+copy: [data export and deletion](/guides/data-export-and-deletion).
 
 > Built and maintained by [the ClearHire team](/about-the-author) — [aoneahsan.com](https://aoneahsan.com) · [GitHub](https://github.com/aoneahsan).

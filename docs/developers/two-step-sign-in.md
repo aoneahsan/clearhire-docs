@@ -1,7 +1,7 @@
 ---
 id: two-step-sign-in
 title: "Two-Step Sign-In for Your ClearHire Account Explained"
-description: "Turn on two-step sign-in for ClearHire with an authenticator app, keep recovery codes for a lost phone, choose whether to remember a browser; admins must use it."
+description: "ClearHire two-step sign-in uses an authenticator app and single-use recovery codes, can remember a browser for 7 days, and is required of every admin account."
 slug: /developers/two-step-sign-in
 sidebar_label: Two-step sign-in
 keywords: [clearhire two-step sign-in, two-factor authentication, authenticator app, recovery codes]

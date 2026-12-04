@@ -1,14 +1,18 @@
 ---
 id: export-resume-pdf-docx
-title: "Export a ClearHire Resume as PDF or DOCX Step by Step"
-description: Step-by-step guide to exporting a ClearHire resume as PDF or DOCX, when to choose each format, and how to fix common export and formatting problems.
+title: "ClearHire Resume Export: When to Send PDF and When DOCX"
+description: "A ClearHire PDF keeps the layout and fonts; a DOCX stays editable, turns the Column template into a table and spells a countersignature out in words."
 slug: /guides/export-resume-pdf-docx
 sidebar_label: Export PDF / DOCX
 ---
 
 # Export a ClearHire Resume as PDF or DOCX
 
-Exporting a resume in ClearHire is the step that turns your formatted CV into a downloadable file in either PDF or DOCX format, ready to send to employers or edit elsewhere. The choice between the two is simple once you know what each is for: PDF preserves your layout exactly for applications, and DOCX stays editable for further changes.
+A ClearHire resume exports as PDF or Word DOCX, and also as Markdown, HTML, JSON or XML. Send the PDF to apply: its
+layout and fonts travel with the file, and its text stays real text a tracking system can read. Send the DOCX when
+someone needs to edit it, knowing that the layout is approximated, the Column template becomes a table, and a
+countersigned role prints as the words “Countersigned by”, the company and the date, so a reader can check it only
+from your shared link.
 
 ## Steps to export
 

@@ -1,6 +1,6 @@
 ---
 id: resume-builder
-title: "ClearHire Resume Builder: Templates, PDF, and DOCX"
+title: "ClearHire Resume Builder: Six Formats, Countersigned Roles"
 description: The ClearHire resume builder cuts a resume from your profile, with templates, section control, a page-accurate preview, six export formats and a revocable link.
 slug: /features/resume-builder
 sidebar_label: Resume Builder

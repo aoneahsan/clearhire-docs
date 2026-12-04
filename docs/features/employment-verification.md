@@ -1,6 +1,6 @@
 ---
 id: employment-verification
-title: "Employment Verification in ClearHire: How It Works"
+title: "ClearHire Employment Verification: Five States, Two Clocks"
 description: How a claimed role moves through ClearHire’s five verification states, the 7-day and 3-day clocks, where a request goes, and what a countersignature proves.
 slug: /features/employment-verification
 sidebar_label: Employment Verification

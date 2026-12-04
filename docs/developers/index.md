@@ -1,12 +1,12 @@
 ---
 id: index
-title: "ClearHire for Developers: API, MCP, Webhooks and Feeds"
-description: "Four ways to take your ClearHire job search somewhere else: a script, an AI assistant, your own server or a calendar app, and what none of them can ever do."
+title: "ClearHire for Developers: Your Job Search in Your Own Tools"
+description: "Your ClearHire job search can reach a script, an AI assistant, your own server or a calendar app. Each way in is opened by you, and none can countersign."
 slug: /developers
 sidebar_label: Overview
 keywords: [clearhire api, clearhire mcp, clearhire webhooks, clearhire calendar feed, job search api]
 last_update:
-  date: 2026-11-20
+  date: 2026-12-04
   author: The ClearHire team
 ---
 
@@ -29,10 +29,26 @@ Every way in is opened by you, under **Settings → Other apps**, and closed fro
 | Have your server told the moment a stage changes | Webhooks | Receive events, nothing more | [Webhooks](./webhooks.md) |
 | See interviews and reminders in Google Calendar, Apple Calendar or Outlook | A calendar feed | Read those two things, nothing else | [Calendar feed](./calendar-feed.md) |
 
+## What does that look like in a real week?
+
+With a webhook address, a calendar feed and a connected assistant in place, a week might run like this:
+
+- **Monday.** You find a role on another site and log it in ClearHire. Your server gets `application.created`, with
+  `source` set to `external`.
+- **Wednesday.** A company you applied to through ClearHire moves you to `screening`. That move is theirs, made in
+  ClearHire, and your server still gets `application.stage_changed`, because the application is yours.
+- **Thursday.** The same company books an interview. Nothing reaches your calendar or your server until you
+  accept it; then it joins your [calendar feed](./calendar-feed.md).
+- **Friday.** You ask your assistant which applications have had no reply for two weeks, and it reads the stages
+  and dates it was allowed to see.
+
+Every `stage` value and the five board phases they fall into are on [webhooks](./webhooks.md).
+
 ## What can it reach?
 
-**Your own account, in full:** applications, interviews, reminders, contacts, resumes, job alerts, your CV and
-your profile.
+**Your own account:** applications, interviews, reminders, contacts, resumes, job alerts, your CV and your profile.
+A few things stay in the app whatever you allow, and
+[the MCP page lists them](./mcp.md#what-can-an-assistant-do-in-your-clearhire-account).
 
 **Your company, read only.** If you are an admin or a member of a company on ClearHire, a key or an assistant
 may read that company's jobs and the applications sent to them. Nothing outside the app posts a job, moves an

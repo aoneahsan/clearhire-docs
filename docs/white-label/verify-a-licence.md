@@ -1,11 +1,11 @@
 ---
 id: verify-a-licence
 title: "Verify a ClearHire White-Label Licence by Key or by Domain"
-description: "Check whether a copy of ClearHire is licensed: paste its key or domain on the verify page and read our licensing service's answer, not the site's claim."
+description: "Check a ClearHire copy by key or by domain, and see how a licensed copy checks itself when it starts or the Android app resumes, and what a failed check does."
 slug: /white-label/verify-a-licence
 sidebar_label: Verify a licence
 last_update:
-  date: 2026-11-13
+  date: 2026-12-04
   author: ClearHire team
 ---
 
@@ -46,8 +46,14 @@ They can publish a file, but the key inside it is checked against our records, a
 was issued for. A copied file on another domain reads *wrong domain*.
 
 ### Does a licensed copy check itself?
-Yes. Each licensed copy asks the licensing service once when it starts. If the licence is revoked or does not cover
-the address, the copy stops at a notice and deletes nothing. If the service cannot be reached, the copy keeps
-working and asks again on its next start.
+Yes. Each licensed copy asks the licensing service when it starts, and the Android app asks again each time it comes
+back to the foreground. It never asks on a timer. The question gets five seconds. Only an answer that the key is
+revoked, unknown or not a licence key, or that it does not cover the address, stops the copy: one full-screen notice
+links to the verify page with the key filled in, and nothing is deleted. A network error, a timeout or a server error
+lets the copy keep working, and it asks again the next time.
+
+### Does ClearHire's own site run this check?
+No. The check is switched off in ClearHire's own build and makes no request at all. It is armed only in a licensed
+copy's build, which carries that copy's key.
 
 > Built and maintained by [the ClearHire team](/about-the-author) — [aoneahsan.com](https://aoneahsan.com) · [GitHub](https://github.com/aoneahsan).

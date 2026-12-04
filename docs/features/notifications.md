@@ -1,7 +1,7 @@
 ---
 id: notifications
 title: "ClearHire Notifications and Emails: In-App, Push, and Email"
-description: How ClearHire keeps you informed — in-app notifications for your activity, system announcements with three levels of loudness, optional receive-only push, and a few transactional emails.
+description: "ClearHire tells you about your own account in the app, in announcements at three levels of loudness, and in a few emails. Push is off unless you turn it on."
 slug: /features/notifications
 sidebar_label: Notifications & Emails
 ---
@@ -15,10 +15,10 @@ Notifications in ClearHire are the ways the app tells you about activity on your
 In-app notifications appear inside ClearHire and cover your own activity, including:
 
 - **Application status** changes as you move through the stages in [application tracking](/features/applications-tracking).
-- **Employment-verification** results when an employer confirms a role or a request times out — see [employment verification](/features/employment-verification).
-- **Reviews** tied to your verified employment — see [company reviews](/features/company-reviews).
+- **Employment-verification** results when an employer confirms a role or a request expires. See [employment verification](/features/employment-verification).
+- **Reviews** tied to your countersigned employment. See [company reviews](/features/company-reviews).
 - **Forum replies, messages, follows and endorsements** from the community side of the product.
-- **System announcements** — see below.
+- **System announcements**, described below.
 
 They are generated as these events happen and are visible whenever you are signed in.
 
@@ -66,7 +66,9 @@ ClearHire emails you only about something you did, or something that happened to
 - **Teams:** an invitation when someone adds you to their team.
 - **Account security:** a notice when a recovery code is used to sign in, or two-step sign-in is turned off.
 - **Developer access:** a notice when an access key, a webhook, a calendar feed or a connected app is added,
-  replaced or stopped on your account.
+  replaced or stopped on your account. Interviews and reminders in your own calendar come from a
+  [calendar feed](/developers/calendar-feed), and events for your own server from [webhooks](/developers/webhooks),
+  not from these emails.
 - **Announcements:** the system announcements described above.
 
 A message you send through the contact form goes to the ClearHire team. ClearHire does **not** send marketing or

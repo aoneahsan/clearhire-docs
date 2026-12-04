@@ -1,7 +1,7 @@
 ---
 id: quick-start
-title: "ClearHire Quick Start: Account, Profile, and Resume"
-description: A quick-start guide to ClearHire — create an account, complete your profile, and build and export your first resume in a few short, numbered steps.
+title: "ClearHire Quick Start: Google Sign-In to a First Resume"
+description: "Four steps from Continue with Google to an exported ClearHire resume: the first-run questions, a seven-section profile, then PDF, DOCX or four other formats."
 slug: /getting-started/quick-start
 sidebar_label: Quick Start
 ---

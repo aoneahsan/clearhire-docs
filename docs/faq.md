@@ -1,7 +1,7 @@
 ---
 id: faq
-title: "ClearHire FAQ: Pricing, Accounts, Verification, Data"
-description: Answers to common ClearHire questions about pricing, accounts, employment verification, privacy, resume formats, platforms, account deletion, and who built it.
+title: "ClearHire FAQ: Plan Requests, Two Clocks, Export, Streaks"
+description: "Straight answers about ClearHire: getting Pro with no card form, why a company gets seven days and you three, the data export, calendar feeds and streaks."
 slug: /faq
 sidebar_label: FAQ
 ---

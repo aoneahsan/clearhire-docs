@@ -1,7 +1,7 @@
 ---
 id: analytics
-title: "Analytics in ClearHire: Profile Views and Downloads"
-description: Analytics in ClearHire show your profile views, resume downloads, and application progress, turning job-search activity into signals you can act on.
+title: "ClearHire Analytics: Measured, Derived or Not Counted"
+description: "ClearHire analytics labels every figure Measured, Derived or Not counted across four screens: applications, profile, resumes and search. A dash means unknown."
 slug: /features/analytics
 sidebar_label: Analytics
 ---
