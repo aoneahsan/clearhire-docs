@@ -3,6 +3,23 @@
 Newest entry first. One section per issue. `live-verified` is ours; `indexed` belongs to Google. This folder is
 excluded from the published site (`docusaurus.config.ts:202`).
 
+## Docs release beside app Release 1d: answer-first pages, a white-label section of its own (SA-P32) · 2026-12-04 · commit `76d89a1` (gh-pages `5ca638f`)
+
+Status: live-verified, google-pending. Published 2026-12-04 (UTC) after the app's Release 1d went live. Gates: type
+check, lint, the build with no warnings, then `seo:contract` 11 of 11. The fresh build rendered locally on 8 pages, then
+live at 1440 and 390 on 9 (`/`, `/intro/`, the four white-label pages, `/guides/ats-resume-checker/`,
+`/getting-started/quick-start/`, `/features/career-tools/`): zero failures, cache off. Live `assets/js/main.c8853b72.js`
+and `runtime~main.70b321cd.js` have the same SHA-256 as the local build (`76d554ad…` and `60cd797a…`). IndexNow accepted
+the 34 pages whose source changed (HTTP 200, 09:14Z).
+
+| Item | What changed | Live proof (command → result) |
+|---|---|---|
+| Answer-first openings | thirty feature, guide, developer and getting-started pages open with a direct answer | `curl -s https://clearhire-docs.aoneahsan.com/getting-started/quick-start/` → 200, h1 rendered at 1440 and 390 |
+| SA-P32 · white-label section | the four pages say what a licensed ClearHire carries, in its own words (new title, description and "What a licensed copy carries") | `curl -s https://clearhire-docs.aoneahsan.com/white-label/ \| grep -c 'What a licensed copy carries'` → 2 |
+
+### Pending
+None for this release. App ISSUE-074 (the white-label pages' layout) is the app's, not the docs'.
+
 ## Docs release beside app Release 1c.1: the data export guide lists what the file holds · 2026-12-04 · commit `599ed6d` (gh-pages `0d416c7`)
 
 Status: live-verified, google-pending. Published 2026-12-03 (UTC) after the app's Release 1c.1 went live, so the guide
