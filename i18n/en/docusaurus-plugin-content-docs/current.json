@@ -1,0 +1,42 @@
+{
+  "version.label": {
+    "message": "Next",
+    "description": "The label for version current"
+  },
+  "sidebar.mainSidebar.category.Getting Started": {
+    "message": "Getting Started",
+    "description": "The label for category 'Getting Started' in sidebar 'mainSidebar'"
+  },
+  "sidebar.mainSidebar.category.Features": {
+    "message": "Features",
+    "description": "The label for category 'Features' in sidebar 'mainSidebar'"
+  },
+  "sidebar.mainSidebar.category.Guides": {
+    "message": "Guides",
+    "description": "The label for category 'Guides' in sidebar 'mainSidebar'"
+  },
+  "sidebar.mainSidebar.category.Moving to ClearHire": {
+    "message": "Moving to ClearHire",
+    "description": "The label for category 'Moving to ClearHire' in sidebar 'mainSidebar'"
+  },
+  "sidebar.mainSidebar.category.CV and resume builders": {
+    "message": "CV and resume builders",
+    "description": "The label for category 'CV and resume builders' in sidebar 'mainSidebar'"
+  },
+  "sidebar.mainSidebar.category.Job boards": {
+    "message": "Job boards",
+    "description": "The label for category 'Job boards' in sidebar 'mainSidebar'"
+  },
+  "sidebar.mainSidebar.category.Verified work history and employer reviews": {
+    "message": "Verified work history and employer reviews",
+    "description": "The label for category 'Verified work history and employer reviews' in sidebar 'mainSidebar'"
+  },
+  "sidebar.mainSidebar.category.White-label & licensing": {
+    "message": "White-label & licensing",
+    "description": "The label for category 'White-label & licensing' in sidebar 'mainSidebar'"
+  },
+  "sidebar.mainSidebar.category.Developers": {
+    "message": "Developers",
+    "description": "The label for category 'Developers' in sidebar 'mainSidebar'"
+  }
+}

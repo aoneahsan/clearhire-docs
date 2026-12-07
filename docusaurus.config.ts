@@ -21,6 +21,8 @@ import { relFor } from './src/seo/linkPolicy';
 // ---------------------------------------------------------------------------
 
 const SITE_URL = 'https://clearhire-docs.aoneahsan.com';
+/* Flip the published set only after all nine docs catalogues and pages pass parity. */
+const PUBLISHED_DOCS_LOCALES = ['en'];
 const APP_URL = platformHref('web');
 const ORG_ID = `${APP_URL}/#organization`;
 const PERSON_ID = `${ownerProfile.person.url}/#person`;
@@ -59,6 +61,22 @@ const config: Config = {
 
   url: SITE_URL,
   baseUrl: '/',
+  i18n: {
+    defaultLocale: 'en',
+    locales: PUBLISHED_DOCS_LOCALES,
+    localeConfigs: {
+      en: { label: 'English', direction: 'ltr' },
+      'zh-Hans': { label: '简体中文', direction: 'ltr' },
+      hi: { label: 'हिन्दी', direction: 'ltr' },
+      es: { label: 'Español', direction: 'ltr' },
+      ar: { label: 'العربية', direction: 'rtl' },
+      fr: { label: 'Français', direction: 'ltr' },
+      'pt-BR': { label: 'Português (Brasil)', direction: 'ltr' },
+      ru: { label: 'Русский', direction: 'ltr' },
+      ja: { label: '日本語', direction: 'ltr' },
+      ur: { label: 'اردو', direction: 'rtl' },
+    },
+  },
 
   organizationName: 'aoneahsan',
   projectName: 'clearhire-docs',
@@ -179,8 +197,6 @@ const config: Config = {
       }),
     },
   ],
-
-  i18n: { defaultLocale: 'en', locales: ['en'] },
 
   /* 🔴 SLASHED, because GitHub Pages serves `page/index.html` with a real 301 from `/page` and 404s `/page/` when the
      build writes `page.html` (SA-P26, clearhire-docs#1, owner 2026-11-27). Canonicals, the sitemap and every internal
@@ -394,6 +410,7 @@ const config: Config = {
           ...outbound('GitHub', 'https://github.com/aoneahsan/clearhire-docs'),
           position: 'right',
         },
+        { type: 'localeDropdown', position: 'right' },
       ],
     },
     footer: {
