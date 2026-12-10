@@ -35,7 +35,7 @@ Pro and Team raise limits, and the plan page meters each one against your plan a
 - resumes, cover letters and saved templates
 - job alerts
 - employment claims in flight at once
-- PDF and DOCX exports a month
+- resume export usage and the current limit (unlimited on Free today)
 - published resume links
 - Speak recordings turned into records a month
 
@@ -73,7 +73,7 @@ export it, and edit it again once you are back under the limit. A countersigned 
 because it belongs to your account and not to whoever paid for your seat.
 
 The Android app shows your plan and applies the same limits, and it has no button or link that requests or sells one.
-A plan set up on the web works in the app at once.
+After an admin grants your web request, Android shows the plan on its next sync.
 
 ## FAQ
 

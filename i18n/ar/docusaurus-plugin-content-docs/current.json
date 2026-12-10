@@ -1,0 +1,32 @@
+{
+  "version.label": {
+    "message": "التالي"
+  },
+  "sidebar.mainSidebar.category.Getting Started": {
+    "message": "البدء"
+  },
+  "sidebar.mainSidebar.category.Features": {
+    "message": "الميزات"
+  },
+  "sidebar.mainSidebar.category.Guides": {
+    "message": "الأدلة"
+  },
+  "sidebar.mainSidebar.category.Moving to ClearHire": {
+    "message": "الانتقال إلى ClearHire"
+  },
+  "sidebar.mainSidebar.category.CV and resume builders": {
+    "message": "أدوات بناء السيرة الذاتية"
+  },
+  "sidebar.mainSidebar.category.Job boards": {
+    "message": "مواقع الوظائف"
+  },
+  "sidebar.mainSidebar.category.Verified work history and employer reviews": {
+    "message": "سجل العمل المؤكد ومراجعات أصحاب العمل"
+  },
+  "sidebar.mainSidebar.category.White-label & licensing": {
+    "message": "العلامة البيضاء والترخيص"
+  },
+  "sidebar.mainSidebar.category.Developers": {
+    "message": "للمطورين"
+  }
+}

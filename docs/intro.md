@@ -16,7 +16,7 @@ The rest of the product is what that line needs around it. A resume builder keep
 
 Three facts, as the company has them: the job title, the company and the dates, confirmed by a named person at the company, with their job title and the date. Either side can start it. You claim a role and the company gets 7 days; a company asks and you get 3. Silence expires the request instead of failing it, so a role with no countersignature is not false. It is unconfirmed, which is where every role starts.
 
-It is not a background check. Nobody ran one. It is not an identity check and it is not an endorsement: the company confirmed that you worked there, not that you were good at it. A declined claim stays between you and the company and never appears on a public profile. The whole mechanism, both sides, is on [employment verification](/features/employment-verification); the step-by-step is [request employment verification](/guides/request-employment-verification).
+It is not a background check. Nobody ran one. It is not an identity check and it is not an endorsement: the company confirmed that you worked there, not that you were good at it. A decline and its reason stay private; a self-reported role may still appear on a public profile as not confirmed. The whole mechanism, both sides, is on [employment verification](/features/employment-verification); the step-by-step is [request employment verification](/guides/request-employment-verification).
 
 ## Who it is for
 

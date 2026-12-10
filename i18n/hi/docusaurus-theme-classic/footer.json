@@ -1,0 +1,102 @@
+{
+  "link.title.Get ClearHire": {
+    "message": "ClearHire पाएँ",
+    "description": "The title of the footer links column with title=Get ClearHire in the footer"
+  },
+  "link.title.Documentation": {
+    "message": "दस्तावेज़",
+    "description": "The title of the footer links column with title=Documentation in the footer"
+  },
+  "link.title.Features": {
+    "message": "सुविधाएँ",
+    "description": "The title of the footer links column with title=Features in the footer"
+  },
+  "link.title.ClearHire": {
+    "message": "ClearHire",
+    "description": "The title of the footer links column with title=ClearHire in the footer"
+  },
+  "link.title.Built by the ClearHire team": {
+    "message": "ClearHire टीम ने बनाया",
+    "description": "The title of the footer links column with title=Built by the ClearHire team in the footer"
+  },
+  "link.item.label.ClearHire web app": {
+    "message": "ClearHire वेब ऐप",
+    "description": "The label of footer link with label=ClearHire web app linking to https://clearhire.aoneahsan.com"
+  },
+  "link.item.label.Google Play": {
+    "message": "Google Play",
+    "description": "The label of footer link with label=Google Play linking to https://play.google.com/store/apps/details?id=com.aoneahsan.clearhire"
+  },
+  "link.item.label.All apps": {
+    "message": "सभी ऐप",
+    "description": "The label of footer link with label=All apps linking to /apps"
+  },
+  "link.item.label.Introduction": {
+    "message": "परिचय",
+    "description": "The label of footer link with label=Introduction linking to /intro"
+  },
+  "link.item.label.Quick Start": {
+    "message": "जल्दी शुरू करें",
+    "description": "The label of footer link with label=Quick Start linking to /getting-started/quick-start"
+  },
+  "link.item.label.Create Your Profile": {
+    "message": "अपनी प्रोफ़ाइल बनाएँ",
+    "description": "The label of footer link with label=Create Your Profile linking to /getting-started/create-your-profile"
+  },
+  "link.item.label.FAQ": {
+    "message": "FAQ",
+    "description": "The label of footer link with label=FAQ linking to /faq"
+  },
+  "link.item.label.Resume Builder": {
+    "message": "रिज़्यूमे बिल्डर",
+    "description": "The label of footer link with label=Resume Builder linking to /features/resume-builder"
+  },
+  "link.item.label.Employment Verification": {
+    "message": "रोज़गार सत्यापन",
+    "description": "The label of footer link with label=Employment Verification linking to /features/employment-verification"
+  },
+  "link.item.label.Job Search": {
+    "message": "नौकरी खोज",
+    "description": "The label of footer link with label=Job Search linking to /features/job-search"
+  },
+  "link.item.label.For Companies": {
+    "message": "कंपनियों के लिए",
+    "description": "The label of footer link with label=For Companies linking to /features/for-companies"
+  },
+  "link.item.label.Privacy": {
+    "message": "गोपनीयता",
+    "description": "The label of footer link with label=Privacy linking to /privacy"
+  },
+  "link.item.label.Changelog": {
+    "message": "बदलाव का रिकॉर्ड",
+    "description": "The label of footer link with label=Changelog linking to /changelog"
+  },
+  "link.item.label.Sitemap": {
+    "message": "साइटमैप",
+    "description": "The label of footer link with label=Sitemap linking to /sitemap"
+  },
+  "link.item.label.Updates": {
+    "message": "अपडेट",
+    "description": "The label of footer link with label=Updates linking to /feed"
+  },
+  "link.item.label.aoneahsan.com": {
+    "message": "aoneahsan.com",
+    "description": "The label of footer link with label=aoneahsan.com linking to https://aoneahsan.com"
+  },
+  "link.item.label.LinkedIn": {
+    "message": "LinkedIn",
+    "description": "The label of footer link with label=LinkedIn linking to https://linkedin.com/in/aoneahsan"
+  },
+  "link.item.label.GitHub": {
+    "message": "GitHub",
+    "description": "The label of footer link with label=GitHub linking to https://github.com/aoneahsan"
+  },
+  "link.item.label.npm packages": {
+    "message": "npm पैकेज",
+    "description": "The label of footer link with label=npm packages linking to https://www.npmjs.com/~aoneahsan"
+  },
+  "copyright": {
+    "message": "<span>ClearHire — Zaions टीम ने प्यार से बनाया · © 2026 ClearHire</span> · <a href=\"/about-developer/\">डेवलपर के बारे में</a> · <a href=\"/ecosystem/\">Zaions के और उत्पाद</a>",
+    "description": "The footer copyright"
+  }
+}

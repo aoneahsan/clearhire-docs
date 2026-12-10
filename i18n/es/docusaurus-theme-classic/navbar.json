@@ -1,0 +1,13 @@
+{
+  "title": {"message": "ClearHire", "description": "The title in the navbar"},
+  "logo.alt": {"message": "Logotipo de ClearHire", "description": "The alt text of navbar logo"},
+  "item.label.Docs": {"message": "Documentación", "description": "Navbar item with label Docs"},
+  "item.label.Get Started": {"message": "Primeros pasos", "description": "Navbar item with label Get Started"},
+  "item.label.FAQ": {"message": "Preguntas frecuentes", "description": "Navbar item with label FAQ"},
+  "item.label.The team": {"message": "El equipo", "description": "Navbar item with label The team"},
+  "item.label.Get ClearHire": {"message": "Obtener ClearHire", "description": "Navbar item with label Get ClearHire"},
+  "item.label.GitHub": {"message": "GitHub", "description": "Navbar item with label GitHub"},
+  "item.label.ClearHire web app": {"message": "Aplicación web de ClearHire", "description": "Navbar item with label ClearHire web app"},
+  "item.label.Google Play": {"message": "Google Play", "description": "Navbar item with label Google Play"},
+  "item.label.All apps": {"message": "Todas las aplicaciones", "description": "Navbar item with label All apps"}
+}

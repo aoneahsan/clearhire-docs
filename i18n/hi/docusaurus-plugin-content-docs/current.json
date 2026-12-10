@@ -1,0 +1,42 @@
+{
+  "version.label": {
+    "message": "अगला",
+    "description": "The label for version current"
+  },
+  "sidebar.mainSidebar.category.Getting Started": {
+    "message": "शुरू करें",
+    "description": "The label for category 'Getting Started' in sidebar 'mainSidebar'"
+  },
+  "sidebar.mainSidebar.category.Features": {
+    "message": "सुविधाएँ",
+    "description": "The label for category 'Features' in sidebar 'mainSidebar'"
+  },
+  "sidebar.mainSidebar.category.Guides": {
+    "message": "मार्गदर्शिकाएँ",
+    "description": "The label for category 'Guides' in sidebar 'mainSidebar'"
+  },
+  "sidebar.mainSidebar.category.Moving to ClearHire": {
+    "message": "ClearHire पर आएँ",
+    "description": "The label for category 'Moving to ClearHire' in sidebar 'mainSidebar'"
+  },
+  "sidebar.mainSidebar.category.CV and resume builders": {
+    "message": "CV और रिज़्यूमे बिल्डर",
+    "description": "The label for category 'CV and resume builders' in sidebar 'mainSidebar'"
+  },
+  "sidebar.mainSidebar.category.Job boards": {
+    "message": "नौकरी बोर्ड",
+    "description": "The label for category 'Job boards' in sidebar 'mainSidebar'"
+  },
+  "sidebar.mainSidebar.category.Verified work history and employer reviews": {
+    "message": "सत्यापित रोज़गार इतिहास और नियोक्ता समीक्षाएँ",
+    "description": "The label for category 'Verified work history and employer reviews' in sidebar 'mainSidebar'"
+  },
+  "sidebar.mainSidebar.category.White-label & licensing": {
+    "message": "व्हाइट-लेबल और लाइसेंस",
+    "description": "The label for category 'White-label & licensing' in sidebar 'mainSidebar'"
+  },
+  "sidebar.mainSidebar.category.Developers": {
+    "message": "डेवलपर",
+    "description": "The label for category 'Developers' in sidebar 'mainSidebar'"
+  }
+}

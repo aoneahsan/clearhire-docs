@@ -77,9 +77,9 @@ Most companies never write one, because nothing prompts them to. An empty list s
 
 ## Reports and removal
 
-A review comes down for one of three reasons: its author withdraws it, a moderator finds that it names an individual
-or is abusive, or the account behind it is deleted. No payment and no plan changes that, in either
-direction, and “we disagree with it” is not a reason.
+A review comes down if its author withdraws it or a moderator finds that it names an individual or is abusive.
+Deleting an account removes the account link from its company reviews; the reviews stay. No payment or plan changes
+these rules, and “we disagree with it” is not a reason.
 
 To report one, say what the problem is (it identifies a named individual; abuse, threats or a slur; it is not about
 you or not your employment; it discloses something confidential; or something else) and quote the part you mean. A
@@ -106,8 +106,8 @@ an opinion about working there. One never changes the other. [ClearHire for comp
 the company’s side of both.
 
 ### What happens to reviews when I delete my account?
-Reviews you wrote are deleted, with any reply underneath them. Reviews written about you are deleted from ClearHire
-too, though the company keeps its own copy. [Data export and deletion](/guides/data-export-and-deletion) covers the
+Company reviews you wrote stay on the company page with their replies, but no longer link to your account. Reviews
+a company wrote about you are deleted from ClearHire; the company may keep its own record. [Data export and deletion](/guides/data-export-and-deletion) covers the
 rest of what deletion removes.
 
 > Built and maintained by [the ClearHire team](/about-the-author) — [aoneahsan.com](https://aoneahsan.com) · [GitHub](https://github.com/aoneahsan).

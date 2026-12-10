@@ -43,7 +43,7 @@ not, is on the [employment verification](/features/employment-verification) page
 | --- | --- |
 | Confirm | It is countersigned, with the confirmer’s name and job title and the date, and prints with its mark on your resumes |
 | Send a correction | The dates or title on your claim were wrong. This version is declined and the company’s values come back to you, so you can re-send a claim that matches |
-| Decline | The role reads *Declined*, with the reason shown to you. It never appears on your public profile |
+| Decline | The request reads *Declined*, with the reason shown to you. The decline stays private; if your profile is public, the self-reported role may still appear there as not confirmed |
 
 While you wait, the record shows the delivery date and how much of the seven days is left. It never shows whether
 anyone opened it. You can **send a reminder** once every 24 hours, which does not move the deadline, or **cancel the
@@ -51,7 +51,7 @@ request**, which returns the role to *Not claimed* and leaves no trace at the co
 
 ## If the seven days pass
 
-The record becomes *Expired*: unconfirmed, never declined, and not shown to employers in talent search. **Send again**
+The request becomes *Expired*: unconfirmed, never declined, and not counted as company-confirmed in talent search. A self-reported role may still appear on your public profile as not confirmed. **Send again**
 starts a fresh seven days, as many times as you like, and every attempt stays on the record. If the registered
 address let it lapse, sending to a named person is usually what changes the outcome.
 

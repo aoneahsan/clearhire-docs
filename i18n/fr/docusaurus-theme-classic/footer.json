@@ -1,0 +1,102 @@
+{
+  "link.title.Get ClearHire": {
+    "message": "Obtenir ClearHire",
+    "description": "The title of the footer links column with title=Get ClearHire in the footer"
+  },
+  "link.title.Documentation": {
+    "message": "Centre de documentation",
+    "description": "The title of the footer links column with title=Documentation in the footer"
+  },
+  "link.title.Features": {
+    "message": "Fonctionnalités",
+    "description": "The title of the footer links column with title=Features in the footer"
+  },
+  "link.title.ClearHire": {
+    "message": "ClearHire",
+    "description": "The title of the footer links column with title=ClearHire in the footer"
+  },
+  "link.title.Built by the ClearHire team": {
+    "message": "Créé par l’équipe ClearHire",
+    "description": "The title of the footer links column with title=Built by the ClearHire team in the footer"
+  },
+  "link.item.label.ClearHire web app": {
+    "message": "Application web ClearHire",
+    "description": "The label of footer link with label=ClearHire web app linking to https://clearhire.aoneahsan.com"
+  },
+  "link.item.label.Google Play": {
+    "message": "Google Play",
+    "description": "The label of footer link with label=Google Play linking to https://play.google.com/store/apps/details?id=com.aoneahsan.clearhire"
+  },
+  "link.item.label.All apps": {
+    "message": "Toutes les applications",
+    "description": "The label of footer link with label=All apps linking to /apps"
+  },
+  "link.item.label.Introduction": {
+    "message": "Présentation",
+    "description": "The label of footer link with label=Introduction linking to /intro"
+  },
+  "link.item.label.Quick Start": {
+    "message": "Démarrage rapide",
+    "description": "The label of footer link with label=Quick Start linking to /getting-started/quick-start"
+  },
+  "link.item.label.Create Your Profile": {
+    "message": "Créer votre profil",
+    "description": "The label of footer link with label=Create Your Profile linking to /getting-started/create-your-profile"
+  },
+  "link.item.label.FAQ": {
+    "message": "Questions fréquentes",
+    "description": "The label of footer link with label=FAQ linking to /faq"
+  },
+  "link.item.label.Resume Builder": {
+    "message": "Créateur de CV",
+    "description": "The label of footer link with label=Resume Builder linking to /features/resume-builder"
+  },
+  "link.item.label.Employment Verification": {
+    "message": "Vérification de l’emploi",
+    "description": "The label of footer link with label=Employment Verification linking to /features/employment-verification"
+  },
+  "link.item.label.Job Search": {
+    "message": "Recherche d’emploi",
+    "description": "The label of footer link with label=Job Search linking to /features/job-search"
+  },
+  "link.item.label.For Companies": {
+    "message": "Pour les entreprises",
+    "description": "The label of footer link with label=For Companies linking to /features/for-companies"
+  },
+  "link.item.label.Privacy": {
+    "message": "Confidentialité",
+    "description": "The label of footer link with label=Privacy linking to /privacy"
+  },
+  "link.item.label.Changelog": {
+    "message": "Historique des versions",
+    "description": "The label of footer link with label=Changelog linking to /changelog"
+  },
+  "link.item.label.Sitemap": {
+    "message": "Plan du site",
+    "description": "The label of footer link with label=Sitemap linking to /sitemap"
+  },
+  "link.item.label.Updates": {
+    "message": "Actualités",
+    "description": "The label of footer link with label=Updates linking to /feed"
+  },
+  "link.item.label.aoneahsan.com": {
+    "message": "aoneahsan.com",
+    "description": "The label of footer link with label=aoneahsan.com linking to https://aoneahsan.com"
+  },
+  "link.item.label.LinkedIn": {
+    "message": "LinkedIn",
+    "description": "The label of footer link with label=LinkedIn linking to https://linkedin.com/in/aoneahsan"
+  },
+  "link.item.label.GitHub": {
+    "message": "GitHub",
+    "description": "The label of footer link with label=GitHub linking to https://github.com/aoneahsan"
+  },
+  "link.item.label.npm packages": {
+    "message": "Paquets npm",
+    "description": "The label of footer link with label=npm packages linking to https://www.npmjs.com/~aoneahsan"
+  },
+  "copyright": {
+    "message": "<span>ClearHire — développé avec soin par l’équipe Zaions · © 2026 ClearHire</span> · <a href=\"/about-developer/\">À propos du développeur</a> · <a href=\"/ecosystem/\">Découvrez les autres produits Zaions</a>",
+    "description": "The footer copyright"
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "version.label": {"message": "Siguiente", "description": "The label for version current"},
+  "sidebar.mainSidebar.category.Getting Started": {"message": "Primeros pasos", "description": "The label for category 'Getting Started' in sidebar 'mainSidebar'"},
+  "sidebar.mainSidebar.category.Features": {"message": "Funciones", "description": "The label for category 'Features' in sidebar 'mainSidebar'"},
+  "sidebar.mainSidebar.category.Guides": {"message": "Guías", "description": "The label for category 'Guides' in sidebar 'mainSidebar'"},
+  "sidebar.mainSidebar.category.Moving to ClearHire": {"message": "Cambiar a ClearHire", "description": "The label for category 'Moving to ClearHire' in sidebar 'mainSidebar'"},
+  "sidebar.mainSidebar.category.CV and resume builders": {"message": "Creadores de currículums", "description": "The label for category 'CV and resume builders' in sidebar 'mainSidebar'"},
+  "sidebar.mainSidebar.category.Job boards": {"message": "Bolsas de empleo", "description": "The label for category 'Job boards' in sidebar 'mainSidebar'"},
+  "sidebar.mainSidebar.category.Verified work history and employer reviews": {"message": "Trayectoria laboral verificada y reseñas de empresas", "description": "The label for category 'Verified work history and employer reviews' in sidebar 'mainSidebar'"},
+  "sidebar.mainSidebar.category.White-label & licensing": {"message": "Marca blanca y licencias", "description": "The label for category 'White-label & licensing' in sidebar 'mainSidebar'"},
+  "sidebar.mainSidebar.category.Developers": {"message": "Desarrolladores", "description": "The label for category 'Developers' in sidebar 'mainSidebar'"}
+}

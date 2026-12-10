@@ -39,7 +39,7 @@ Before exporting you can set the paper size, A4 or US Letter, for the two page-b
 strip, your contact details, your photograph and your portfolio links on or off. The photograph is off by default. The
 file goes to your downloads, or into the ClearHire folder in your own Google Drive once Drive is connected.
 
-Every format counts the same against a monthly export allowance, and the count resets on the 1st. A failed export is
+Free currently allows unlimited exports in every format. Successful exports are recorded as usage; a failed export is
 not counted. Free exports carry a footer line that Pro removes. [Export your resume as PDF or DOCX](/guides/export-resume-pdf-docx)
 helps you choose between the two formats recruiters ask for.
 
@@ -53,8 +53,9 @@ link does change, and it is the one format where a reader can check each counter
 - **It carries noindex,** so search engines leave it alone.
 - **Revoking is immediate and permanent** for that address. Turning sharing back on makes a new address.
 - **It shows** every section you left on, in your order, and which roles are countersigned, by whom and when.
-- **It never shows** your email unless you put it in a section, your other resumes or applications, or any role that
-  is unconfirmed, declined or expired.
+- **It never shows** your email unless you put it in a section, your other resumes or applications, or the status of
+  an unconfirmed, declined or expired verification request. Such a role can still appear as an ordinary line without
+  a countersignature mark.
 - **You are not told who opened it.** How many links you can have published at once depends on your plan.
 
 ## What the resume builder does not do
@@ -68,13 +69,12 @@ link does change, and it is the one format where a reader can check each counter
 ## FAQ
 
 ### Is the resume builder free?
-Yes, on the Free plan. The plans change how many resumes you can hold, how many exports you get a month and how many
-links you can publish, and Pro removes the footer line from exports. The pricing page in the app carries the current
-figures.
+Yes, on the Free plan. Free currently has no export cap. Plans also set how many resumes and published links you can
+hold, and Pro removes the footer line from exports. The pricing page in the app carries the current figures.
 
 ### How many times can I export?
-As many as your monthly allowance allows, whichever format you pick. The count resets on the 1st, and an export that
-fails is not counted.
+Free currently allows unlimited exports, whichever format you pick. A successful export records usage; a failed one
+does not. Check your plan page for the current limit if plan settings change.
 
 ### Will my resume look the same on every device?
 A PDF will: the layout and fonts travel with the file. A DOCX is approximated, so typefaces are substituted when the

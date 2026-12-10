@@ -53,7 +53,8 @@ Yes. Each platform is priced on its own, and buying both takes a bundle discount
 
 ### Do employers need an account to answer a countersign request?
 No. They answer from a link in the email: confirm the role, send back the title and dates they hold, or decline with
-a reason. The person who answers is never named in public, because the company is accountable for the answer. A
+a reason. A confirmed record can show the confirmer's name and job title on the public record, alongside the
+company. A
 request nobody answers in seven days is marked unconfirmed, never declined, and it can be sent again.
 
 ### Can people sign in without a Google account?

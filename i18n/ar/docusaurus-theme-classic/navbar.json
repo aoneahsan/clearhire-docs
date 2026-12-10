@@ -1,0 +1,46 @@
+{
+  "title": {
+    "message": "ClearHire",
+    "description": "The title in the navbar"
+  },
+  "logo.alt": {
+    "message": "شعار ClearHire",
+    "description": "The alt text of navbar logo"
+  },
+  "item.label.Docs": {
+    "message": "التوثيق",
+    "description": "Navbar item with label Docs"
+  },
+  "item.label.Get Started": {
+    "message": "البدء",
+    "description": "Navbar item with label Get Started"
+  },
+  "item.label.FAQ": {
+    "message": "الأسئلة الشائعة",
+    "description": "Navbar item with label FAQ"
+  },
+  "item.label.The team": {
+    "message": "الفريق",
+    "description": "Navbar item with label The team"
+  },
+  "item.label.Get ClearHire": {
+    "message": "الحصول على ClearHire",
+    "description": "Navbar item with label Get ClearHire"
+  },
+  "item.label.GitHub": {
+    "message": "GitHub",
+    "description": "Navbar item with label GitHub"
+  },
+  "item.label.ClearHire web app": {
+    "message": "تطبيق ClearHire للويب",
+    "description": "Navbar item with label ClearHire web app"
+  },
+  "item.label.Google Play": {
+    "message": "Google Play",
+    "description": "Navbar item with label Google Play"
+  },
+  "item.label.All apps": {
+    "message": "جميع التطبيقات",
+    "description": "Navbar item with label All apps"
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "title": {"message": "ClearHire"},
+  "logo.alt": {"message": "Логотип ClearHire"},
+  "item.label.Docs": {"message": "Документация"},
+  "item.label.Get Started": {"message": "Начать работу"},
+  "item.label.FAQ": {"message": "Вопросы"},
+  "item.label.The team": {"message": "Команда"},
+  "item.label.Get ClearHire": {"message": "Получить ClearHire"},
+  "item.label.GitHub": {"message": "GitHub"},
+  "item.label.ClearHire web app": {"message": "Веб-приложение ClearHire"},
+  "item.label.Google Play": {"message": "Google Play"},
+  "item.label.All apps": {"message": "Все приложения"}
+}

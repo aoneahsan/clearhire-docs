@@ -14,12 +14,15 @@ and structure 15. Every finding says what cost you and the change that wins the 
 those changes one check at a time. The [checker itself](https://clearhire.aoneahsan.com/tools/ats-checker) prints the
 rubric and its three bands.
 
+The current scoring rules look for English role words and section headings. Use English resume text and an English job
+advert for this check; changing the site language does not translate the analysis.
+
 ## Before you paste
 
-- **Paste plain text.** Formatting is stripped, because a parser strips it too. Forty words is the floor for a
-  reading worth printing.
+- **Paste an English resume as plain text.** The current word and heading checks use English terms. Formatting is
+  stripped, because a parser strips it too. Forty words is the floor for a reading worth printing.
 - **Pick the target role**: Support engineer, Software engineer, Data analyst, Product manager or Sales. Or paste the
-  job advert, and the role-words check runs against that advert’s words instead of the generic list.
+  English job advert, and the role-words check runs against that advert’s words instead of the generic list.
 - **Nothing is sent anywhere.** The check runs in your browser and needs no account. Saving a reading needs one, and
   keeps the result, never the resume text.
 
@@ -36,8 +39,8 @@ implies.
 more is full marks. Pick the two changes you are proudest of and say what moved, by how much and over how long. An
 approximate figure you can defend beats no figure.
 
-**Strong openings, 20 points.** Lines that start with “responsible for”, “duties included”, “worked on” or “helped
-with” lose points. Start with the verb: “Rewrote the escalation path” rather than “Responsible for escalations”.
+**Strong openings, 20 points.** Lines that contain “responsible for”, “duties included”, “worked on”, “helped
+with” or “tasked with” lose points. Start with the verb: “Rewrote the escalation path” rather than “Responsible for escalations”.
 
 **Structure, 15 points.** Headings a parser recognises, Experience, Education and Skills, and no table or multi-column
 grid. Use the plain words as headings, in a single column, top to bottom.
@@ -62,8 +65,8 @@ For a reading of the whole resume rather than five checks, AI resume review is i
 ## FAQ
 
 ### Does a high score mean I will get through an employer’s ATS?
-No. Every employer sets up its system differently, and the checker sees none of them. A high score means nothing
-mechanical is standing in the way of the resume being read.
+No. Every employer sets up its system differently, and the checker sees none of them. A high score means the resume
+passed this check's five rules, not an employer's screening system.
 
 ### What changes when I paste a job advert?
 The role-words check runs against the advert’s own words instead of the generic list for the role you picked. The

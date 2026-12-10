@@ -50,7 +50,8 @@ As a default, **export PDF to apply** and **DOCX to edit**. If a job portal does
 ## FAQ
 
 ### Can I export the same resume in both formats?
-Yes. Export PDF and DOCX as often as you like; there is no limit and no charge.
+Yes. Free currently allows unlimited resume exports, including PDF and DOCX. Each successful export is recorded as
+usage, and your plan page shows the current limit if the plan settings change.
 
 ### Which format do most employers prefer?
 PDF is the common default because it preserves layout. Use DOCX only when an editable file is requested.

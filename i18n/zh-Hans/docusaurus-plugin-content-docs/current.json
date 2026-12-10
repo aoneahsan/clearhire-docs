@@ -1,0 +1,42 @@
+{
+  "version.label": {
+    "message": "下一版本",
+    "description": "The label for version current"
+  },
+  "sidebar.mainSidebar.category.Getting Started": {
+    "message": "入门",
+    "description": "The label for category 'Getting Started' in sidebar 'mainSidebar'"
+  },
+  "sidebar.mainSidebar.category.Features": {
+    "message": "功能",
+    "description": "The label for category 'Features' in sidebar 'mainSidebar'"
+  },
+  "sidebar.mainSidebar.category.Guides": {
+    "message": "指南",
+    "description": "The label for category 'Guides' in sidebar 'mainSidebar'"
+  },
+  "sidebar.mainSidebar.category.Moving to ClearHire": {
+    "message": "迁移至 ClearHire",
+    "description": "The label for category 'Moving to ClearHire' in sidebar 'mainSidebar'"
+  },
+  "sidebar.mainSidebar.category.CV and resume builders": {
+    "message": "简历制作工具",
+    "description": "The label for category 'CV and resume builders' in sidebar 'mainSidebar'"
+  },
+  "sidebar.mainSidebar.category.Job boards": {
+    "message": "招聘网站",
+    "description": "The label for category 'Job boards' in sidebar 'mainSidebar'"
+  },
+  "sidebar.mainSidebar.category.Verified work history and employer reviews": {
+    "message": "已确认任职经历与雇主评价",
+    "description": "The label for category 'Verified work history and employer reviews' in sidebar 'mainSidebar'"
+  },
+  "sidebar.mainSidebar.category.White-label & licensing": {
+    "message": "白标与许可",
+    "description": "The label for category 'White-label & licensing' in sidebar 'mainSidebar'"
+  },
+  "sidebar.mainSidebar.category.Developers": {
+    "message": "开发者",
+    "description": "The label for category 'Developers' in sidebar 'mainSidebar'"
+  }
+}

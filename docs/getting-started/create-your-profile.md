@@ -51,9 +51,10 @@ clocks behind them.
 ## What is public, and what never is
 
 Your profile page is off by default, and a resume gets a link only when you create one, which you can switch off
-again. With the page on, it can show your countersigned employment (company, title and dates) and your headline,
-summary and skills, marked as your own claim. It never shows unclaimed, declined or expired records, your email
-address, your national ID or any document you uploaded as proof, and no setting changes that.
+again. With the page on, it can show your countersigned employment (company, title and dates), self-reported
+roles marked not confirmed, and the headline, summary and skills you choose to share. The state of a verification
+request — pending, declined or expired — stays private. Your email address, national ID and uploaded proof
+documents never appear there.
 
 The profile is stored in ClearHire’s Postgres database on Supabase. The [privacy summary](/privacy) lists what is
 stored and which providers are involved; the binding policy is in the app at
@@ -80,8 +81,6 @@ No. A company’s talent search finds only people whose public page is on, and t
 See [ClearHire for companies](/features/for-companies) for what a company can search by.
 
 ### What happens to my profile if I delete my account?
-It is deleted with everything else, at once. Export it first: [data export and deletion](/guides/data-export-and-deletion)
-explains the export file and the order deletion runs in. The [ClearHire FAQ](/faq) answers what happens if deletion
-stops partway.
+Your profile is deleted when the account-deletion step completes. Some other records have different rules: forum posts and company reviews remain without a link to your account, and two audit record types are retained. Export your profile first: [data export and deletion](/guides/data-export-and-deletion) explains the file, the deletion order and what remains. The [ClearHire FAQ](/faq) answers what happens if deletion stops partway.
 
 > Built and maintained by [the ClearHire team](/about-the-author) — [aoneahsan.com](https://aoneahsan.com) · [GitHub](https://github.com/aoneahsan).

@@ -25,8 +25,9 @@ as a saved result or a tracked application.
 | Personal brand | Brand statement, Elevator pitch, LinkedIn headline, LinkedIn messages |
 
 The catalogue at [clearhire.aoneahsan.com/tools](https://clearhire.aoneahsan.com/tools) lists every tool, including
-the ones not named here. Everything in it runs in your browser and sends nothing anywhere. The full walkthrough for
-the most-used one is the [ATS resume checker guide](/guides/ats-resume-checker).
+the ones not named here. Many tools do their work in your browser. Saving a result uses your ClearHire account, and
+the four ZTools links open a separate site. The full walkthrough for the most-used ClearHire tool is the
+[ATS resume checker guide](/guides/ats-resume-checker).
 
 ## Four tools open ZTools
 
@@ -86,8 +87,9 @@ No. It is an estimate: pick a role, a city, a level and your years, and the numb
 printed underneath. It is not an offer, a benchmark or measured market data.
 
 ### Do the tools send my data anywhere?
-The catalogue's tools don't. They run in your browser. AI resume review and AI job match are the exception, and both
-are off until you turn them on. For what ClearHire stores and which providers it uses, see the [privacy summary](/privacy).
+Some tools work entirely in your browser. Saved results go to your ClearHire account. AI resume review and AI job match
+send the text you choose to an AI provider, and both are off until you turn them on. For what ClearHire stores and
+which providers it uses, see the [privacy summary](/privacy).
 
 ### Which tool should I use first?
 The [ATS check](/guides/ats-resume-checker). Lining your resume up with the posting is the most useful step before you

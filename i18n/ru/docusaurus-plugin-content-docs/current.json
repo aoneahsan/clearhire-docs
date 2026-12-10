@@ -1,0 +1,12 @@
+{
+  "version.label": {"message": "Следующая версия"},
+  "sidebar.mainSidebar.category.Getting Started": {"message": "Начало работы"},
+  "sidebar.mainSidebar.category.Features": {"message": "Возможности"},
+  "sidebar.mainSidebar.category.Guides": {"message": "Инструкции"},
+  "sidebar.mainSidebar.category.Moving to ClearHire": {"message": "Переход на ClearHire"},
+  "sidebar.mainSidebar.category.CV and resume builders": {"message": "Конструкторы резюме"},
+  "sidebar.mainSidebar.category.Job boards": {"message": "Сайты вакансий"},
+  "sidebar.mainSidebar.category.Verified work history and employer reviews": {"message": "Подтверждённый опыт и отзывы работодателей"},
+  "sidebar.mainSidebar.category.White-label & licensing": {"message": "Лицензирование под своим брендом"},
+  "sidebar.mainSidebar.category.Developers": {"message": "Разработчикам"}
+}

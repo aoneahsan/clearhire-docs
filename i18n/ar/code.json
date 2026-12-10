@@ -1,0 +1,278 @@
+{
+  "theme.common.editThisPage": {
+    "message": "تحرير هذه الصفحة"
+  },
+  "theme.ErrorPageContent.title": {
+    "message": "تعذّر عرض هذه الصفحة."
+  },
+  "theme.BackToTopButton.buttonAriaLabel": {
+    "message": "العودة إلى أعلى الصفحة"
+  },
+  "theme.blog.archive.title": {
+    "message": "الأرشيف"
+  },
+  "theme.blog.archive.description": {
+    "message": "الأرشيف"
+  },
+  "theme.blog.paginator.navAriaLabel": {
+    "message": "التنقل بين صفحات المدونة"
+  },
+  "theme.blog.paginator.newerEntries": {
+    "message": "المنشورات الأحدث"
+  },
+  "theme.blog.paginator.olderEntries": {
+    "message": "المنشورات الأقدم"
+  },
+  "theme.blog.post.paginator.navAriaLabel": {
+    "message": "التنقل بين منشورات المدونة"
+  },
+  "theme.blog.post.paginator.newerPost": {
+    "message": "المنشور الأحدث"
+  },
+  "theme.blog.post.paginator.olderPost": {
+    "message": "المنشور الأقدم"
+  },
+  "theme.tags.tagsPageLink": {
+    "message": "عرض جميع الوسوم"
+  },
+  "theme.colorToggle.ariaLabel.mode.system": {
+    "message": "وضع النظام"
+  },
+  "theme.colorToggle.ariaLabel.mode.light": {
+    "message": "الوضع الفاتح"
+  },
+  "theme.colorToggle.ariaLabel.mode.dark": {
+    "message": "الوضع الداكن"
+  },
+  "theme.colorToggle.ariaLabel": {
+    "message": "التبديل بين الوضع الداكن والفاتح (الوضع الحالي: {mode})"
+  },
+  "theme.docs.breadcrumbs.navAriaLabel": {
+    "message": "مسار التنقل"
+  },
+  "theme.docs.paginator.navAriaLabel": {
+    "message": "التنقل بين صفحات التوثيق"
+  },
+  "theme.docs.paginator.previous": {
+    "message": "السابق"
+  },
+  "theme.docs.paginator.next": {
+    "message": "التالي"
+  },
+  "theme.docs.tagDocListPageTitle.nDocsTagged": {
+    "message": "لا توجد مستندات موسومة|مستند واحد موسوم|مستندان موسومان|{count} مستندات موسومة|{count} مستنداً موسوماً|{count} مستند موسوم"
+  },
+  "theme.docs.tagDocListPageTitle": {
+    "message": "{nDocsTagged} بالوسم «{tagName}»"
+  },
+  "theme.docs.versionBadge.label": {
+    "message": "الإصدار: {versionLabel}"
+  },
+  "theme.docs.versions.unreleasedVersionLabel": {
+    "message": "هذا توثيق غير منشور لإصدار {siteTitle} {versionLabel}."
+  },
+  "theme.docs.versions.unmaintainedVersionLabel": {
+    "message": "هذا توثيق لإصدار {siteTitle} {versionLabel} الذي لم يعد يُحدّث بانتظام."
+  },
+  "theme.docs.versions.latestVersionSuggestionLabel": {
+    "message": "للاطلاع على أحدث توثيق، انتقل إلى {latestVersionLink} ({versionLabel})."
+  },
+  "theme.docs.versions.latestVersionLinkLabel": {
+    "message": "أحدث إصدار"
+  },
+  "theme.common.headingLinkTitle": {
+    "message": "رابط مباشر إلى {heading}"
+  },
+  "theme.lastUpdated.atDate": {
+    "message": " في {date}"
+  },
+  "theme.lastUpdated.byUser": {
+    "message": " بواسطة {user}"
+  },
+  "theme.lastUpdated.lastUpdatedAtBy": {
+    "message": "آخر تحديث{atDate}{byUser}"
+  },
+  "theme.NotFound.title": {
+    "message": "الصفحة غير موجودة"
+  },
+  "theme.navbar.mobileVersionsDropdown.label": {
+    "message": "الإصدارات"
+  },
+  "theme.tags.tagsListLabel": {
+    "message": "الوسوم:"
+  },
+  "theme.admonition.caution": {
+    "message": "تنبيه"
+  },
+  "theme.admonition.danger": {
+    "message": "خطر"
+  },
+  "theme.admonition.info": {
+    "message": "معلومات"
+  },
+  "theme.admonition.note": {
+    "message": "ملاحظة"
+  },
+  "theme.admonition.tip": {
+    "message": "نصيحة"
+  },
+  "theme.admonition.warning": {
+    "message": "تحذير"
+  },
+  "theme.AnnouncementBar.closeButtonAriaLabel": {
+    "message": "إغلاق"
+  },
+  "theme.blog.sidebar.navAriaLabel": {
+    "message": "التنقل بين أحدث منشورات المدونة"
+  },
+  "theme.DocSidebarItem.expandCategoryAriaLabel": {
+    "message": "توسيع فئة «{label}»"
+  },
+  "theme.DocSidebarItem.collapseCategoryAriaLabel": {
+    "message": "طي فئة «{label}»"
+  },
+  "theme.IconExternalLink.ariaLabel": {
+    "message": "(يفتح في تبويب جديد)"
+  },
+  "theme.NavBar.navAriaLabel": {
+    "message": "التنقل الرئيسي"
+  },
+  "theme.NotFound.p1": {
+    "message": "لم نعثر على الصفحة التي تبحث عنها."
+  },
+  "theme.NotFound.p2": {
+    "message": "أبلغ مالك الموقع الذي أحالك إلى الرابط الأصلي بأن الرابط لا يعمل."
+  },
+  "theme.navbar.mobileLanguageDropdown.label": {
+    "message": "اللغات"
+  },
+  "theme.TOCCollapsible.toggleButtonLabel": {
+    "message": "في هذه الصفحة"
+  },
+  "theme.blog.post.readMore": {
+    "message": "متابعة القراءة"
+  },
+  "theme.blog.post.readMoreLabel": {
+    "message": "قراءة المزيد عن {title}"
+  },
+  "theme.blog.post.readingTime.plurals": {
+    "message": "لا تستغرق القراءة دقيقة|دقيقة قراءة واحدة|دقيقتا قراءة|{readingTime} دقائق قراءة|{readingTime} دقيقة قراءة|{readingTime} دقيقة قراءة"
+  },
+  "theme.CodeBlock.wordWrapToggle": {
+    "message": "تبديل التفاف الأسطر"
+  },
+  "theme.CodeBlock.copy": {
+    "message": "نسخ"
+  },
+  "theme.CodeBlock.copied": {
+    "message": "نُسخ"
+  },
+  "theme.CodeBlock.copyButtonAriaLabel": {
+    "message": "نسخ الرمز إلى الحافظة"
+  },
+  "theme.docs.breadcrumbs.home": {
+    "message": "الصفحة الرئيسية"
+  },
+  "theme.docs.sidebar.collapseButtonTitle": {
+    "message": "طي الشريط الجانبي"
+  },
+  "theme.docs.sidebar.collapseButtonAriaLabel": {
+    "message": "طي الشريط الجانبي"
+  },
+  "theme.docs.sidebar.navAriaLabel": {
+    "message": "الشريط الجانبي للتوثيق"
+  },
+  "theme.docs.sidebar.closeSidebarButtonAriaLabel": {
+    "message": "إغلاق شريط التنقل"
+  },
+  "theme.docs.sidebar.toggleSidebarButtonAriaLabel": {
+    "message": "تبديل شريط التنقل"
+  },
+  "theme.navbar.mobileSidebarSecondaryMenu.backButtonLabel": {
+    "message": "العودة إلى القائمة الرئيسية"
+  },
+  "theme.docs.sidebar.expandButtonTitle": {
+    "message": "توسيع الشريط الجانبي"
+  },
+  "theme.docs.sidebar.expandButtonAriaLabel": {
+    "message": "توسيع الشريط الجانبي"
+  },
+  "theme.navbar.mobileDropdown.collapseButton.expandAriaLabel": {
+    "message": "توسيع القائمة المنسدلة"
+  },
+  "theme.navbar.mobileDropdown.collapseButton.collapseAriaLabel": {
+    "message": "طي القائمة المنسدلة"
+  },
+  "theme.SearchBar.noResultsText": {
+    "message": "لا توجد نتائج"
+  },
+  "theme.SearchBar.seeAllOutsideContext": {
+    "message": "عرض جميع النتائج خارج «{context}»"
+  },
+  "theme.SearchBar.searchInContext": {
+    "message": "عرض جميع النتائج ضمن «{context}»"
+  },
+  "theme.SearchBar.seeAll": {
+    "message": "عرض جميع النتائج"
+  },
+  "theme.SearchBar.label": {
+    "message": "بحث"
+  },
+  "theme.SearchPage.existingResultsTitle": {
+    "message": "نتائج البحث عن «{query}»"
+  },
+  "theme.SearchPage.emptyResultsTitle": {
+    "message": "البحث في التوثيق"
+  },
+  "theme.SearchPage.searchContext.everywhere": {
+    "message": "في كل مكان"
+  },
+  "theme.SearchPage.documentsFound.plurals": {
+    "message": "لم يُعثر على مستندات|عُثر على مستند واحد|عُثر على مستندين|عُثر على {count} مستندات|عُثر على {count} مستنداً|عُثر على {count} مستند"
+  },
+  "theme.SearchPage.noResultsText": {
+    "message": "لم يُعثر على مستندات"
+  },
+  "theme.blog.post.plurals": {
+    "message": "لا توجد منشورات|منشور واحد|منشوران|{count} منشورات|{count} منشوراً|{count} منشور"
+  },
+  "theme.blog.tagTitle": {
+    "message": "{nPosts} بالوسم «{tagName}»"
+  },
+  "theme.blog.author.pageTitle": {
+    "message": "{authorName} - {nPosts}"
+  },
+  "theme.blog.authorsList.pageTitle": {
+    "message": "الكتّاب"
+  },
+  "theme.blog.authorsList.viewAll": {
+    "message": "عرض جميع الكتّاب"
+  },
+  "theme.blog.author.noPosts": {
+    "message": "لم يكتب هذا المؤلف أي منشور بعد."
+  },
+  "theme.contentVisibility.unlistedBanner.title": {
+    "message": "صفحة غير مدرجة"
+  },
+  "theme.contentVisibility.unlistedBanner.message": {
+    "message": "هذه الصفحة غير مدرجة. لن تفهرسها محركات البحث، ولا يصل إليها إلا من يملك رابطها المباشر."
+  },
+  "theme.contentVisibility.draftBanner.title": {
+    "message": "صفحة مسودة"
+  },
+  "theme.contentVisibility.draftBanner.message": {
+    "message": "هذه الصفحة مسودة. تظهر في بيئة التطوير فقط ولا تدخل في نسخة الإنتاج."
+  },
+  "theme.docs.DocCard.categoryDescription.plurals": {
+    "message": "لا توجد عناصر|عنصر واحد|عنصران|{count} عناصر|{count} عنصراً|{count} عنصر"
+  },
+  "theme.ErrorPageContent.tryAgain": {
+    "message": "إعادة المحاولة"
+  },
+  "theme.common.skipToMainContent": {
+    "message": "الانتقال إلى المحتوى الرئيسي"
+  },
+  "theme.tags.tagsPageTitle": {
+    "message": "الوسوم"
+  }
+}

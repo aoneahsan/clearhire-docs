@@ -18,13 +18,13 @@ Verification is per role. Confirming one job countersigns that one entry; every 
 
 ## The five states
 
-| State | What it means | On your public profile |
+| State | What it means | What the public page can show |
 | --- | --- | --- |
-| Not claimed | On your profile because you typed it there. Nobody has been asked about it. | No |
-| Awaiting an answer | Sent, and inside its deadline. The record says who is being waited on. | No |
-| Countersigned | Confirmed against the company’s own records, by a named person, on a date. | Yes, when your public page is on |
-| Declined | Someone answered and said no. The reason is recorded and shown to you. | No |
-| Expired | The deadline passed with no answer: unconfirmed, never declined. | No |
+| Not claimed | On your profile because you typed it there. Nobody has been asked about it. | Your role may appear as not confirmed; the request state is private. |
+| Awaiting an answer | Sent, and inside its deadline. The record says who is being waited on. | Your role may appear as not confirmed; the pending request is private. |
+| Countersigned | Confirmed against the company’s own records, by a named person, on a date. | The company confirmation appears when your public page is on. |
+| Declined | Someone answered and said no. The reason is recorded and shown to you. | Your role may appear as not confirmed; the decision and reason are private. |
+| Expired | The deadline passed with no answer: unconfirmed, never declined. | Your role may appear as not confirmed; the expiry is private. |
 
 A company that finds the dates or the title wrong can send a correction instead of a flat no. That declines this
 version and returns the values it holds, so you can re-send a claim that matches.
@@ -86,9 +86,9 @@ Someone with access to the company’s employment records: whoever handles the r
 on the company’s own domain. A company answering an invitation needs no ClearHire account.
 
 ### What happens if my employer never responds?
-After seven days the record becomes Expired, which is unconfirmed rather than declined, and nothing about it is shown
-to anyone. Send it again, or try a named person instead; two lapsed attempts usually mean the address, not the
-answer.
+After seven days the request becomes Expired, which is unconfirmed rather than declined. The request status stays
+private; a role you added to your profile may still appear publicly as not confirmed. Send the request again, or try
+a named person instead; two lapsed attempts usually mean the address, not the answer.
 
 ### Can I verify a role at a company that no longer exists?
 If the company no longer exists, the role stays unconfirmed. That is a limit of the product rather than a mark

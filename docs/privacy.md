@@ -81,7 +81,7 @@ The analytics providers listed above run for everyone, whatever promotions you s
 - **Export** your account at `/settings/export`, as one JSON file or a readable folder of CSV files. Building it
   deletes nothing, and it works on every plan.
 - **Delete** your account in three steps, in order, the moment you confirm: your uploaded files, then the account and
-  everything in it, then signing you out. Nothing can be recovered afterwards.
+  data due for deletion, then signing you out. The deleted account cannot be restored; the retention rules in the linked in-app privacy policy still apply.
 - **Stop being findable** without deleting anything by turning off your public profile and your published resume links.
 
 What the export holds and leaves out, and the deletion steps in full, are in

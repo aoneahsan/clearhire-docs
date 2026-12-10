@@ -55,10 +55,11 @@ you can make it; no admin screen offers it. What the file covers is listed in
 [data export and deletion](/guides/data-export-and-deletion).
 
 ### What happens if account deletion stops partway?
-Nothing is left half-deleted. Deletion runs in three steps, in this order: your uploaded files, then the account and
-everything in it, then signing you out on this device. The account is not touched until every file is gone, and the
-database step either completes or does nothing. If a step fails, the data deletion page names it, offers **Retry the
-deletion**, and gives an address to email so it can be finished by hand.
+Deletion runs in three steps, in this order: your uploaded files, then the account and
+data due for deletion, then signing you out on this device. If a file step fails, some files may already be gone,
+but your account remains so you can retry. The database step either completes or does nothing. If a step fails,
+the data deletion page names it, offers **Retry the deletion**, and gives an address to email so it can be
+finished by hand.
 
 ## Other apps
 
@@ -80,8 +81,9 @@ you confirm it inside ClearHire, and can never answer a verification request.
 ## The app itself
 
 ### Does ClearHire have streaks?
-No. Points come from finishing a challenge, never from opening the app, and they are never removed. There is no
-streak to break, nothing decays, and a level is never taken away. The rest is on the
+No. Points come from finishing a challenge, never from opening the app. There is no
+streak to break, and points do not decay with time. A dated admin correction can reduce points and change your level;
+the correction appears in your ledger. The rest is on the
 [challenges, badges and levels](/features/gamification) page.
 
 ### Why does ClearHire look like an app on my phone?

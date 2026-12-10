@@ -10,7 +10,7 @@ sidebar_label: Data Export & Deletion
 
 To leave ClearHire with your data, export first and delete second. The export is built in your browser at
 `/settings/export`, as one JSON file or a readable folder of CSV files, and it deletes nothing. Deletion takes effect
-immediately and runs in three steps: your uploaded files, then the account and everything in it, then signing you out.
+immediately and runs in three steps: your uploaded files, then your account and the data due for deletion, then signing you out.
 Nothing can be recovered afterwards. If you only want to stop being findable, turning off your public profile and your
 published resume links does that, and can be undone.
 
@@ -25,7 +25,7 @@ published resume links does that, and can be undone.
 3. Press **Prepare my file**. It is built in your browser and saved to your downloads. No copy is uploaded, so there is
    no link to expire.
 
-The export does not count against your monthly export allowance. Only you can make it: nobody at ClearHire can
+The data export does not use your resume-export allowance. Only you can make it: nobody at ClearHire can
 generate it on your behalf, no admin screen offers it, and whoever pays for your seat in a Team workspace cannot export
 you.
 
@@ -44,11 +44,11 @@ from those screens before you delete.
 ## Keep what the export cannot carry
 
 - **Your resumes as files.** Export each one you want as a PDF or DOCX; see
-  [export your resume as PDF or DOCX](/guides/export-resume-pdf-docx). Those exports count against your monthly
-  allowance; the data export does not.
+  [export your resume as PDF or DOCX](/guides/export-resume-pdf-docx). Free currently permits unlimited resume
+  exports; the data export is separate from resume-export usage.
 - **Your countersigned records.** Note them down. Their public identifiers stop resolving once the records are gone.
-- **Forum posts you want gone.** Delete those first. After deletion they stay up as “Deleted user”, and nothing links
-  them back to you, so nobody can tell any more which ones were yours.
+- **Forum posts or company reviews you want gone.** Delete them first. After account deletion their text stays
+  without a link to your account, so nobody can tell which ones were yours.
 
 ## Delete your account
 
@@ -60,12 +60,12 @@ There are two ways in, and both run the same deletion:
 
 Deletion then runs in three steps, in this order. The data deletion page shows each one while it runs:
 
-1. **Uploaded files.** If this step fails, nothing has been deleted.
-2. **The account and everything in it.** This step either completes or does nothing. If it fails, your uploaded files
+1. **Uploaded files.** If this step fails, some files may already be gone, but your account remains so you can retry.
+2. **The account and data due for deletion.** This step either completes or does nothing. If it fails, your uploaded files
    are gone and everything else is untouched.
 3. **Signed out on this device.**
 
-If a step fails, the account still exists and you are still signed in. On the data deletion page, **Retry the
+If either deletion step fails, the account still exists and you are still signed in. On the data deletion page, **Retry the
 deletion** runs it again, and if it fails a second time the page gives an address to email, and the deletion is
 completed by hand. Lost access to your
 Google account? The deletion page has **Email a deletion request** under *If you cannot sign in*; expect to be asked
@@ -74,7 +74,9 @@ something only the account holder would know.
 ## What deletion keeps
 
 - **Forum posts and comments** stay, with the author shown as “Deleted user”. Removing them would strand every reply.
-- **Two record types survive your account:** identity-verification disputes, kept as a fraud-prevention record for up
+- **Company reviews** stay without a link to your account. Deleting an account cannot erase an employer’s review
+  history; remove a specific review before deleting the account if you want its text gone.
+- **Two audit record types survive your account:** identity-verification disputes, kept as a fraud-prevention record for up
   to 2 years, and abuse and message reports, kept as a moderation record. Neither contains your profile.
 - **A company’s own record.** A company that countersigned one of your roles keeps its own record of what it
   confirmed, in its own systems. ClearHire cannot reach into a former employer’s files.
@@ -102,7 +104,7 @@ them back on. Deletion cannot be undone.
 No. Taking a copy deletes nothing, no link stops working, and no company loses the confirmation it gave you.
 
 ### What happens if deletion stops partway?
-The data deletion page names the step that failed, and the account still exists. The order above means nothing is left
-half-deleted; the [ClearHire FAQ](/faq) has the short version.
+The data deletion page names the step that failed. Some files may already be gone, but the account remains if a
+deletion step fails, and the database step is all or nothing. The [ClearHire FAQ](/faq) has the short version.
 
 > Built and maintained by [the ClearHire team](/about-the-author) — [aoneahsan.com](https://aoneahsan.com) · [GitHub](https://github.com/aoneahsan).
