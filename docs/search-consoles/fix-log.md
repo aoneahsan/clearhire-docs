@@ -5,14 +5,14 @@ excluded from the published site (`docusaurus.config.ts:202`).
 
 ## Comparison guides: rival sources read again · 2026-12-20
 
-Status: pending deploy. `tsc --noEmit` clean. No contract covers the guides' price tables.
+Status: live 2026-12-20. `tsc --noEmit` clean. No contract covers the guides' price tables.
 
 | Guide | What was wrong | Root fix | Live proof |
 |---|---|---|---|
-| `/compare/kickresume` | The text and three table notes quoted a 57% offer that has ended | The billed amounts instead ($96 a year, $54 a quarter), in en, es, fr, hi and zh-Hans | pending deploy |
-| `/compare/we-work-remotely` | The bulk note said the $134.55 offer ran until 4 December | What the page showed on 20 December, in en, es, fr, hi, zh-Hans and ru | pending deploy |
-| Plan rows with no price | "No public price" beside a note opening "Quote only" | The opening words are gone in every locale that has the guide | pending deploy |
-| 36 of 39 guides | "Facts checked 1 December 2026" | 20 December 2026 in the description, the text and `last_update`, in every locale that has the guide | pending deploy |
+| `/compare/kickresume` | The text and three table notes quoted a 57% offer that has ended | The billed amounts instead ($96 a year, $54 a quarter), in en, es, fr, hi and zh-Hans | live 2026-12-20 |
+| `/compare/we-work-remotely` | The bulk note said the $134.55 offer ran until 4 December | What the page showed on 20 December, in en, es, fr, hi, zh-Hans and ru | live 2026-12-20 |
+| Plan rows with no price | "No public price" beside a note opening "Quote only" | The opening words are gone in every locale that has the guide | live 2026-12-20 |
+| 36 of 39 guides | "Facts checked 1 December 2026" | 20 December 2026 in the description, the text and `last_update`, in every locale that has the guide | live 2026-12-20 |
 | ZipRecruiter and both Glassdoor guides | Their pages refused every reader | Unchanged; they keep 1 December 2026 | none |
 
 ## clearhire-docs#1 and the docs-home plan: a home of its own, every page linked, rebuilt band · 2026-12-20 · commit `8c3b89e` (gh-pages `c6392ca3`)
@@ -116,7 +116,7 @@ Published 2026-11-27; IndexNow 200. Live: `/faq` → 301 `/faq/`; `/faq/` canoni
 
 | Box | SA | What was wrong (evidence) | Root fix (file:line) | Contract test | Live proof (command → result) |
 |---|---|---|---|---|---|
-| Owner law · one slash form | SA-P26 | `trailingSlash: false` wrote `page.html`; GitHub Pages 404s `/page/` | `docusaurus.config.ts:144` (`trailingSlash: true`); sitemap listing dates in the slashed form `:252`, `:262`; `static/llms.txt` links slashed | `src/seo/buildContract.test.ts` "slashed form, each one a built page", "no page.html", "llms.txt" | pending deploy: `curl -sI https://clearhire-docs.aoneahsan.com/faq` → 301 to `/faq/`; `/faq/` → 200 |
+| Owner law · one slash form | SA-P26 | `trailingSlash: false` wrote `page.html`; GitHub Pages 404s `/page/` | `docusaurus.config.ts:144` (`trailingSlash: true`); sitemap listing dates in the slashed form `:252`, `:262`; `static/llms.txt` links slashed | `src/seo/buildContract.test.ts` "slashed form, each one a built page", "no page.html", "llms.txt" | live 2026-12-20: `curl -sI https://clearhire-docs.aoneahsan.com/faq` → 301 to `/faq/`; `/faq/` → 200 |
 | 1 · home not indexed | SA-P32 | home copy is generic feature cards | `src/pages/index.tsx`: an answer under "What is ClearHire?", six cards each linking the page that explains it, a description and tagline (`docusaurus.config.ts:56`) only this site can carry; the false "streaks" claim gone from the home, the changelog, analytics and `llms.txt` (2026-12-03, OD-307 terms). Links in already exist: app footer "Docs" (do-follow), docs home → app, Google Play, aoneahsan.com | one self-canonical, no noindex | live 2026-12-03 (gh-pages `beac8db`): `curl -s https://clearhire-docs.aoneahsan.com/ \| grep -o 'What is ClearHire?'` → match |
 | 2 · 34 compare pages | SA-P32 | each page already carries the rival's dated prices, a migration path, what you give up and nofollow source links | no change (owner law: stay indexed and submitted) | canonical + no noindex on all | — |
 | 3 · 3 white-label pages | SA-P32 | audit asked for noindex | overruled (below) | no noindex | — |
