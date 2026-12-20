@@ -1,11 +1,11 @@
 ---
 id: teal
 title: "Pasar de Teal a ClearHire: pasos y datos fechados"
-description: "Si deja Teal por ClearHire, traslade con cuidado el registro de candidaturas: copie las activas, elija un currículum principal y solicite la confirmación de sus empleos. Datos comprobados el 1 de diciembre de 2026."
+description: "Si deja Teal por ClearHire, traslade con cuidado el registro de candidaturas: copie las activas, elija un currículum principal y solicite la confirmación de sus empleos. Datos comprobados el 20 de diciembre de 2026."
 slug: /compare/teal
 sidebar_label: "Teal"
 last_update:
-  date: 2026-12-01
+  date: 2026-12-20
   author: ClearHire team
 ---
 
@@ -27,7 +27,7 @@ Quien usa Teal a diario suele depender del registro. Si su rutina consiste en co
 
 ## Qué dicen las páginas de Teal
 
-Las consultamos el 1 de diciembre de 2026. La página de precios habla del registro y los currículums ilimitados. No indica descargas en PDF o Word, exportaciones de datos, cartas, si los archivos gratuitos llevan su marca ni confirmación de empleos. Puede comprobarlo en <a href="https://www.tealhq.com" target="_blank" rel="noopener noreferrer nofollow">el sitio de Teal</a>.
+Las consultamos el 20 de diciembre de 2026. La página de precios habla del registro y los currículums ilimitados. No indica descargas en PDF o Word, exportaciones de datos, cartas, si los archivos gratuitos llevan su marca ni confirmación de empleos. Puede comprobarlo en <a href="https://www.tealhq.com" target="_blank" rel="noopener noreferrer nofollow">el sitio de Teal</a>.
 
 | Característica | Teal | ClearHire | Página de Teal |
 | --- | --- | --- | --- |

@@ -1,11 +1,11 @@
 ---
 id: dice
 title: "Passer de Dice à ClearHire : étapes et faits datés"
-description: "Utiliser ClearHire à côté de Dice : les équipes tech peuvent publier ici sans emplacement mensuel et consulter les postes confirmés par d’anciens employeurs. Faits vérifiés le 1er décembre 2026."
+description: "Utiliser ClearHire à côté de Dice : les équipes tech peuvent publier ici sans emplacement mensuel et consulter les postes confirmés par d’anciens employeurs. Faits vérifiés le 20 décembre 2026."
 slug: /compare/dice
 sidebar_label: "Dice"
 last_update:
-  date: 2026-12-01
+  date: 2026-12-20
   author: L’équipe ClearHire
 ---
 
@@ -31,7 +31,7 @@ ClearHire s’adresse à une équipe qui publie de temps à autre et souhaite vo
 
 ## Ce qu’indiquent les pages de Dice
 
-Page des tarifs de recrutement consultée le 1er décembre 2026. Elle ne mentionnait ni filtre d’employeurs vérifiés ni confirmation de poste. Vous pouvez vérifier sur <a href="https://www.dice.com/hiring" target="_blank" rel="noopener noreferrer nofollow">le site de Dice</a>.
+Page des tarifs de recrutement consultée le 20 décembre 2026. Elle ne mentionnait ni filtre d’employeurs vérifiés ni confirmation de poste. Vous pouvez vérifier sur <a href="https://www.dice.com/hiring" target="_blank" rel="noopener noreferrer nofollow">le site de Dice</a>.
 
 | Critère | Dice | ClearHire | Page de Dice |
 | --- | --- | --- | --- |

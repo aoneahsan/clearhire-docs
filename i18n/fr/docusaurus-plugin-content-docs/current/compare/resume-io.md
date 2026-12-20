@@ -1,11 +1,11 @@
 ---
 id: resume-io
 title: "Passer de resume.io à ClearHire : étapes et faits datés"
-description: "Pour quitter resume.io : enregistrez le TXT ou le PDF de l’essai, surveillez le renouvellement toutes les quatre semaines, reprenez vos postes puis faites-les confirmer. Faits vérifiés le 1er décembre 2026."
+description: "Pour quitter resume.io : enregistrez le TXT ou le PDF de l’essai, surveillez le renouvellement toutes les quatre semaines, reprenez vos postes puis faites-les confirmer. Faits vérifiés le 20 décembre 2026."
 slug: /compare/resume-io
 sidebar_label: "resume.io"
 last_update:
-  date: 2026-12-01
+  date: 2026-12-20
   author: L’équipe ClearHire
 ---
 
@@ -26,7 +26,7 @@ Si payer le PDF vous convient et que la rapidité prime, resume.io est conçu po
 
 ## Ce qu’indiquent les pages de resume.io
 
-Consultées le 1er décembre 2026. La page des tarifs ne précisait ni la disponibilité d’un fichier Word ou d’un export de données, ni la présence du nom resume.io sur un téléchargement gratuit, ni la confirmation des postes. Vérifiez sur <a href="https://resume.io" target="_blank" rel="noopener noreferrer nofollow">le site de resume.io</a>.
+Consultées le 20 décembre 2026. La page des tarifs ne précisait ni la disponibilité d’un fichier Word ou d’un export de données, ni la présence du nom resume.io sur un téléchargement gratuit, ni la confirmation des postes. Vérifiez sur <a href="https://resume.io" target="_blank" rel="noopener noreferrer nofollow">le site de resume.io</a>.
 
 | Critère | resume.io | ClearHire | Page de resume.io |
 | --- | --- | --- | --- |

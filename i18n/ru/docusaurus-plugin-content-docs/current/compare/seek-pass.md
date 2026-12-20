@@ -1,11 +1,11 @@
 ---
 id: seek-pass
 title: "Переход с SEEK Pass Career History на ClearHire: шаги и проверенные факты"
-description: "Отметка SEEK Pass Career History не переносится. Повторно запросите ответ компании в ClearHire, в том числе по прежним должностям, и подтверждение войдёт в ваше резюме. Факты проверены 1 декабря 2026 года."
+description: "Отметка SEEK Pass Career History не переносится. Повторно запросите ответ компании в ClearHire, в том числе по прежним должностям, и подтверждение войдёт в ваше резюме. Факты проверены 20 декабря 2026 года."
 slug: /compare/seek-pass
 sidebar_label: "SEEK Pass, Career History"
 last_update:
-  date: 2026-12-01
+  date: 2026-12-20
   author: ClearHire team
 ---
 
@@ -27,7 +27,7 @@ ClearHire просит представителя компании ответи�
 
 ## Что написано на сайте SEEK Pass
 
-Страница прочитана 1 декабря 2026 года. На ней не сказано, охватываются ли прежние должности, и не упоминались общедоступные отзывы о компаниях. Проверьте любую строку на <a href="https://seekpass.co/credentials/career-history" target="_blank" rel="noopener noreferrer nofollow">сайте SEEK Pass Career History</a>.
+Страница прочитана 20 декабря 2026 года. На ней не сказано, охватываются ли прежние должности, и не упоминались общедоступные отзывы о компаниях. Проверьте любую строку на <a href="https://seekpass.co/credentials/career-history" target="_blank" rel="noopener noreferrer nofollow">сайте SEEK Pass Career History</a>.
 
 | Возможность | SEEK Pass, Career History | ClearHire | Страница SEEK Pass Career History |
 | --- | --- | --- | --- |

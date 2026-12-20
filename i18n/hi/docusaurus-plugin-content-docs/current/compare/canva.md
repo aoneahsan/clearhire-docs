@@ -1,11 +1,11 @@
 ---
 id: canva
 title: "Canva से ClearHire पर आना: चरण और दिनांक सहित तथ्य"
-description: "Canva के रिज़्यूमे से ClearHire पर आना: डिज़ाइन के टेक्स्ट बॉक्स से शब्द निकालें, एक बार रिकॉर्ड में दर्ज करें और बाकी डिज़ाइन के लिए Canva रखें। तथ्य 1 दिसंबर 2026 को जाँचे गए।"
+description: "Canva के रिज़्यूमे से ClearHire पर आना: डिज़ाइन के टेक्स्ट बॉक्स से शब्द निकालें, एक बार रिकॉर्ड में दर्ज करें और बाकी डिज़ाइन के लिए Canva रखें। तथ्य 20 दिसंबर 2026 को जाँचे गए।"
 slug: /compare/canva
 sidebar_label: "Canva"
 last_update:
-  date: 2026-12-01
+  date: 2026-12-20
   author: ClearHire team
 ---
 
@@ -27,7 +27,7 @@ ClearHire डिज़ाइन कैनवस नहीं है। आप �
 
 ## Canva के पृष्ठों पर क्या लिखा है
 
-मूल्य पृष्ठ 1 दिसंबर 2026 को पढ़ा गया। उस पर Word या डेटा निर्यात, मुफ़्त डाउनलोड पर Canva का नाम, कवर लेटर, आवेदन ट्रैकर या पद की पुष्टि का ज़िक्र नहीं था। हमारी बात जाँचने के लिए <a href="https://www.canva.com" target="_blank" rel="noopener noreferrer nofollow">Canva की साइट</a> खोलें।
+मूल्य पृष्ठ 20 दिसंबर 2026 को पढ़ा गया। उस पर Word या डेटा निर्यात, मुफ़्त डाउनलोड पर Canva का नाम, कवर लेटर, आवेदन ट्रैकर या पद की पुष्टि का ज़िक्र नहीं था। हमारी बात जाँचने के लिए <a href="https://www.canva.com" target="_blank" rel="noopener noreferrer nofollow">Canva की साइट</a> खोलें।
 
 | क्या | Canva | ClearHire | Canva का पृष्ठ |
 | --- | --- | --- | --- |

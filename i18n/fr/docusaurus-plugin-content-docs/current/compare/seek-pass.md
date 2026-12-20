@@ -1,11 +1,11 @@
 ---
 id: seek-pass
 title: "Passer de SEEK Pass Career History à ClearHire : étapes et faits datés"
-description: "La validation Career History de SEEK Pass ne se transfère pas. Demandez une nouvelle confirmation sur ClearHire, même pour les postes quittés, puis présentez la réponse avec votre CV. Faits vérifiés le 1er décembre 2026."
+description: "La validation Career History de SEEK Pass ne se transfère pas. Demandez une nouvelle confirmation sur ClearHire, même pour les postes quittés, puis présentez la réponse avec votre CV. Faits vérifiés le 20 décembre 2026."
 slug: /compare/seek-pass
 sidebar_label: "SEEK Pass, Career History"
 last_update:
-  date: 2026-12-01
+  date: 2026-12-20
   author: L’équipe ClearHire
 ---
 
@@ -27,7 +27,7 @@ Votre justificatif SEEK Pass appartient à SEEK. Il ne se transfère pas.
 
 ## Ce qu’indique la page de SEEK Pass
 
-Consultée le 1er décembre 2026. Elle ne précisait pas si les anciens postes sont couverts et ne mentionnait pas d’avis publics sur les entreprises. Vérifiez sur <a href="https://seekpass.co/credentials/career-history" target="_blank" rel="noopener noreferrer nofollow">le site de SEEK Pass Career History</a>.
+Consultée le 20 décembre 2026. Elle ne précisait pas si les anciens postes sont couverts et ne mentionnait pas d’avis publics sur les entreprises. Vérifiez sur <a href="https://seekpass.co/credentials/career-history" target="_blank" rel="noopener noreferrer nofollow">le site de SEEK Pass Career History</a>.
 
 | Critère | SEEK Pass, Career History | ClearHire | Page de SEEK Pass |
 | --- | --- | --- | --- |

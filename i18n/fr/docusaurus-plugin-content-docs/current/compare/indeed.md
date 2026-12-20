@@ -1,11 +1,11 @@
 ---
 id: indeed
 title: "Passer de Indeed à ClearHire : étapes et faits datés"
-description: "Utiliser ClearHire à côté de Indeed : les employeurs y republient leur offre, les candidats rassemblent leurs candidatures dans un tableau et filtrent les entreprises qui répondent aux demandes de confirmation. Faits vérifiés le 1er décembre 2026."
+description: "Utiliser ClearHire à côté de Indeed : les employeurs y republient leur offre, les candidats rassemblent leurs candidatures dans un tableau et filtrent les entreprises qui répondent aux demandes de confirmation. Faits vérifiés le 20 décembre 2026."
 slug: /compare/indeed
 sidebar_label: "Indeed"
 last_update:
-  date: 2026-12-01
+  date: 2026-12-20
   author: L’équipe ClearHire
 ---
 
@@ -31,7 +31,7 @@ L’apport de ClearHire est plus précis : un filtre d’offres affichant seulem
 
 ## Ce qu’indiquent les pages de Indeed
 
-FAQ employeur consultée le 1er décembre 2026, car la page des tarifs de recrutement bloque la lecture automatisée. Elle ne mentionnait ni filtre d’employeurs vérifiés, ni confirmation de poste, ni avis sur les entreprises ; ces lignes sont donc absentes. Vérifiez sur <a href="https://www.indeed.com" target="_blank" rel="noopener noreferrer nofollow">le site de Indeed</a>.
+FAQ employeur consultée le 20 décembre 2026, car la page des tarifs de recrutement bloque la lecture automatisée. Elle ne mentionnait ni filtre d’employeurs vérifiés, ni confirmation de poste, ni avis sur les entreprises ; ces lignes sont donc absentes. Vérifiez sur <a href="https://www.indeed.com" target="_blank" rel="noopener noreferrer nofollow">le site de Indeed</a>.
 
 | Critère | Indeed | ClearHire | Page de Indeed |
 | --- | --- | --- | --- |
@@ -40,7 +40,7 @@ FAQ employeur consultée le 1er décembre 2026, car la page des tarifs de recrut
 | Formule Indeed | Prix | Précision | Page |
 | --- | --- | --- | --- |
 | Offre gratuite | 0 $ par annonce | Jusqu’à trois offres gratuites par mois civil, chacune visible au plus 30 jours (publication directe sur Indeed aux États-Unis, au Canada, en Grande-Bretagne, en Allemagne et aux Pays-Bas) | <a href="https://www.indeed.com/hire/resources/howtohub/faq" target="_blank" rel="noopener noreferrer nofollow">indeed.com/hire/…/faq</a> |
-| Offre sponsorisée | Aucun prix public | Sur devis uniquement : annonce payante ; Indeed recommande un budget selon l’intitulé et le lieu, et indique un coût par clic | <a href="https://www.indeed.com/hire/resources/howtohub/faq" target="_blank" rel="noopener noreferrer nofollow">indeed.com/hire/…/faq</a> |
+| Offre sponsorisée | Aucun prix public | Annonce payante ; Indeed recommande un budget selon l’intitulé et le lieu, et indique un coût par clic | <a href="https://www.indeed.com/hire/resources/howtohub/faq" target="_blank" rel="noopener noreferrer nofollow">indeed.com/hire/…/faq</a> |
 
 Nos formules figurent dans [Formules payantes](/features/paid-plans), et [ClearHire face à Indeed](https://clearhire.aoneahsan.com/compare/indeed) présente la comparaison détaillée.
 

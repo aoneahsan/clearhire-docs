@@ -1,11 +1,11 @@
 ---
 id: himalayas
 title: "Himalayas से ClearHire पर आना: चरण और दिनांक सहित तथ्य"
-description: "Himalayas के साथ ClearHire का उपयोग: रिमोट कंपनियाँ यहाँ भी पोस्ट कर सकती हैं और उम्मीदवार रोज़गार की पुष्टि करने वाली कंपनियाँ फ़िल्टर कर सकते हैं। तथ्य 1 दिसंबर 2026 को जाँचे गए।"
+description: "Himalayas के साथ ClearHire का उपयोग: रिमोट कंपनियाँ यहाँ भी पोस्ट कर सकती हैं और उम्मीदवार रोज़गार की पुष्टि करने वाली कंपनियाँ फ़िल्टर कर सकते हैं। तथ्य 20 दिसंबर 2026 को जाँचे गए।"
 slug: /compare/himalayas
 sidebar_label: "Himalayas"
 last_update:
-  date: 2026-12-01
+  date: 2026-12-20
   author: ClearHire team
 ---
 
@@ -30,7 +30,7 @@ Himalayas रिमोट नौकरियों का बोर्ड है
 
 ## Himalayas के पृष्ठों पर क्या लिखा है
 
-मूल्य पृष्ठ 1 दिसंबर 2026 को पढ़ा गया। उस पर सत्यापित कंपनी फ़िल्टर या पद की पुष्टि का ज़िक्र नहीं था। <a href="https://himalayas.app" target="_blank" rel="noopener noreferrer nofollow">Himalayas की साइट</a> से हमारी तुलना जाँचें।
+मूल्य पृष्ठ 20 दिसंबर 2026 को पढ़ा गया। उस पर सत्यापित कंपनी फ़िल्टर या पद की पुष्टि का ज़िक्र नहीं था। <a href="https://himalayas.app" target="_blank" rel="noopener noreferrer nofollow">Himalayas की साइट</a> से हमारी तुलना जाँचें।
 
 | क्या | Himalayas | ClearHire | Himalayas का पृष्ठ |
 | --- | --- | --- | --- |

@@ -1,11 +1,11 @@
 ---
 id: checkr
 title: "Checkr et ClearHire : différences et premiers pas"
-description: "Checkr effectue des contrôles d’antécédents pour les employeurs après une offre ; ClearHire conserve les postes confirmés pour la personne avant celle-ci. Aucun transfert possible. Faits vérifiés le 1er décembre 2026."
+description: "Checkr effectue des contrôles d’antécédents pour les employeurs après une offre ; ClearHire conserve les postes confirmés pour la personne avant celle-ci. Aucun transfert possible. Faits vérifiés le 20 décembre 2026."
 slug: /compare/checkr
 sidebar_label: "Checkr"
 last_update:
-  date: 2026-12-01
+  date: 2026-12-20
   author: L’équipe ClearHire
 ---
 
@@ -24,7 +24,7 @@ L’employeur commande le rapport Checkr ; le candidat n’en est pas propriéta
 
 ## Ce qu’indique la page de Checkr
 
-Page de tarifs consultée le 1er décembre 2026. Elle ne mentionnait pas d’avis publics sur les entreprises. Vérifiez la comparaison sur <a href="https://checkr.com" target="_blank" rel="noopener noreferrer nofollow">le site de Checkr</a>.
+Page de tarifs consultée le 20 décembre 2026. Elle ne mentionnait pas d’avis publics sur les entreprises. Vérifiez la comparaison sur <a href="https://checkr.com" target="_blank" rel="noopener noreferrer nofollow">le site de Checkr</a>.
 
 | Critère | Checkr | ClearHire | Page de Checkr |
 | --- | --- | --- | --- |

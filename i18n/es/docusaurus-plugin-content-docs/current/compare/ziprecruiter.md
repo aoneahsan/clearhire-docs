@@ -29,9 +29,9 @@ ClearHire publica los precios de Pro y Team. Solicita el plan en la aplicación 
 
 | Plan de ZipRecruiter | Precio | Nota | Página |
 | --- | --- | --- | --- |
-| Standard | Precio no publicado | Solo presupuesto: se ofrece como «Try for Free»; la página de planes no muestra importes | <a href="https://www.ziprecruiter.com/pricing" target="_blank" rel="noopener noreferrer nofollow">ziprecruiter.com/pricing</a> |
-| Premium | Precio no publicado | Solo presupuesto: la página de planes no muestra importes | <a href="https://www.ziprecruiter.com/pricing" target="_blank" rel="noopener noreferrer nofollow">ziprecruiter.com/pricing</a> |
-| Pro | Precio no publicado | Solo presupuesto: hay que escribir o llamar para empezar; la página de planes no muestra importes | <a href="https://www.ziprecruiter.com/pricing" target="_blank" rel="noopener noreferrer nofollow">ziprecruiter.com/pricing</a> |
+| Standard | Precio no publicado | Se ofrece como «Try for Free»; la página de planes no muestra importes | <a href="https://www.ziprecruiter.com/pricing" target="_blank" rel="noopener noreferrer nofollow">ziprecruiter.com/pricing</a> |
+| Premium | Precio no publicado | — | <a href="https://www.ziprecruiter.com/pricing" target="_blank" rel="noopener noreferrer nofollow">ziprecruiter.com/pricing</a> |
+| Pro | Precio no publicado | Hay que escribir o llamar para empezar; la página de planes no muestra importes | <a href="https://www.ziprecruiter.com/pricing" target="_blank" rel="noopener noreferrer nofollow">ziprecruiter.com/pricing</a> |
 
 Precios publicados y pasos para solicitar un plan: [Planes de pago](/features/paid-plans). Comparación directa: [ClearHire frente a ZipRecruiter](https://clearhire.aoneahsan.com/compare/ziprecruiter).
 

@@ -29,9 +29,9 @@ ClearHire अपनी Pro और Team योजनाओं की कीमत
 
 | ZipRecruiter योजना | कीमत | टिप्पणी | पेज |
 | --- | --- | --- | --- |
-| Standard | सार्वजनिक कीमत नहीं | केवल प्रस्ताव पर: “Try for Free” के रूप में उपलब्ध; योजना पेज पर राशि नहीं | <a href="https://www.ziprecruiter.com/pricing" target="_blank" rel="noopener noreferrer nofollow">ziprecruiter.com/pricing</a> |
-| Premium | सार्वजनिक कीमत नहीं | केवल प्रस्ताव पर: योजना पेज पर राशि नहीं | <a href="https://www.ziprecruiter.com/pricing" target="_blank" rel="noopener noreferrer nofollow">ziprecruiter.com/pricing</a> |
-| Pro | सार्वजनिक कीमत नहीं | केवल प्रस्ताव पर: शुरू करने के लिए ईमेल या कॉल; योजना पेज पर राशि नहीं | <a href="https://www.ziprecruiter.com/pricing" target="_blank" rel="noopener noreferrer nofollow">ziprecruiter.com/pricing</a> |
+| Standard | सार्वजनिक कीमत नहीं | “Try for Free” के रूप में उपलब्ध; योजना पेज पर राशि नहीं | <a href="https://www.ziprecruiter.com/pricing" target="_blank" rel="noopener noreferrer nofollow">ziprecruiter.com/pricing</a> |
+| Premium | सार्वजनिक कीमत नहीं | — | <a href="https://www.ziprecruiter.com/pricing" target="_blank" rel="noopener noreferrer nofollow">ziprecruiter.com/pricing</a> |
+| Pro | सार्वजनिक कीमत नहीं | शुरू करने के लिए ईमेल या कॉल; योजना पेज पर राशि नहीं | <a href="https://www.ziprecruiter.com/pricing" target="_blank" rel="noopener noreferrer nofollow">ziprecruiter.com/pricing</a> |
 
 हमारी प्रकाशित कीमतें और अनुरोध के कदम: [सशुल्क योजनाएँ](/features/paid-plans)। तुलना: [ClearHire बनाम ZipRecruiter](https://clearhire.aoneahsan.com/compare/ziprecruiter)।
 

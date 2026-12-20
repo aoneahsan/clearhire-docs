@@ -1,11 +1,11 @@
 ---
 id: zety
 title: "Pasar de Zety a ClearHire: pasos y datos fechados"
-description: "Si usa el plan de pago de Zety, descargue el Word, conserve las frases que le sirvan y gestione la renovación cada cuatro semanas cuando tenga listo el nuevo archivo. Datos comprobados el 1 de diciembre de 2026."
+description: "Si usa el plan de pago de Zety, descargue el Word, conserve las frases que le sirvan y gestione la renovación cada cuatro semanas cuando tenga listo el nuevo archivo. Datos comprobados el 20 de diciembre de 2026."
 slug: /compare/zety
 sidebar_label: "Zety"
 last_update:
-  date: 2026-12-01
+  date: 2026-12-20
   author: ClearHire team
 ---
 
@@ -26,7 +26,7 @@ Si necesita ayuda para redactar y un archivo Word, Zety lo ofrece. ClearHire le 
 
 ## Qué dicen las páginas de Zety
 
-Las consultamos el 1 de diciembre de 2026. La página de precios no mencionaba exportaciones de datos, si las descargas gratuitas llevan la marca de Zety, cartas de presentación ni confirmación de empleos. Puede comprobarlo en <a href="https://zety.com" target="_blank" rel="noopener noreferrer nofollow">el sitio de Zety</a>.
+Las consultamos el 20 de diciembre de 2026. La página de precios no mencionaba exportaciones de datos, si las descargas gratuitas llevan la marca de Zety, cartas de presentación ni confirmación de empleos. Puede comprobarlo en <a href="https://zety.com" target="_blank" rel="noopener noreferrer nofollow">el sitio de Zety</a>.
 
 | Característica | Zety | ClearHire | Página de Zety |
 | --- | --- | --- | --- |

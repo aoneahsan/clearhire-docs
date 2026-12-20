@@ -1,11 +1,11 @@
 ---
 id: certn
 title: "Certn y ClearHire: diferencias y por dónde empezar"
-description: "Certn investiga candidatos para empresas y consulta puestos y fechas a anteriores empleadores. ClearHire conserva esa respuesta en el historial de la persona. No hay datos que trasladar. Consulta del 1 de diciembre de 2026."
+description: "Certn investiga candidatos para empresas y consulta puestos y fechas a anteriores empleadores. ClearHire conserva esa respuesta en el historial de la persona. No hay datos que trasladar. Consulta del 20 de diciembre de 2026."
 slug: /compare/certn
 sidebar_label: "Certn"
 last_update:
-  date: 2026-12-01
+  date: 2026-12-20
   author: El equipo de ClearHire
 ---
 
@@ -24,7 +24,7 @@ El resultado de Certn pertenece a la empresa que lo encargó. No se traslada.
 
 ## Qué dice la página de Certn
 
-Consultamos la página de precios el 1 de diciembre de 2026. No mencionaba un plan gratuito ni reseñas de empresas. La fuente de cada fila está en el <a href="https://certn.co" target="_blank" rel="noopener noreferrer nofollow">sitio de Certn</a>.
+Consultamos la página de precios el 20 de diciembre de 2026. No mencionaba un plan gratuito ni reseñas de empresas. La fuente de cada fila está en el <a href="https://certn.co" target="_blank" rel="noopener noreferrer nofollow">sitio de Certn</a>.
 
 | Tema | Certn | ClearHire | Página de Certn |
 | --- | --- | --- | --- |

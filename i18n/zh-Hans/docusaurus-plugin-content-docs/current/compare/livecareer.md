@@ -1,11 +1,11 @@
 ---
 id: livecareer
 title: "从 LiveCareer 转到 ClearHire：迁移步骤与已核查事实"
-description: "从 LiveCareer 转到 ClearHire：免费版下载 TXT，试用版增加 PDF、Word 和 RTF。带来文字，请公司确认任职经历。事实核查于 2026 年 12 月 1 日。"
+description: "从 LiveCareer 转到 ClearHire：免费版下载 TXT，试用版增加 PDF、Word 和 RTF。带来文字，请公司确认任职经历。事实核查于 2026 年 12 月 20 日。"
 slug: /compare/livecareer
 sidebar_label: "LiveCareer"
 last_update:
-  date: 2026-12-01
+  date: 2026-12-20
   author: ClearHire team
 ---
 
@@ -26,7 +26,7 @@ LiveCareer 提供现成的内容建议；付费套餐可下载 PDF、Word、TXT 
 
 ## LiveCareer 自有页面说明了什么
 
-核查日期：2026 年 12 月 1 日。价格页面未提及数据导出、免费文件是否带 LiveCareer 名称、求职信或任职确认。各行来源可在 <a href="https://www.livecareer.com" target="_blank" rel="noopener noreferrer nofollow">LiveCareer 网站</a>查看。
+核查日期：2026 年 12 月 20 日。价格页面未提及数据导出、免费文件是否带 LiveCareer 名称、求职信或任职确认。各行来源可在 <a href="https://www.livecareer.com" target="_blank" rel="noopener noreferrer nofollow">LiveCareer 网站</a>查看。
 
 | 项目 | LiveCareer | ClearHire | LiveCareer 来源页面 |
 | --- | --- | --- | --- |

@@ -1,11 +1,11 @@
 ---
 id: seek
 title: "Pasar de SEEK a ClearHire: pasos y datos fechados"
-description: "Use ClearHire junto a SEEK: siga contratando en Australia o Nueva Zelanda con SEEK y publique aquí también, con precios visibles y un filtro de empresas verificadas para candidatos. Datos comprobados el 1 de diciembre de 2026."
+description: "Use ClearHire junto a SEEK: siga contratando en Australia o Nueva Zelanda con SEEK y publique aquí también, con precios visibles y un filtro de empresas verificadas para candidatos. Datos comprobados el 20 de diciembre de 2026."
 slug: /compare/seek
 sidebar_label: "SEEK"
 last_update:
-  date: 2026-12-01
+  date: 2026-12-20
   author: ClearHire team
 ---
 
@@ -30,7 +30,7 @@ ClearHire publica sus precios, permite anunciar puestos y ofrece a los candidato
 
 ## Qué dice la página de SEEK
 
-Consultamos su página de anuncios de empleo el 1 de diciembre de 2026. No mencionaba un filtro de empresas verificadas ni la confirmación de empleos. Puede contrastarlo en <a href="https://au.employer.seek.com" target="_blank" rel="noopener noreferrer nofollow">el sitio de SEEK</a>.
+Consultamos su página de anuncios de empleo el 20 de diciembre de 2026. No mencionaba un filtro de empresas verificadas ni la confirmación de empleos. Puede contrastarlo en <a href="https://au.employer.seek.com" target="_blank" rel="noopener noreferrer nofollow">el sitio de SEEK</a>.
 
 | Característica | SEEK | ClearHire | Página de SEEK |
 | --- | --- | --- | --- |
@@ -38,7 +38,7 @@ Consultamos su página de anuncios de empleo el 1 de diciembre de 2026. No menci
 
 | Plan de SEEK | Precio | Nota | Página |
 | --- | --- | --- | --- |
-| Anuncios Basic, Advanced y Premium | Precio no publicado | Solo presupuesto: se enumeran los niveles y funciones, pero la página no muestra importes | <a href="https://au.employer.seek.com/products/jobads/" target="_blank" rel="noopener noreferrer nofollow">au.employer.seek.com/products/jobads</a> |
+| Anuncios Basic, Advanced y Premium | Precio no publicado | Se enumeran los niveles y funciones, pero la página no muestra importes | <a href="https://au.employer.seek.com/products/jobads/" target="_blank" rel="noopener noreferrer nofollow">au.employer.seek.com/products/jobads</a> |
 
 Consulte nuestros precios en [Planes de pago](/features/paid-plans). Comparación directa: [ClearHire frente a SEEK](https://clearhire.aoneahsan.com/compare/seek).
 

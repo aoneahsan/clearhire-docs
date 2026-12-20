@@ -1,11 +1,11 @@
 ---
 id: seek
 title: "Passer de SEEK à ClearHire : étapes et faits datés"
-description: "Utiliser ClearHire à côté de SEEK : recruter en Australie ou en Nouvelle-Zélande sur SEEK et publier ici aussi, avec des prix affichés et un filtre d’entreprises vérifiées pour les candidats. Faits vérifiés le 1er décembre 2026."
+description: "Utiliser ClearHire à côté de SEEK : recruter en Australie ou en Nouvelle-Zélande sur SEEK et publier ici aussi, avec des prix affichés et un filtre d’entreprises vérifiées pour les candidats. Faits vérifiés le 20 décembre 2026."
 slug: /compare/seek
 sidebar_label: "SEEK"
 last_update:
-  date: 2026-12-01
+  date: 2026-12-20
   author: L’équipe ClearHire
 ---
 
@@ -30,7 +30,7 @@ ClearHire publie ses tarifs, permet de publier des offres et donne aux candidats
 
 ## Ce qu’indique la page de SEEK
 
-Page des annonces consultée le 1er décembre 2026. Elle ne mentionnait ni filtre des employeurs vérifiés ni confirmation de poste. Vérifiez sur <a href="https://au.employer.seek.com" target="_blank" rel="noopener noreferrer nofollow">le site de SEEK</a>.
+Page des annonces consultée le 20 décembre 2026. Elle ne mentionnait ni filtre des employeurs vérifiés ni confirmation de poste. Vérifiez sur <a href="https://au.employer.seek.com" target="_blank" rel="noopener noreferrer nofollow">le site de SEEK</a>.
 
 | Critère | SEEK | ClearHire | Page de SEEK |
 | --- | --- | --- | --- |
@@ -38,7 +38,7 @@ Page des annonces consultée le 1er décembre 2026. Elle ne mentionnait ni filtr
 
 | Formule SEEK | Prix | Précision | Page |
 | --- | --- | --- | --- |
-| Annonces Basic, Advanced, Premium | Aucun prix public | Sur devis uniquement : les formules et leurs fonctions sont indiquées, mais pas les montants | <a href="https://au.employer.seek.com/products/jobads/" target="_blank" rel="noopener noreferrer nofollow">au.employer.seek.com/products/jobads</a> |
+| Annonces Basic, Advanced, Premium | Aucun prix public | Les formules et leurs fonctions sont indiquées, mais pas les montants | <a href="https://au.employer.seek.com/products/jobads/" target="_blank" rel="noopener noreferrer nofollow">au.employer.seek.com/products/jobads</a> |
 
 Le coût de ClearHire figure dans [Formules payantes](/features/paid-plans). Comparaison : [ClearHire face à SEEK](https://clearhire.aoneahsan.com/compare/seek).
 

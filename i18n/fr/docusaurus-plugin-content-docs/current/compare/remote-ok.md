@@ -1,11 +1,11 @@
 ---
 id: remote-ok
 title: "Passer de Remote OK à ClearHire : étapes et faits datés"
-description: "Utiliser ClearHire à côté de Remote OK : son badge Verified signifie que le domaine de l’e-mail correspond ; chez nous, une personne nommée répond aux demandes de confirmation d’emploi. Faits vérifiés le 1er décembre 2026."
+description: "Utiliser ClearHire à côté de Remote OK : son badge Verified signifie que le domaine de l’e-mail correspond ; chez nous, une personne nommée répond aux demandes de confirmation d’emploi. Faits vérifiés le 20 décembre 2026."
 slug: /compare/remote-ok
 sidebar_label: "Remote OK"
 last_update:
-  date: 2026-12-01
+  date: 2026-12-20
   author: L’équipe ClearHire
 ---
 
@@ -29,7 +29,7 @@ La marque d’employeur ClearHire atteste autre chose : une personne identifiée
 
 ## Ce qu’indique la page de Remote OK
 
-Page « hire remotely » consultée le 1er décembre 2026. Elle ne mentionnait pas la confirmation des postes. Vérifiez sur <a href="https://remoteok.com" target="_blank" rel="noopener noreferrer nofollow">le site de Remote OK</a>.
+Page « hire remotely » consultée le 20 décembre 2026. Elle ne mentionnait pas la confirmation des postes. Vérifiez sur <a href="https://remoteok.com" target="_blank" rel="noopener noreferrer nofollow">le site de Remote OK</a>.
 
 | Critère | Remote OK | ClearHire | Page de Remote OK |
 | --- | --- | --- | --- |
@@ -38,7 +38,7 @@ Page « hire remotely » consultée le 1er décembre 2026. Elle ne mentionnait p
 
 | Formule Remote OK | Prix | Précision | Page |
 | --- | --- | --- | --- |
-| Annonce d’emploi | Aucun prix public | Sur devis uniquement : le prix de base est fixé dans le formulaire et n’apparaissait pas dans le texte lisible de la page ; l’option de mise en avant aux couleurs de la marque est indiquée à +499 $ | <a href="https://remoteok.com/hire-remotely" target="_blank" rel="noopener noreferrer nofollow">remoteok.com/hire-remotely</a> |
+| Annonce d’emploi | Aucun prix public | Le prix de base est fixé dans le formulaire et n’apparaissait pas dans le texte lisible de la page ; l’option de mise en avant aux couleurs de la marque est indiquée à +499 $ | <a href="https://remoteok.com/hire-remotely" target="_blank" rel="noopener noreferrer nofollow">remoteok.com/hire-remotely</a> |
 
 Les formules ClearHire : [Formules payantes](/features/paid-plans). Comparaison : [ClearHire face à Remote OK](https://clearhire.aoneahsan.com/compare/remote-ok).
 

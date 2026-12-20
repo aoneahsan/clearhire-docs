@@ -1,11 +1,11 @@
 ---
 id: canva
 title: "Moving from Canva to ClearHire: steps and dated facts"
-description: "Leaving Canva for ClearHire with a resume: get the words out of the design’s text boxes, enter them once as a record, keep Canva for everything else you make. Facts checked 1 December 2026."
+description: "Leaving Canva for ClearHire with a resume: get the words out of the design’s text boxes, enter them once as a record, keep Canva for everything else you make. Facts checked 20 December 2026."
 slug: /compare/canva
 sidebar_label: "Canva"
 last_update:
-  date: 2026-12-01
+  date: 2026-12-20
   author: ClearHire team
 ---
 
@@ -27,7 +27,7 @@ ClearHire is not a canvas. You enter your roles as a record, a company countersi
 
 ## What Canva’s pages say
 
-Read on 1 December 2026, on the pricing page. It did not mention Word or data exports, whether free downloads carry Canva’s name, cover letters, an application tracker, or role confirmation. <a href="https://www.canva.com" target="_blank" rel="noopener noreferrer nofollow">Canva’s site</a> is one click away if you want to check us.
+Read on 20 December 2026, on the pricing page. It did not mention Word or data exports, whether free downloads carry Canva’s name, cover letters, an application tracker, or role confirmation. <a href="https://www.canva.com" target="_blank" rel="noopener noreferrer nofollow">Canva’s site</a> is one click away if you want to check us.
 
 | What | Canva | ClearHire | Canva’s page |
 | --- | --- | --- | --- |

@@ -1,11 +1,11 @@
 ---
 id: rezi
 title: "Passer de Rezi à ClearHire : étapes et faits datés"
-description: "Pour quitter Rezi : utilisez l’un des trois téléchargements PDF gratuits, gardez les points de CV rédigés par IA qui vous conviennent, puis faites confirmer chaque poste. Faits vérifiés le 1er décembre 2026."
+description: "Pour quitter Rezi : utilisez l’un des trois téléchargements PDF gratuits, gardez les points de CV rédigés par IA qui vous conviennent, puis faites confirmer chaque poste. Faits vérifiés le 20 décembre 2026."
 slug: /compare/rezi
 sidebar_label: "Rezi"
 last_update:
-  date: 2026-12-01
+  date: 2026-12-20
   author: L’équipe ClearHire
 ---
 
@@ -26,7 +26,7 @@ Si la rédaction des points de CV est votre priorité et qu’un paiement unique
 
 ## Ce qu’indiquent les pages de Rezi
 
-Consultées le 1er décembre 2026. La page des tarifs ne mentionnait ni export de données, ni présence du nom Rezi sur les téléchargements gratuits, ni confirmation des postes. Les sources des lignes figurent sur <a href="https://www.rezi.ai" target="_blank" rel="noopener noreferrer nofollow">le site de Rezi</a>.
+Consultées le 20 décembre 2026. La page des tarifs ne mentionnait ni export de données, ni présence du nom Rezi sur les téléchargements gratuits, ni confirmation des postes. Les sources des lignes figurent sur <a href="https://www.rezi.ai" target="_blank" rel="noopener noreferrer nofollow">le site de Rezi</a>.
 
 | Critère | Rezi | ClearHire | Page de Rezi |
 | --- | --- | --- | --- |

@@ -1,11 +1,11 @@
 ---
 id: veremark
 title: "Veremark и ClearHire: различия и первые шаги"
-description: "Veremark продаёт командам найма проверки трудоустройства за каждого кандидата; ClearHire хранит подтверждённые должности у самого человека. Данные не переносятся. Факты проверены 1 декабря 2026 года."
+description: "Veremark продаёт командам найма проверки трудоустройства за каждого кандидата; ClearHire хранит подтверждённые должности у самого человека. Данные не переносятся. Факты проверены 20 декабря 2026 года."
 slug: /compare/veremark
 sidebar_label: "Veremark"
 last_update:
-  date: 2026-12-01
+  date: 2026-12-20
   author: ClearHire team
 ---
 
@@ -24,7 +24,7 @@ ClearHire бесплатно сохраняет подтверждение у с
 
 ## Что написано на сайте Veremark
 
-Страница цен прочитана 1 декабря 2026 года. Бесплатный план и отзывы о компаниях на ней не упомянуты. Сверьте сведения с <a href="https://www.veremark.com" target="_blank" rel="noopener noreferrer nofollow">сайтом Veremark</a>.
+Страница цен прочитана 20 декабря 2026 года. Бесплатный план и отзывы о компаниях на ней не упомянуты. Сверьте сведения с <a href="https://www.veremark.com" target="_blank" rel="noopener noreferrer nofollow">сайтом Veremark</a>.
 
 | Возможность | Veremark | ClearHire | Страница Veremark |
 | --- | --- | --- | --- |

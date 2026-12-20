@@ -1,11 +1,11 @@
 ---
 id: jobicy
 title: "Jobicy से ClearHire पर आना: चरण और दिनांक सहित तथ्य"
-description: "Jobicy के साथ ClearHire का उपयोग: वहाँ 30 दिन की एकमुश्त रिमोट नौकरी लिस्टिंग, यहाँ एक पोस्ट और जवाब देने वाली कंपनियों का फ़िल्टर। तथ्य 1 दिसंबर 2026 को जाँचे गए।"
+description: "Jobicy के साथ ClearHire का उपयोग: वहाँ 30 दिन की एकमुश्त रिमोट नौकरी लिस्टिंग, यहाँ एक पोस्ट और जवाब देने वाली कंपनियों का फ़िल्टर। तथ्य 20 दिसंबर 2026 को जाँचे गए।"
 slug: /compare/jobicy
 sidebar_label: "Jobicy"
 last_update:
-  date: 2026-12-01
+  date: 2026-12-20
   author: ClearHire team
 ---
 
@@ -30,7 +30,7 @@ ClearHire पर पोस्ट मुफ़्त है। उम्मीद
 
 ## Jobicy के पृष्ठ पर क्या लिखा है
 
-मूल्य पृष्ठ 1 दिसंबर 2026 को पढ़ा गया। उस पर सत्यापित कंपनी का फ़िल्टर या पद की पुष्टि का ज़िक्र नहीं था। हर पंक्ति का स्रोत <a href="https://jobicy.com" target="_blank" rel="noopener noreferrer nofollow">Jobicy की साइट</a> पर है।
+मूल्य पृष्ठ 20 दिसंबर 2026 को पढ़ा गया। उस पर सत्यापित कंपनी का फ़िल्टर या पद की पुष्टि का ज़िक्र नहीं था। हर पंक्ति का स्रोत <a href="https://jobicy.com" target="_blank" rel="noopener noreferrer nofollow">Jobicy की साइट</a> पर है।
 
 | क्या | Jobicy | ClearHire | Jobicy का पृष्ठ |
 | --- | --- | --- | --- |

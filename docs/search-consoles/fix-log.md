@@ -3,6 +3,18 @@
 Newest entry first. One section per issue. `live-verified` is ours; `indexed` belongs to Google. This folder is
 excluded from the published site (`docusaurus.config.ts:202`).
 
+## Comparison guides: rival sources read again · 2026-12-20
+
+Status: pending deploy. `tsc --noEmit` clean. No contract covers the guides' price tables.
+
+| Guide | What was wrong | Root fix | Live proof |
+|---|---|---|---|
+| `/compare/kickresume` | The text and three table notes quoted a 57% offer that has ended | The billed amounts instead ($96 a year, $54 a quarter), in en, es, fr, hi and zh-Hans | pending deploy |
+| `/compare/we-work-remotely` | The bulk note said the $134.55 offer ran until 4 December | What the page showed on 20 December, in en, es, fr, hi, zh-Hans and ru | pending deploy |
+| Plan rows with no price | "No public price" beside a note opening "Quote only" | The opening words are gone in every locale that has the guide | pending deploy |
+| 36 of 39 guides | "Facts checked 1 December 2026" | 20 December 2026 in the description, the text and `last_update`, in every locale that has the guide | pending deploy |
+| ZipRecruiter and both Glassdoor guides | Their pages refused every reader | Unchanged; they keep 1 December 2026 | none |
+
 ## clearhire-docs#1 and the docs-home plan: a home of its own, every page linked, rebuilt band · 2026-12-20 · commit `8c3b89e` (gh-pages `c6392ca3`)
 
 Status: live-verified, google-pending. Six live pages are byte-identical to the build. Typecheck, lint and 17 contract

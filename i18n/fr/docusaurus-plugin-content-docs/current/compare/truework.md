@@ -1,11 +1,11 @@
 ---
 id: truework
 title: "Truework et ClearHire : différences et premiers pas"
-description: "Truework vend aux prêteurs des vérifications d’emploi et de revenus ; ClearHire conserve un enregistrement pour la personne concernée. Aucun transfert possible. Faits vérifiés le 1er décembre 2026."
+description: "Truework vend aux prêteurs des vérifications d’emploi et de revenus ; ClearHire conserve un enregistrement pour la personne concernée. Aucun transfert possible. Faits vérifiés le 20 décembre 2026."
 slug: /compare/truework
 sidebar_label: "Truework"
 last_update:
-  date: 2026-12-01
+  date: 2026-12-20
   author: L’équipe ClearHire
 ---
 
@@ -24,7 +24,7 @@ Une vérification Truework est un rapport commandé par un prêteur. Elle n’ap
 
 ## Ce qu’indique la page de Truework
 
-Page de tarifs consultée le 1er décembre 2026. Elle ne mentionnait ni formule gratuite, ni prise en charge des anciens postes, ni avis sur les entreprises. Les sources des lignes figurent sur <a href="https://www.truework.com" target="_blank" rel="noopener noreferrer nofollow">le site de Truework</a>.
+Page de tarifs consultée le 20 décembre 2026. Elle ne mentionnait ni formule gratuite, ni prise en charge des anciens postes, ni avis sur les entreprises. Les sources des lignes figurent sur <a href="https://www.truework.com" target="_blank" rel="noopener noreferrer nofollow">le site de Truework</a>.
 
 | Critère | Truework | ClearHire | Page de Truework |
 | --- | --- | --- | --- |

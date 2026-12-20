@@ -1,11 +1,11 @@
 ---
 id: flowcv
 title: "Pasar de FlowCV a ClearHire: pasos y datos fechados"
-description: "FlowCV permite descargar un PDF gratuito sin marca; el de ClearHire lleva una línea en Free. Cómo trasladar su currículum, carta y empleos seguidos. Datos comprobados el 1 de diciembre de 2026."
+description: "FlowCV permite descargar un PDF gratuito sin marca; el de ClearHire lleva una línea en Free. Cómo trasladar su currículum, carta y empleos seguidos. Datos comprobados el 20 de diciembre de 2026."
 slug: /compare/flowcv
 sidebar_label: "FlowCV"
 last_update:
-  date: 2026-12-01
+  date: 2026-12-20
   author: ClearHire team
 ---
 
@@ -27,7 +27,7 @@ Si solo necesita un currículum limpio, FlowCV es difícil de superar. En ese pu
 
 ## Qué dicen las páginas de FlowCV
 
-Las consultamos el 1 de diciembre de 2026. Su página de precios no mencionaba descargas en Word, exportaciones de datos ni confirmación de empleos. Puede comprobar cada fila en <a href="https://flowcv.com" target="_blank" rel="noopener noreferrer nofollow">el sitio de FlowCV</a>.
+Las consultamos el 20 de diciembre de 2026. Su página de precios no mencionaba descargas en Word, exportaciones de datos ni confirmación de empleos. Puede comprobar cada fila en <a href="https://flowcv.com" target="_blank" rel="noopener noreferrer nofollow">el sitio de FlowCV</a>.
 
 | Característica | FlowCV | ClearHire | Página de FlowCV |
 | --- | --- | --- | --- |

@@ -1,11 +1,11 @@
 ---
 id: dice
 title: "Moving from Dice to ClearHire: steps and dated facts"
-description: "Using ClearHire beside Dice: tech teams can post here without a monthly slot and see roles a former employer countersigned. Facts checked 1 December 2026."
+description: "Using ClearHire beside Dice: tech teams can post here without a monthly slot and see roles a former employer countersigned. Facts checked 20 December 2026."
 slug: /compare/dice
 sidebar_label: "Dice"
 last_update:
-  date: 2026-12-01
+  date: 2026-12-20
   author: ClearHire team
 ---
 
@@ -31,7 +31,7 @@ ClearHire is for a team that posts now and then, and wants to see a candidate’
 
 ## What Dice’s pages say
 
-Read on 1 December 2026, on the hiring pricing page. It did not mention a verified-employer filter or role confirmation. <a href="https://www.dice.com/hiring" target="_blank" rel="noopener noreferrer nofollow">Dice’s site</a> is one click away if you want to check us.
+Read on 20 December 2026, on the hiring pricing page. It did not mention a verified-employer filter or role confirmation. <a href="https://www.dice.com/hiring" target="_blank" rel="noopener noreferrer nofollow">Dice’s site</a> is one click away if you want to check us.
 
 | What | Dice | ClearHire | Dice’s page |
 | --- | --- | --- | --- |

@@ -1,11 +1,11 @@
 ---
 id: wellfound
 title: "Passer de Wellfound à ClearHire : étapes et faits datés"
-description: "Utiliser ClearHire à côté de Wellfound : une jeune entreprise peut publier ici et là-bas, tandis que les candidats filtrent les entreprises qui confirment les emplois. Faits vérifiés le 1er décembre 2026."
+description: "Utiliser ClearHire à côté de Wellfound : une jeune entreprise peut publier ici et là-bas, tandis que les candidats filtrent les entreprises qui confirment les emplois. Faits vérifiés le 20 décembre 2026."
 slug: /compare/wellfound
 sidebar_label: "Wellfound"
 last_update:
-  date: 2026-12-01
+  date: 2026-12-20
   author: L’équipe ClearHire
 ---
 
@@ -31,7 +31,7 @@ ClearHire s’adresse aux candidats qui veulent filtrer les entreprises confirma
 
 ## Ce qu’indiquent les pages de Wellfound
 
-Page des tarifs de recrutement consultée le 1er décembre 2026. Elle ne mentionnait ni filtre d’employeurs vérifiés ni confirmation de poste. La source de chaque ligne figure sur <a href="https://wellfound.com" target="_blank" rel="noopener noreferrer nofollow">le site de Wellfound</a>.
+Page des tarifs de recrutement consultée le 20 décembre 2026. Elle ne mentionnait ni filtre d’employeurs vérifiés ni confirmation de poste. La source de chaque ligne figure sur <a href="https://wellfound.com" target="_blank" rel="noopener noreferrer nofollow">le site de Wellfound</a>.
 
 | Critère | Wellfound | ClearHire | Page de Wellfound |
 | --- | --- | --- | --- |

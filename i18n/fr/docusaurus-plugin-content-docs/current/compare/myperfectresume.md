@@ -1,11 +1,11 @@
 ---
 id: myperfectresume
 title: "Passer de MyPerfectResume à ClearHire : étapes et faits datés"
-description: "Quitter MyPerfectResume pour ClearHire : les téléchargements gratuits sont en TXT, tandis que les PDF et Word exigent un abonnement renouvelable. Reprenez les formulations adaptées à votre métier et faites confirmer vos postes. Informations vérifiées le 1er décembre 2026."
+description: "Quitter MyPerfectResume pour ClearHire : les téléchargements gratuits sont en TXT, tandis que les PDF et Word exigent un abonnement renouvelable. Reprenez les formulations adaptées à votre métier et faites confirmer vos postes. Informations vérifiées le 20 décembre 2026."
 slug: /compare/myperfectresume
 sidebar_label: "MyPerfectResume"
 last_update:
-  date: 2026-12-01
+  date: 2026-12-20
   author: Équipe ClearHire
 ---
 
@@ -27,7 +27,7 @@ Si vous cherchez surtout des formulations pour votre métier, cet outil peut vou
 
 ## Ce qu’indiquent les pages de MyPerfectResume
 
-Consultées le 1er décembre 2026. La page des tarifs ne mentionnait ni l’exportation des données, ni la présence éventuelle de sa marque sur les fichiers gratuits, ni la confirmation des postes. Vérifiez chaque ligne sur <a href="https://www.myperfectresume.com" target="_blank" rel="noopener noreferrer nofollow">le site de MyPerfectResume</a>.
+Consultées le 20 décembre 2026. La page des tarifs ne mentionnait ni l’exportation des données, ni la présence éventuelle de sa marque sur les fichiers gratuits, ni la confirmation des postes. Vérifiez chaque ligne sur <a href="https://www.myperfectresume.com" target="_blank" rel="noopener noreferrer nofollow">le site de MyPerfectResume</a>. Le 20 décembre 2026, la page nous a affiché des prix en dollars canadiens ; les prix américains indiqués ici sont donc ceux lus le 1er décembre.
 
 | Fonction | MyPerfectResume | ClearHire | Page de MyPerfectResume |
 | --- | --- | --- | --- |

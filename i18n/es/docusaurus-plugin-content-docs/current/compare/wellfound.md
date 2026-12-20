@@ -1,11 +1,11 @@
 ---
 id: wellfound
 title: "Pasar de Wellfound a ClearHire: pasos y datos fechados"
-description: "Use ClearHire junto a Wellfound: una startup puede publicar en ambos sitios y los candidatos pueden filtrar empresas que confirman empleos. Datos comprobados el 1 de diciembre de 2026."
+description: "Use ClearHire junto a Wellfound: una startup puede publicar en ambos sitios y los candidatos pueden filtrar empresas que confirman empleos. Datos comprobados el 20 de diciembre de 2026."
 slug: /compare/wellfound
 sidebar_label: "Wellfound"
 last_update:
-  date: 2026-12-01
+  date: 2026-12-20
   author: ClearHire team
 ---
 
@@ -31,7 +31,7 @@ ClearHire sirve a los candidatos que quieren filtrar empresas que confirman empl
 
 ## Qué dicen las páginas de Wellfound
 
-Consultamos su página de precios para contratación el 1 de diciembre de 2026. No mencionaba un filtro de empleadores verificados ni confirmación de empleos. Puede comprobar cada fila en <a href="https://wellfound.com" target="_blank" rel="noopener noreferrer nofollow">el sitio de Wellfound</a>.
+Consultamos su página de precios para contratación el 20 de diciembre de 2026. No mencionaba un filtro de empleadores verificados ni confirmación de empleos. Puede comprobar cada fila en <a href="https://wellfound.com" target="_blank" rel="noopener noreferrer nofollow">el sitio de Wellfound</a>.
 
 | Característica | Wellfound | ClearHire | Página de Wellfound |
 | --- | --- | --- | --- |

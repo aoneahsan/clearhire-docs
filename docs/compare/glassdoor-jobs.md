@@ -40,7 +40,7 @@ Read on 1 December 2026. Neither a verified-employer filter nor role confirmatio
 
 | Glassdoor for Employers plan | Price | Note | Page |
 | --- | --- | --- | --- |
-| Employer branding and bundled hiring | No public price | Quote only: no amount on the page; 'Grow your employer brand with Glassdoor. Hire with Indeed.' | <a href="https://www.glassdoor.com/employers/" target="_blank" rel="noopener noreferrer nofollow">glassdoor.com/employers</a> |
+| Employer branding and bundled hiring | No public price | No amount on the page; 'Grow your employer brand with Glassdoor. Hire with Indeed.' | <a href="https://www.glassdoor.com/employers/" target="_blank" rel="noopener noreferrer nofollow">glassdoor.com/employers</a> |
 
 For our side, see [Paid plans](/features/paid-plans). Side by side: [ClearHire vs Glassdoor for Employers](https://clearhire.aoneahsan.com/compare/glassdoor-jobs).
 

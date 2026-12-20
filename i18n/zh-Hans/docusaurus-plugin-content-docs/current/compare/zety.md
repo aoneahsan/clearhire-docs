@@ -1,11 +1,11 @@
 ---
 id: zety
 title: "从 Zety 转到 ClearHire：迁移步骤与已核查事实"
-description: "从 Zety 转到 ClearHire：如果您使用付费版，可先下载 Word 文件，保留合适的文字，再自行处理每四周续费。事实核查于 2026 年 12 月 1 日。"
+description: "从 Zety 转到 ClearHire：如果您使用付费版，可先下载 Word 文件，保留合适的文字，再自行处理每四周续费。事实核查于 2026 年 12 月 20 日。"
 slug: /compare/zety
 sidebar_label: "Zety"
 last_update:
-  date: 2026-12-01
+  date: 2026-12-20
   author: ClearHire team
 ---
 
@@ -26,7 +26,7 @@ Zety 会在您撰写各部分内容时建议措辞；付费版可下载 PDF、Wo
 
 ## Zety 自有页面说明了什么
 
-核查日期：2026 年 12 月 1 日。价格页面没有提及数据导出、免费版下载文件是否带 Zety 品牌、求职信或任职确认。您可以直接查看 <a href="https://zety.com" target="_blank" rel="noopener noreferrer nofollow">Zety 网站</a>核对。
+核查日期：2026 年 12 月 20 日。价格页面没有提及数据导出、免费版下载文件是否带 Zety 品牌、求职信或任职确认。您可以直接查看 <a href="https://zety.com" target="_blank" rel="noopener noreferrer nofollow">Zety 网站</a>核对。
 
 | 项目 | Zety | ClearHire | Zety 来源页面 |
 | --- | --- | --- | --- |

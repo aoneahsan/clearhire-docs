@@ -1,11 +1,11 @@
 ---
 id: indeed
 title: "从 Indeed 转到 ClearHire：迁移步骤与已核查事实"
-description: "将 ClearHire 与 Indeed 配合使用：雇主在这里重新发布职位，求职者在同一追踪器中管理申请，并筛选愿意回复任职申报的公司。事实核查于 2026 年 12 月 1 日。"
+description: "将 ClearHire 与 Indeed 配合使用：雇主在这里重新发布职位，求职者在同一追踪器中管理申请，并筛选愿意回复任职申报的公司。事实核查于 2026 年 12 月 20 日。"
 slug: /compare/indeed
 sidebar_label: "Indeed"
 last_update:
-  date: 2026-12-01
+  date: 2026-12-20
   author: ClearHire team
 ---
 
@@ -31,7 +31,7 @@ ClearHire 增加的是范围更明确的功能：职位板筛选只显示愿意�
 
 ## Indeed 自有页面说明了什么
 
-核查日期：2026 年 12 月 1 日。由于招聘价格页面阻止自动读取，我们查看了 Indeed 的雇主常见问题。该页面没有提及已核实雇主筛选、任职确认或公司评价，因此表中没有这些项目。您可以在 <a href="https://www.indeed.com" target="_blank" rel="noopener noreferrer nofollow">Indeed 网站</a>自行核对。
+核查日期：2026 年 12 月 20 日。由于招聘价格页面阻止自动读取，我们查看了 Indeed 的雇主常见问题。该页面没有提及已核实雇主筛选、任职确认或公司评价，因此表中没有这些项目。您可以在 <a href="https://www.indeed.com" target="_blank" rel="noopener noreferrer nofollow">Indeed 网站</a>自行核对。
 
 | 项目 | Indeed | ClearHire | Indeed 来源页面 |
 | --- | --- | --- | --- |
@@ -40,7 +40,7 @@ ClearHire 增加的是范围更明确的功能：职位板筛选只显示愿意�
 | Indeed 方案 | 价格 | 说明 | 来源页面 |
 | --- | --- | --- | --- |
 | 免费发布职位 | 每条 $0 | 每个自然月最多三个免费职位，每条最多展示 30 天；适用于在美国、加拿大、英国、德国和荷兰直接发布到 Indeed 的职位 | <a href="https://www.indeed.com/hire/resources/howtohub/faq" target="_blank" rel="noopener noreferrer nofollow">indeed.com/hire/…/faq</a> |
-| 推广职位 | 未公开价格 | 仅提供报价：付费职位；Indeed 根据职位名称和地点建议预算，并报告每次点击费用 | <a href="https://www.indeed.com/hire/resources/howtohub/faq" target="_blank" rel="noopener noreferrer nofollow">indeed.com/hire/…/faq</a> |
+| 推广职位 | 未公开价格 | 付费职位；Indeed 根据职位名称和地点建议预算，并报告每次点击费用 | <a href="https://www.indeed.com/hire/resources/howtohub/faq" target="_blank" rel="noopener noreferrer nofollow">indeed.com/hire/…/faq</a> |
 
 我们的套餐见[付费套餐](/features/paid-plans)；并排比较见 [ClearHire 与 Indeed](https://clearhire.aoneahsan.com/compare/indeed)。
 

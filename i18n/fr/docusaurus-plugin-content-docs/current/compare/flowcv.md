@@ -1,11 +1,11 @@
 ---
 id: flowcv
 title: "Passer de FlowCV à ClearHire : étapes et faits datés"
-description: "Pour quitter FlowCV : son PDF gratuit ne porte pas de marque, tandis que le nôtre ajoute une ligne avec Free. Reprenez votre CV, votre lettre et vos offres suivies. Faits vérifiés le 1er décembre 2026."
+description: "Pour quitter FlowCV : son PDF gratuit ne porte pas de marque, tandis que le nôtre ajoute une ligne avec Free. Reprenez votre CV, votre lettre et vos offres suivies. Faits vérifiés le 20 décembre 2026."
 slug: /compare/flowcv
 sidebar_label: "FlowCV"
 last_update:
-  date: 2026-12-01
+  date: 2026-12-20
   author: L’équipe ClearHire
 ---
 
@@ -27,7 +27,7 @@ Si un seul CV propre correspond exactement à votre besoin, FlowCV est difficile
 
 ## Ce qu’indiquent les pages de FlowCV
 
-Consultées le 1er décembre 2026. La page des tarifs ne mentionnait ni téléchargement Word, ni export de données, ni confirmation des postes. Vérifiez chaque ligne sur <a href="https://flowcv.com" target="_blank" rel="noopener noreferrer nofollow">le site de FlowCV</a>.
+Consultées le 20 décembre 2026. La page des tarifs ne mentionnait ni téléchargement Word, ni export de données, ni confirmation des postes. Vérifiez chaque ligne sur <a href="https://flowcv.com" target="_blank" rel="noopener noreferrer nofollow">le site de FlowCV</a>.
 
 | Critère | FlowCV | ClearHire | Page de FlowCV |
 | --- | --- | --- | --- |

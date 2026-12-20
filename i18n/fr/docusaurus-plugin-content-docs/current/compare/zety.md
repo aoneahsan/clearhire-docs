@@ -1,11 +1,11 @@
 ---
 id: zety
 title: "Passer de Zety à ClearHire : étapes et faits datés"
-description: "Pour quitter Zety : prenez le fichier Word si vous utilisez sa formule payante, conservez les formulations utiles et gérez le renouvellement toutes les quatre semaines selon votre choix. Faits vérifiés le 1er décembre 2026."
+description: "Pour quitter Zety : prenez le fichier Word si vous utilisez sa formule payante, conservez les formulations utiles et gérez le renouvellement toutes les quatre semaines selon votre choix. Faits vérifiés le 20 décembre 2026."
 slug: /compare/zety
 sidebar_label: "Zety"
 last_update:
-  date: 2026-12-01
+  date: 2026-12-20
   author: L’équipe ClearHire
 ---
 
@@ -26,7 +26,7 @@ Si vous souhaitez de l’aide pour rédiger et avez besoin d’un fichier Word, 
 
 ## Ce qu’indiquent les pages de Zety
 
-Consultées le 1er décembre 2026. La page des tarifs ne mentionnait ni export de données, ni présence du nom Zety sur les téléchargements gratuits, ni lettres de motivation, ni confirmation des postes. Vérifiez sur <a href="https://zety.com" target="_blank" rel="noopener noreferrer nofollow">le site de Zety</a>.
+Consultées le 20 décembre 2026. La page des tarifs ne mentionnait ni export de données, ni présence du nom Zety sur les téléchargements gratuits, ni lettres de motivation, ni confirmation des postes. Vérifiez sur <a href="https://zety.com" target="_blank" rel="noopener noreferrer nofollow">le site de Zety</a>.
 
 | Critère | Zety | ClearHire | Page de Zety |
 | --- | --- | --- | --- |

@@ -1,11 +1,11 @@
 ---
 id: comparably
 title: "Comparably et ClearHire : différences et premiers pas"
-description: "Comparably recueille des notes anonymes sur la culture d’entreprise ; les avis ClearHire accompagnent un poste confirmé et les deux parties peuvent écrire. Aucun transfert possible. Faits vérifiés le 1er décembre 2026."
+description: "Comparably recueille des notes anonymes sur la culture d’entreprise ; les avis ClearHire accompagnent un poste confirmé et les deux parties peuvent écrire. Aucun transfert possible. Faits vérifiés le 20 décembre 2026."
 slug: /compare/comparably
 sidebar_label: "Comparably"
 last_update:
-  date: 2026-12-01
+  date: 2026-12-20
   author: L’équipe ClearHire
 ---
 
@@ -24,7 +24,7 @@ Les notes anonymes publiées sur Comparably y restent.
 
 ## Ce qu’indique la FAQ de Comparably
 
-Consultée le 1er décembre 2026. Sa page de tarifs refusait l’accès ; la FAQ ne mentionnait ni avis des entreprises sur des personnes ni confirmation de poste. Vérifiez les lignes sur <a href="https://www.comparably.com" target="_blank" rel="noopener noreferrer nofollow">le site de Comparably</a>.
+Consultée le 20 décembre 2026. Sa page de tarifs refusait l’accès ; la FAQ ne mentionnait ni avis des entreprises sur des personnes ni confirmation de poste. Vérifiez les lignes sur <a href="https://www.comparably.com" target="_blank" rel="noopener noreferrer nofollow">le site de Comparably</a>.
 
 | Critère | Comparably | ClearHire | Page de Comparably |
 | --- | --- | --- | --- |
@@ -32,7 +32,7 @@ Consultée le 1er décembre 2026. Sa page de tarifs refusait l’accès ; la FAQ
 
 | Formule Comparably | Prix | Précision | Page |
 | --- | --- | --- | --- |
-| Employer Brand Solutions | Aucun prix public | Sur devis uniquement : fonctions premium, contacter l’équipe commerciale | <a href="https://www.comparably.com/faq" target="_blank" rel="noopener noreferrer nofollow">comparably.com/faq</a> |
+| Employer Brand Solutions | Aucun prix public | Fonctions premium, contacter l’équipe commerciale | <a href="https://www.comparably.com/faq" target="_blank" rel="noopener noreferrer nofollow">comparably.com/faq</a> |
 
 Les formules ClearHire : [Formules payantes](/features/paid-plans). Comparaison : [ClearHire face à Comparably](https://clearhire.aoneahsan.com/compare/comparably).
 

@@ -1,11 +1,11 @@
 ---
 id: canva
 title: "Pasar de Canva a ClearHire: pasos y datos fechados"
-description: "Si deja Canva por ClearHire, saque el texto de los cuadros de diseño, introdúzcalo una vez como historial y siga usando Canva para sus otros diseños. Datos comprobados el 1 de diciembre de 2026."
+description: "Si deja Canva por ClearHire, saque el texto de los cuadros de diseño, introdúzcalo una vez como historial y siga usando Canva para sus otros diseños. Datos comprobados el 20 de diciembre de 2026."
 slug: /compare/canva
 sidebar_label: "Canva"
 last_update:
-  date: 2026-12-01
+  date: 2026-12-20
   author: ClearHire team
 ---
 
@@ -27,7 +27,7 @@ ClearHire no es un lienzo de diseño. Usted registra sus empleos, una empresa lo
 
 ## Qué dicen las páginas de Canva
 
-Consultamos la página de precios el 1 de diciembre de 2026. No mencionaba exportaciones de Word o datos, si las descargas gratuitas llevan la marca de Canva, cartas de presentación, seguimiento de candidaturas ni confirmación de empleos. Puede comprobarlo en <a href="https://www.canva.com" target="_blank" rel="noopener noreferrer nofollow">el sitio de Canva</a>.
+Consultamos la página de precios el 20 de diciembre de 2026. No mencionaba exportaciones de Word o datos, si las descargas gratuitas llevan la marca de Canva, cartas de presentación, seguimiento de candidaturas ni confirmación de empleos. Puede comprobarlo en <a href="https://www.canva.com" target="_blank" rel="noopener noreferrer nofollow">el sitio de Canva</a>.
 
 | Característica | Canva | ClearHire | Página de Canva |
 | --- | --- | --- | --- |

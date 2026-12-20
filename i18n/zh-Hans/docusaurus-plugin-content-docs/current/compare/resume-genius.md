@@ -1,11 +1,11 @@
 ---
 id: resume-genius
 title: "从 Resume Genius 转到 ClearHire：迁移步骤与已核查事实"
-description: "从 Resume Genius 转到 ClearHire：免费简历只能下载 TXT，免费求职信可下载 Word。带来两者，并请公司确认每段任职经历。事实核查于 2026 年 12 月 1 日。"
+description: "从 Resume Genius 转到 ClearHire：免费简历只能下载 TXT，免费求职信可下载 Word。带来两者，并请公司确认每段任职经历。事实核查于 2026 年 12 月 20 日。"
 slug: /compare/resume-genius
 sidebar_label: "Resume Genius"
 last_update:
-  date: 2026-12-01
+  date: 2026-12-20
   author: ClearHire team
 ---
 
@@ -27,7 +27,7 @@ Resume Genius 提供数百款模板和入门示例文字。Free Access 的简历
 
 ## Resume Genius 自有页面说明了什么
 
-核查日期：2026 年 12 月 1 日。价格页面未提及数据导出、免费文件是否带 Resume Genius 名称或任职确认。您可以在 <a href="https://resumegenius.com" target="_blank" rel="noopener noreferrer nofollow">Resume Genius 网站</a>自行核对。
+核查日期：2026 年 12 月 20 日。价格页面未提及数据导出、免费文件是否带 Resume Genius 名称或任职确认。您可以在 <a href="https://resumegenius.com" target="_blank" rel="noopener noreferrer nofollow">Resume Genius 网站</a>自行核对。
 
 | 项目 | Resume Genius | ClearHire | Resume Genius 来源页面 |
 | --- | --- | --- | --- |

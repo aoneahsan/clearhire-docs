@@ -1,11 +1,11 @@
 ---
 id: novoresume
 title: "从 Novoresume 转到 ClearHire：迁移步骤与已核查事实"
-description: "从 Novoresume 转到 ClearHire：免费 Basic 版提供带品牌字样的单页 PDF。复制内容、制作多个版本，并请公司确认各段任职经历。事实核查于 2026 年 12 月 1 日。"
+description: "从 Novoresume 转到 ClearHire：免费 Basic 版提供带品牌字样的单页 PDF。复制内容、制作多个版本，并请公司确认各段任职经历。事实核查于 2026 年 12 月 20 日。"
 slug: /compare/novoresume
 sidebar_label: "Novoresume"
 last_update:
-  date: 2026-12-01
+  date: 2026-12-20
   author: ClearHire team
 ---
 
@@ -26,7 +26,7 @@ Novoresume 的免费 Basic 套餐不会到期，包含一份单页简历、八�
 
 ## Novoresume 自有页面说明了什么
 
-核查日期：2026 年 12 月 1 日。价格页面没有提及 Word 下载、数据导出或公司确认任职经历。您可以直接查看 <a href="https://novoresume.com" target="_blank" rel="noopener noreferrer nofollow">Novoresume 网站</a>核对。
+核查日期：2026 年 12 月 20 日。价格页面没有提及 Word 下载、数据导出或公司确认任职经历。您可以直接查看 <a href="https://novoresume.com" target="_blank" rel="noopener noreferrer nofollow">Novoresume 网站</a>核对。
 
 | 项目 | Novoresume | ClearHire | Novoresume 来源页面 |
 | --- | --- | --- | --- |
@@ -38,7 +38,7 @@ Novoresume 的免费 Basic 套餐不会到期，包含一份单页简历、八�
 | Novoresume 套餐 | 价格 | 说明 | 来源页面 |
 | --- | --- | --- | --- |
 | Basic | 每月 $0 | 免费套餐不会到期；PDF 带有 Novoresume 品牌字样 | <a href="https://novoresume.com/pricing" target="_blank" rel="noopener noreferrer nofollow">novoresume.com/pricing</a> |
-| Pro | 未公开价格 | 仅提供报价：一次性购买一、三或六个月；我们可读取的页面文字未列出金额 | <a href="https://novoresume.com/pricing" target="_blank" rel="noopener noreferrer nofollow">novoresume.com/pricing</a> |
+| Pro | 未公开价格 | 一次性购买一、三或六个月；我们可读取的页面文字未列出金额 | <a href="https://novoresume.com/pricing" target="_blank" rel="noopener noreferrer nofollow">novoresume.com/pricing</a> |
 
 ClearHire 方面见[付费套餐](/features/paid-plans)；完整比较见 [ClearHire 与 Novoresume](https://clearhire.aoneahsan.com/compare/novoresume)。
 

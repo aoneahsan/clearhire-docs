@@ -1,11 +1,11 @@
 ---
 id: linkedin-verifications
 title: "Passer de la vérification du lieu de travail LinkedIn à ClearHire : étapes et faits datés"
-description: "Le badge de vérification LinkedIn ne se transfère pas. Demandez une nouvelle confirmation sur ClearHire, en commençant par les postes déjà quittés, et affichez la réponse sur votre CV. Faits vérifiés le 1er décembre 2026."
+description: "Le badge de vérification LinkedIn ne se transfère pas. Demandez une nouvelle confirmation sur ClearHire, en commençant par les postes déjà quittés, et affichez la réponse sur votre CV. Faits vérifiés le 20 décembre 2026."
 slug: /compare/linkedin-verifications
 sidebar_label: "Vérification LinkedIn"
 last_update:
-  date: 2026-12-01
+  date: 2026-12-20
   author: L’équipe ClearHire
 ---
 
@@ -28,7 +28,7 @@ Le badge reste sur LinkedIn. Il ne se transfère pas : vous devez demander une n
 
 ## Ce qu’indique l’aide de LinkedIn
 
-Consultée le 1er décembre 2026. L’article ne précisait pas si les anciens employeurs sont couverts et ne mentionnait ni téléchargement PDF, ni avis publics sur les entreprises, ni avis des entreprises sur des personnes. Vérifiez sur <a href="https://www.linkedin.com/help/linkedin/answer/a1359065" target="_blank" rel="noopener noreferrer nofollow">la page de vérification LinkedIn</a>.
+Consultée le 20 décembre 2026. L’article ne précisait pas si les anciens employeurs sont couverts et ne mentionnait ni téléchargement PDF, ni avis publics sur les entreprises, ni avis des entreprises sur des personnes. Vérifiez sur <a href="https://www.linkedin.com/help/linkedin/answer/a1359065" target="_blank" rel="noopener noreferrer nofollow">la page de vérification LinkedIn</a>.
 
 | Critère | Vérification du lieu de travail LinkedIn | ClearHire | Page de LinkedIn |
 | --- | --- | --- | --- |

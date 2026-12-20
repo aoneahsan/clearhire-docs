@@ -1,11 +1,11 @@
 ---
 id: indeed-company-reviews
 title: "Indeed 公司评价与 ClearHire：两者有何不同，从哪里开始"
-description: "Indeed 公司评价是匿名的职场经历；ClearHire 评价与公司签字确认的任职经历关联。两者没有可迁移内容。事实核查于 2026 年 12 月 1 日。"
+description: "Indeed 公司评价是匿名的职场经历；ClearHire 评价与公司签字确认的任职经历关联。两者没有可迁移内容。事实核查于 2026 年 12 月 20 日。"
 slug: /compare/indeed-company-reviews
 sidebar_label: "Indeed 公司评价"
 last_update:
-  date: 2026-12-01
+  date: 2026-12-20
   author: ClearHire team
 ---
 
@@ -24,7 +24,7 @@ Indeed 上的评价会留在 Indeed。您不能将其带过来；匿名评价也
 
 ## Indeed 准则说明了什么
 
-核查日期：2026 年 12 月 1 日。准则没有提及公司评价个人或任职确认。您可以直接查看 <a href="https://www.indeed.com/help/job-seekers/articles/360046789111-company-reviews-best-practices-policies-and-guidelines" target="_blank" rel="noopener noreferrer nofollow">Indeed 公司评价准则</a>核对。
+核查日期：2026 年 12 月 20 日。准则没有提及公司评价个人或任职确认。您可以直接查看 <a href="https://www.indeed.com/help/job-seekers/articles/360046789111-company-reviews-best-practices-policies-and-guidelines" target="_blank" rel="noopener noreferrer nofollow">Indeed 公司评价准则</a>核对。
 
 | 项目 | Indeed 公司评价 | ClearHire | Indeed 来源页面 |
 | --- | --- | --- | --- |

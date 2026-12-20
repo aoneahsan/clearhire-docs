@@ -40,7 +40,7 @@ Consultée le 1er décembre 2026. Elle ne mentionnait ni filtre d’employeurs v
 
 | Formule Glassdoor for Employers | Prix | Précision | Page |
 | --- | --- | --- | --- |
-| Marque employeur et recrutement associé | Aucun prix public | Sur devis uniquement : aucun montant affiché ; la page invite à développer sa marque sur Glassdoor et à recruter avec Indeed | <a href="https://www.glassdoor.com/employers/" target="_blank" rel="noopener noreferrer nofollow">glassdoor.com/employers</a> |
+| Marque employeur et recrutement associé | Aucun prix public | Aucun montant affiché ; la page invite à développer sa marque sur Glassdoor et à recruter avec Indeed | <a href="https://www.glassdoor.com/employers/" target="_blank" rel="noopener noreferrer nofollow">glassdoor.com/employers</a> |
 
 Pour ClearHire, consultez [Formules payantes](/features/paid-plans). Comparaison détaillée : [ClearHire face à Glassdoor for Employers](https://clearhire.aoneahsan.com/compare/glassdoor-jobs).
 

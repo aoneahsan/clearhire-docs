@@ -1,11 +1,11 @@
 ---
 id: certn
 title: "Certn 与 ClearHire：两者有何不同，从哪里开始"
-description: "Certn 为雇主筛查候选人，联系前雇主核实职位名称和日期；ClearHire 将答复保存在求职者自己的记录上。两者没有可迁移内容。事实核查于 2026 年 12 月 1 日。"
+description: "Certn 为雇主筛查候选人，联系前雇主核实职位名称和日期；ClearHire 将答复保存在求职者自己的记录上。两者没有可迁移内容。事实核查于 2026 年 12 月 20 日。"
 slug: /compare/certn
 sidebar_label: "Certn"
 last_update:
-  date: 2026-12-01
+  date: 2026-12-20
   author: ClearHire team
 ---
 
@@ -24,7 +24,7 @@ Certn 的结果属于下单的雇主，不能迁移到 ClearHire。
 
 ## Certn 自有页面说明了什么
 
-核查日期：2026 年 12 月 1 日，来源为价格页面。页面没有提及免费套餐或公司评价。各行来源可在 <a href="https://certn.co" target="_blank" rel="noopener noreferrer nofollow">Certn 网站</a>查看。
+核查日期：2026 年 12 月 20 日，来源为价格页面。页面没有提及免费套餐或公司评价。各行来源可在 <a href="https://certn.co" target="_blank" rel="noopener noreferrer nofollow">Certn 网站</a>查看。
 
 | 项目 | Certn | ClearHire | Certn 来源页面 |
 | --- | --- | --- | --- |

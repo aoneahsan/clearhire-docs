@@ -1,11 +1,11 @@
 ---
 id: seek
 title: "Переход с SEEK на ClearHire: шаги и проверенные факты"
-description: "Используйте ClearHire вместе с SEEK: нанимайте в Австралии или Новой Зеландии через SEEK и размещайте вакансии здесь по опубликованной цене, с фильтром компаний, подтверждающих трудоустройство. Факты проверены 1 декабря 2026 года."
+description: "Используйте ClearHire вместе с SEEK: нанимайте в Австралии или Новой Зеландии через SEEK и размещайте вакансии здесь по опубликованной цене, с фильтром компаний, подтверждающих трудоустройство. Факты проверены 20 декабря 2026 года."
 slug: /compare/seek
 sidebar_label: "SEEK"
 last_update:
-  date: 2026-12-01
+  date: 2026-12-20
   author: ClearHire team
 ---
 
@@ -30,7 +30,7 @@ ClearHire публикует цену, позволяет размещать в�
 
 ## Что написано на сайте SEEK
 
-Страница объявлений прочитана 1 декабря 2026 года. Фильтр проверенных работодателей и подтверждение должностей на ней не упоминаются. Сверьте сведения с <a href="https://au.employer.seek.com" target="_blank" rel="noopener noreferrer nofollow">сайтом SEEK</a>.
+Страница объявлений прочитана 20 декабря 2026 года. Фильтр проверенных работодателей и подтверждение должностей на ней не упоминаются. Сверьте сведения с <a href="https://au.employer.seek.com" target="_blank" rel="noopener noreferrer nofollow">сайтом SEEK</a>.
 
 | Возможность | SEEK | ClearHire | Страница SEEK |
 | --- | --- | --- | --- |
@@ -38,7 +38,7 @@ ClearHire публикует цену, позволяет размещать в�
 
 | Тариф SEEK | Цена | Примечание | Страница |
 | --- | --- | --- | --- |
-| Вакансии Basic, Advanced, Premium | Публичной цены нет | Стоимость по запросу: уровни и их возможности перечислены, суммы на странице нет | <a href="https://au.employer.seek.com/products/jobads/" target="_blank" rel="noopener noreferrer nofollow">au.employer.seek.com/products/jobads</a> |
+| Вакансии Basic, Advanced, Premium | Публичной цены нет | Уровни и их возможности перечислены, суммы на странице нет | <a href="https://au.employer.seek.com/products/jobads/" target="_blank" rel="noopener noreferrer nofollow">au.employer.seek.com/products/jobads</a> |
 
 Стоимость ClearHire указана в разделе [Платные планы](/features/paid-plans). Сравнение: [ClearHire и SEEK](https://clearhire.aoneahsan.com/compare/seek).
 

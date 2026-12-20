@@ -1,17 +1,17 @@
 ---
 id: kickresume
 title: "Passer de Kickresume à ClearHire : étapes et faits datés"
-description: "Quitter Kickresume pour ClearHire : reprenez le texte du CV et des lettres, transférez les liens du site vers votre portfolio et faites confirmer vos postes. Informations vérifiées le 1er décembre 2026."
+description: "Quitter Kickresume pour ClearHire : reprenez le texte du CV et des lettres, transférez les liens du site vers votre portfolio et faites confirmer vos postes. Informations vérifiées le 20 décembre 2026."
 slug: /compare/kickresume
 sidebar_label: "Kickresume"
 last_update:
-  date: 2026-12-01
+  date: 2026-12-20
   author: Équipe ClearHire
 ---
 
 # Passer de Kickresume à ClearHire
 
-Kickresume propose un CV, des lettres de motivation assorties et un modèle de site personnel. Quatre modèles de CV sont gratuits, tout comme les téléchargements lorsque vous restez dans les options gratuites. L’offre annuelle revient à 8 $ par mois ; le 1er décembre 2026, une promotion temporaire de 57 % ramenait la première année à 41,28 $. Si vous cherchez un petit site personnel en complément du CV, c’est ce que Kickresume propose.
+Kickresume propose un CV, des lettres de motivation assorties et un modèle de site personnel. Quatre modèles de CV sont gratuits, tout comme les téléchargements lorsque vous restez dans les options gratuites. L’offre annuelle revient à 8 $ par mois, soit 96 $ tous les 12 mois. Si vous cherchez un petit site personnel en complément du CV, c’est ce que Kickresume propose.
 
 ClearHire indique ses formats de fichiers sur la page, propose des offres d’emploi filtrables selon les entreprises qui confirment les emplois et affiche les postes confirmés sur le CV. Son portfolio accueille des réalisations, liens et vidéos, mais ne fournit pas de modèle de site web.
 
@@ -27,7 +27,7 @@ ClearHire indique ses formats de fichiers sur la page, propose des offres d’em
 
 ## Ce qu’indiquent les pages de Kickresume
 
-Consultées le 1er décembre 2026. La page des tarifs ne précisait ni les formats de téléchargement, ni la présence éventuelle du nom Kickresume sur les fichiers gratuits, ni l’exportation des données ou la confirmation des postes. Comparez nos indications avec <a href="https://www.kickresume.com" target="_blank" rel="noopener noreferrer nofollow">le site de Kickresume</a>.
+Consultées le 20 décembre 2026. La page des tarifs ne précisait ni les formats de téléchargement, ni la présence éventuelle du nom Kickresume sur les fichiers gratuits, ni l’exportation des données ou la confirmation des postes. Comparez nos indications avec <a href="https://www.kickresume.com" target="_blank" rel="noopener noreferrer nofollow">le site de Kickresume</a>. Le 20 décembre 2026, une visite depuis les États-Unis affiche toujours 8 $, 18 $ et 24 $ par mois. L’offre limitée de 57 % ne figure plus sur la page.
 
 | Fonction | Kickresume | ClearHire | Page de Kickresume |
 | --- | --- | --- | --- |
@@ -38,9 +38,9 @@ Consultées le 1er décembre 2026. La page des tarifs ne précisait ni les forma
 | Offre Kickresume | Prix | Précision | Page |
 | --- | --- | --- | --- |
 | Free | 0 $ par mois | 4 modèles de CV gratuits ; téléchargements gratuits si vous utilisez uniquement les options de personnalisation gratuites | <a href="https://www.kickresume.com/en/pricing/" target="_blank" rel="noopener noreferrer nofollow">kickresume.com/en/pricing</a> |
-| Yearly | 8 $ par mois | Facturation annuelle. Promotion temporaire de 57 % le 1er décembre 2026 : 41,28 $ pour les 12 premiers mois | <a href="https://www.kickresume.com/en/pricing/" target="_blank" rel="noopener noreferrer nofollow">kickresume.com/en/pricing</a> |
-| Quarterly | 18 $ par mois | Facturation tous les 3 mois. Même promotion : 23,22 $ pour les 3 premiers mois | <a href="https://www.kickresume.com/en/pricing/" target="_blank" rel="noopener noreferrer nofollow">kickresume.com/en/pricing</a> |
-| Monthly | 24 $ par mois | Même promotion : 10,32 $ pour le premier mois | <a href="https://www.kickresume.com/en/pricing/" target="_blank" rel="noopener noreferrer nofollow">kickresume.com/en/pricing</a> |
+| Yearly | 8 $ par mois | Facturation annuelle : 96 $ tous les 12 mois | <a href="https://www.kickresume.com/en/pricing/" target="_blank" rel="noopener noreferrer nofollow">kickresume.com/en/pricing</a> |
+| Quarterly | 18 $ par mois | Facturation tous les 3 mois : 54 $ à chaque fois | <a href="https://www.kickresume.com/en/pricing/" target="_blank" rel="noopener noreferrer nofollow">kickresume.com/en/pricing</a> |
+| Monthly | 24 $ par mois | — | <a href="https://www.kickresume.com/en/pricing/" target="_blank" rel="noopener noreferrer nofollow">kickresume.com/en/pricing</a> |
 
 Pour ClearHire, consultez [Offres payantes](/features/paid-plans). Le comparatif complet : [ClearHire face à Kickresume](https://clearhire.aoneahsan.com/compare/kickresume).
 

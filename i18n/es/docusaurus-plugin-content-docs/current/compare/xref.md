@@ -1,11 +1,11 @@
 ---
 id: xref
 title: "Xref y ClearHire: diferencias y por dónde empezar"
-description: "Xref automatiza las referencias para empresas. Un registro de ClearHire pertenece a la persona, se confirma una vez y puede consultarlo un empleador posterior. No hay datos que trasladar. Consulta del 1 de diciembre de 2026."
+description: "Xref automatiza las referencias para empresas. Un registro de ClearHire pertenece a la persona, se confirma una vez y puede consultarlo un empleador posterior. No hay datos que trasladar. Consulta del 20 de diciembre de 2026."
 slug: /compare/xref
 sidebar_label: "Xref"
 last_update:
-  date: 2026-12-01
+  date: 2026-12-20
   author: El equipo de ClearHire
 ---
 
@@ -24,7 +24,7 @@ Las referencias de Xref se recogen para la empresa que las solicitó y permanece
 
 ## Qué dice la página de Xref
 
-Consultamos la página de precios el 1 de diciembre de 2026. No indicaba si cubre puestos anteriores ni mencionaba reseñas de empresas. Compruebe cada fila en el <a href="https://www.xref.com" target="_blank" rel="noopener noreferrer nofollow">sitio de Xref</a>.
+Consultamos la página de precios el 20 de diciembre de 2026. No indicaba si cubre puestos anteriores ni mencionaba reseñas de empresas. Compruebe cada fila en el <a href="https://www.xref.com" target="_blank" rel="noopener noreferrer nofollow">sitio de Xref</a>.
 
 | Tema | Xref | ClearHire | Página de Xref |
 | --- | --- | --- | --- |

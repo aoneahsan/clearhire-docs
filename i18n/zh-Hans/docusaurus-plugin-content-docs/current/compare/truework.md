@@ -1,11 +1,11 @@
 ---
 id: truework
 title: "Truework 与 ClearHire：两者有何不同，从哪里开始"
-description: "Truework 向贷款机构销售任职与收入核查；ClearHire 让当事人保存自己的任职记录。两者没有可迁移内容。事实核查于 2026 年 12 月 1 日。"
+description: "Truework 向贷款机构销售任职与收入核查；ClearHire 让当事人保存自己的任职记录。两者没有可迁移内容。事实核查于 2026 年 12 月 20 日。"
 slug: /compare/truework
 sidebar_label: "Truework"
 last_update:
-  date: 2026-12-01
+  date: 2026-12-20
   author: ClearHire team
 ---
 
@@ -24,7 +24,7 @@ Truework 的核实结果是贷款机构订购的报告，不属于借款人，�
 
 ## Truework 自有页面说明了什么
 
-核查日期：2026 年 12 月 1 日，来源为价格页面。页面没有提及免费套餐、是否涵盖过去的任职经历或公司评价。各行来源可在 <a href="https://www.truework.com" target="_blank" rel="noopener noreferrer nofollow">Truework 网站</a>查看。
+核查日期：2026 年 12 月 20 日，来源为价格页面。页面没有提及免费套餐、是否涵盖过去的任职经历或公司评价。各行来源可在 <a href="https://www.truework.com" target="_blank" rel="noopener noreferrer nofollow">Truework 网站</a>查看。
 
 | 项目 | Truework | ClearHire | Truework 来源页面 |
 | --- | --- | --- | --- |

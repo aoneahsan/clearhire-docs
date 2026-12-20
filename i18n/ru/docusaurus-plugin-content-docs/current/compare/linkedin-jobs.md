@@ -1,11 +1,11 @@
 ---
 id: linkedin-jobs
 title: "Переход с LinkedIn Jobs на ClearHire: шаги и проверенные факты"
-description: "Используйте ClearHire вместе с LinkedIn Jobs: разместите вакансию здесь по опубликованной цене, оставьте LinkedIn для связей и отслеживайте отклики с обеих площадок в одном списке. Факты проверены 1 декабря 2026 года."
+description: "Используйте ClearHire вместе с LinkedIn Jobs: разместите вакансию здесь по опубликованной цене, оставьте LinkedIn для связей и отслеживайте отклики с обеих площадок в одном списке. Факты проверены 20 декабря 2026 года."
 slug: /compare/linkedin-jobs
 sidebar_label: "LinkedIn Jobs"
 last_update:
-  date: 2026-12-01
+  date: 2026-12-20
   author: ClearHire team
 ---
 
@@ -31,7 +31,7 @@ ClearHire публикует цену, даёт соискателям филь�
 
 ## Что написано на сайте LinkedIn
 
-Страница прочитана 1 декабря 2026 года. На странице размещения вакансий не упоминались фильтр проверенных работодателей и подтверждение должностей. Проверка места работы в LinkedIn — отдельная функция; для неё есть [своё руководство](/compare/linkedin-verifications). Проверьте любую строку на <a href="https://business.linkedin.com/talent-solutions/post-jobs" target="_blank" rel="noopener noreferrer nofollow">сайте LinkedIn Jobs</a>.
+Страница прочитана 20 декабря 2026 года. На странице размещения вакансий не упоминались фильтр проверенных работодателей и подтверждение должностей. Проверка места работы в LinkedIn — отдельная функция; для неё есть [своё руководство](/compare/linkedin-verifications). Проверьте любую строку на <a href="https://business.linkedin.com/talent-solutions/post-jobs" target="_blank" rel="noopener noreferrer nofollow">сайте LinkedIn Jobs</a>.
 
 | Возможность | LinkedIn Jobs | ClearHire | Страница LinkedIn Jobs |
 | --- | --- | --- | --- |
@@ -39,7 +39,7 @@ ClearHire публикует цену, даёт соискателям филь�
 
 | Тариф LinkedIn Jobs | Цена | Примечание | Страница |
 | --- | --- | --- | --- |
-| Размещение вакансии | Публичной цены нет | Стоимость по запросу: зависит от потребностей в найме | <a href="https://business.linkedin.com/talent-solutions/post-jobs" target="_blank" rel="noopener noreferrer nofollow">business.linkedin.com/…</a> |
+| Размещение вакансии | Публичной цены нет | Зависит от потребностей в найме | <a href="https://business.linkedin.com/talent-solutions/post-jobs" target="_blank" rel="noopener noreferrer nofollow">business.linkedin.com/…</a> |
 
 Сравнение: [ClearHire и LinkedIn Jobs](https://clearhire.aoneahsan.com/compare/linkedin-jobs).
 

@@ -1,11 +1,11 @@
 ---
 id: rezi
 title: "从 Rezi 转到 ClearHire：迁移步骤与已核查事实"
-description: "从 Rezi 转到 ClearHire：使用三次免费 PDF 下载中的一次，保留您喜欢的 AI 撰写要点，再请公司确认每段任职经历。事实核查于 2026 年 12 月 1 日。"
+description: "从 Rezi 转到 ClearHire：使用三次免费 PDF 下载中的一次，保留您喜欢的 AI 撰写要点，再请公司确认每段任职经历。事实核查于 2026 年 12 月 20 日。"
 slug: /compare/rezi
 sidebar_label: "Rezi"
 last_update:
-  date: 2026-12-01
+  date: 2026-12-20
   author: ClearHire team
 ---
 
@@ -26,7 +26,7 @@ Rezi 可以替您撰写内容：AI 简历要点、AI 面试，以及不限数量
 
 ## Rezi 自有页面说明了什么
 
-核查日期：2026 年 12 月 1 日。价格页面未提及数据导出、免费下载是否带 Rezi 名称或任职确认。各行来源可在 <a href="https://www.rezi.ai" target="_blank" rel="noopener noreferrer nofollow">Rezi 网站</a>查看。
+核查日期：2026 年 12 月 20 日。价格页面未提及数据导出、免费下载是否带 Rezi 名称或任职确认。各行来源可在 <a href="https://www.rezi.ai" target="_blank" rel="noopener noreferrer nofollow">Rezi 网站</a>查看。
 
 | 项目 | Rezi | ClearHire | Rezi 来源页面 |
 | --- | --- | --- | --- |

@@ -1,11 +1,11 @@
 ---
 id: visualcv
 title: "从 VisualCV 转到 ClearHire：迁移步骤与已核查事实"
-description: "从 VisualCV 转到 ClearHire：从制作器取得 Word 文件，已发给别人的在线链接先保持有效，再请公司确认各段任职经历。事实核查于 2026 年 12 月 1 日。"
+description: "从 VisualCV 转到 ClearHire：从制作器取得 Word 文件，已发给别人的在线链接先保持有效，再请公司确认各段任职经历。事实核查于 2026 年 12 月 20 日。"
 slug: /compare/visualcv
 sidebar_label: "VisualCV"
 last_update:
-  date: 2026-12-01
+  date: 2026-12-20
   author: ClearHire team
 ---
 
@@ -26,7 +26,7 @@ ClearHire 从另一端开始：您只录入一次任职经历，请曾任职的�
 
 ## VisualCV 自有页面说明了什么
 
-核查日期：2026 年 12 月 1 日。页面未提及 JSON、HTML、Markdown 或 XML 导出、免费文件是否带 VisualCV 名称、申请追踪器或任职确认，因此我们没有将这些项目擅自标为“否”。您可以在 <a href="https://www.visualcv.com" target="_blank" rel="noopener noreferrer nofollow">VisualCV 网站</a>自行核对。
+核查日期：2026 年 12 月 20 日。页面未提及 JSON、HTML、Markdown 或 XML 导出、免费文件是否带 VisualCV 名称、申请追踪器或任职确认，因此我们没有将这些项目擅自标为“否”。您可以在 <a href="https://www.visualcv.com" target="_blank" rel="noopener noreferrer nofollow">VisualCV 网站</a>自行核对。 2026 年 12 月 20 日，制作工具页面拒绝了我们的读取；取自该页面的事实读取于 12 月 1 日。
 
 | 项目 | VisualCV | ClearHire | VisualCV 来源页面 |
 | --- | --- | --- | --- |

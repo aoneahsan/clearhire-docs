@@ -1,11 +1,11 @@
 ---
 id: flowcv
 title: "FlowCV से ClearHire पर आना: चरण और दिनांक सहित तथ्य"
-description: "FlowCV से ClearHire पर आना: वहाँ का मुफ़्त PDF बिना ब्रांडिंग निकलता है; यहाँ Free पर एक पंक्ति आती है। रिज़्यूमे, पत्र और दर्ज नौकरियाँ लाने के चरण। तथ्य 1 दिसंबर 2026 को जाँचे गए।"
+description: "FlowCV से ClearHire पर आना: वहाँ का मुफ़्त PDF बिना ब्रांडिंग निकलता है; यहाँ Free पर एक पंक्ति आती है। रिज़्यूमे, पत्र और दर्ज नौकरियाँ लाने के चरण। तथ्य 20 दिसंबर 2026 को जाँचे गए।"
 slug: /compare/flowcv
 sidebar_label: "FlowCV"
 last_update:
-  date: 2026-12-01
+  date: 2026-12-20
   author: ClearHire team
 ---
 
@@ -27,7 +27,7 @@ FlowCV का मुफ़्त प्लान एक खास मामल�
 
 ## FlowCV के पृष्ठों पर क्या लिखा है
 
-1 दिसंबर 2026 को पढ़ा गया। मूल्य पृष्ठ पर Word डाउनलोड, डेटा निर्यात या पद की पुष्टि का ज़िक्र नहीं था। हर पंक्ति <a href="https://flowcv.com" target="_blank" rel="noopener noreferrer nofollow">FlowCV की साइट</a> पर स्वयं जाँचें।
+20 दिसंबर 2026 को पढ़ा गया। मूल्य पृष्ठ पर Word डाउनलोड, डेटा निर्यात या पद की पुष्टि का ज़िक्र नहीं था। हर पंक्ति <a href="https://flowcv.com" target="_blank" rel="noopener noreferrer nofollow">FlowCV की साइट</a> पर स्वयं जाँचें।
 
 | क्या | FlowCV | ClearHire | FlowCV का पृष्ठ |
 | --- | --- | --- | --- |

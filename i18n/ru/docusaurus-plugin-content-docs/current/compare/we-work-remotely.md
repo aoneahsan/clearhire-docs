@@ -1,11 +1,11 @@
 ---
 id: we-work-remotely
 title: "Переход с We Work Remotely на ClearHire: шаги и проверенные факты"
-description: "Используйте ClearHire вместе с We Work Remotely: разместите вакансию здесь без платы за объявление и дайте соискателям фильтр компаний, отвечающих на запросы. Факты проверены 1 декабря 2026 года."
+description: "Используйте ClearHire вместе с We Work Remotely: разместите вакансию здесь без платы за объявление и дайте соискателям фильтр компаний, отвечающих на запросы. Факты проверены 20 декабря 2026 года."
 slug: /compare/we-work-remotely
 sidebar_label: "We Work Remotely"
 last_update:
-  date: 2026-12-01
+  date: 2026-12-20
   author: ClearHire team
 ---
 
@@ -30,7 +30,7 @@ We Work Remotely — давно работающая площадка удалё
 
 ## Что написано на сайте We Work Remotely
 
-Страница тарифов прочитана 1 декабря 2026 года. Фильтр подтверждённых работодателей и подтверждение должностей на ней не упоминались. При желании проверьте сведения на <a href="https://weworkremotely.com" target="_blank" rel="noopener noreferrer nofollow">сайте We Work Remotely</a>.
+Страница тарифов прочитана 20 декабря 2026 года. Фильтр подтверждённых работодателей и подтверждение должностей на ней не упоминались. При желании проверьте сведения на <a href="https://weworkremotely.com" target="_blank" rel="noopener noreferrer nofollow">сайте We Work Remotely</a>. 20 декабря 2026 года страница показывала части посетителей Quarterly Hiring Plan от $99 каждые 30 дней вместо годового плана. Для пакетных вакансий по-прежнему показывалось $134,55 вместо $179,40.
 
 | Возможность | We Work Remotely | ClearHire | Страница We Work Remotely |
 | --- | --- | --- | --- |
@@ -39,7 +39,7 @@ We Work Remotely — давно работающая площадка удалё
 | Тариф We Work Remotely | Цена | Примечание | Страница |
 | --- | --- | --- | --- |
 | Standard Job Post | $299 за вакансию | — | <a href="https://weworkremotely.com/remote-jobs/find-your-plan" target="_blank" rel="noopener noreferrer nofollow">weworkremotely.com/…</a> |
-| Bulk Job Posts | $179,40 за вакансию | От $179,40; использовать в течение 12 месяцев. Акция Black Friday указывала $134,55 за вакансию до 4 декабря 2026 года | <a href="https://weworkremotely.com/remote-jobs/find-your-plan" target="_blank" rel="noopener noreferrer nofollow">weworkremotely.com/…</a> |
+| Bulk Job Posts | $179,40 за вакансию | От $179,40; использовать в течение 12 месяцев. 20 декабря 2026 года страница показывала вместо этого $134,55 за вакансию | <a href="https://weworkremotely.com/remote-jobs/find-your-plan" target="_blank" rel="noopener noreferrer nofollow">weworkremotely.com/…</a> |
 | Annual Hiring Plan | $49,99 за 30 дней | Подписка: одна вакансия публикуется на 12 месяцев, её можно заменять каждые 30 дней | <a href="https://weworkremotely.com/remote-jobs/find-your-plan" target="_blank" rel="noopener noreferrer nofollow">weworkremotely.com/…</a> |
 
 Наши цены: [Платные планы](/features/paid-plans). Сравнение: [ClearHire и We Work Remotely](https://clearhire.aoneahsan.com/compare/we-work-remotely).

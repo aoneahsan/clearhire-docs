@@ -1,11 +1,11 @@
 ---
 id: xref
 title: "Xref et ClearHire : différences et premiers pas"
-description: "Xref automatise le contrôle des références pour les employeurs ; un enregistrement ClearHire appartient à la personne, est confirmé une fois et peut être lu par ses futurs employeurs. Aucun transfert possible. Faits vérifiés le 1er décembre 2026."
+description: "Xref automatise le contrôle des références pour les employeurs ; un enregistrement ClearHire appartient à la personne, est confirmé une fois et peut être lu par ses futurs employeurs. Aucun transfert possible. Faits vérifiés le 20 décembre 2026."
 slug: /compare/xref
 sidebar_label: "Xref"
 last_update:
-  date: 2026-12-01
+  date: 2026-12-20
   author: L’équipe ClearHire
 ---
 
@@ -24,7 +24,7 @@ Les références recueillies par Xref sont destinées à l’employeur qui les a
 
 ## Ce qu’indique la page de Xref
 
-Page de tarifs consultée le 1er décembre 2026. Elle ne précisait pas si les anciens postes sont couverts et ne mentionnait pas d’avis sur les entreprises. Vérifiez les lignes sur <a href="https://www.xref.com" target="_blank" rel="noopener noreferrer nofollow">le site de Xref</a>.
+Page de tarifs consultée le 20 décembre 2026. Elle ne précisait pas si les anciens postes sont couverts et ne mentionnait pas d’avis sur les entreprises. Vérifiez les lignes sur <a href="https://www.xref.com" target="_blank" rel="noopener noreferrer nofollow">le site de Xref</a>.
 
 | Critère | Xref | ClearHire | Page de Xref |
 | --- | --- | --- | --- |

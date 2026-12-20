@@ -1,11 +1,11 @@
 ---
 id: seek-pass
 title: "Pasar de SEEK Pass Career History a ClearHire: pasos y datos fechados"
-description: "La marca de SEEK Pass Career History no se traslada. Consulte de nuevo a la empresa en ClearHire, también por puestos anteriores, y comparta la respuesta con su currículum. Consulta del 1 de diciembre de 2026."
+description: "La marca de SEEK Pass Career History no se traslada. Consulte de nuevo a la empresa en ClearHire, también por puestos anteriores, y comparta la respuesta con su currículum. Consulta del 20 de diciembre de 2026."
 slug: /compare/seek-pass
 sidebar_label: "SEEK Pass, Career History"
 last_update:
-  date: 2026-12-01
+  date: 2026-12-20
   author: El equipo de ClearHire
 ---
 
@@ -27,7 +27,7 @@ La credencial de SEEK Pass pertenece a SEEK. No se traslada.
 
 ## Qué dice la página de SEEK Pass
 
-Consultada el 1 de diciembre de 2026. No indicaba si cubre puestos anteriores ni mencionaba reseñas públicas de empresas. Compruebe los datos en el <a href="https://seekpass.co/credentials/career-history" target="_blank" rel="noopener noreferrer nofollow">sitio de SEEK Pass Career History</a>.
+Consultada el 20 de diciembre de 2026. No indicaba si cubre puestos anteriores ni mencionaba reseñas públicas de empresas. Compruebe los datos en el <a href="https://seekpass.co/credentials/career-history" target="_blank" rel="noopener noreferrer nofollow">sitio de SEEK Pass Career History</a>.
 
 | Tema | SEEK Pass Career History | ClearHire | Página de SEEK Pass |
 | --- | --- | --- | --- |

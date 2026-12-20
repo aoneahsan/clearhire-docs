@@ -1,11 +1,11 @@
 ---
 id: resume-genius
 title: "Pasar de Resume Genius a ClearHire: pasos y datos fechados"
-description: "Resume Genius descarga el currículum gratuito en TXT y la carta gratuita en Word. Traiga ambos a ClearHire y solicite la confirmación de cada empleo. Datos comprobados el 1 de diciembre de 2026."
+description: "Resume Genius descarga el currículum gratuito en TXT y la carta gratuita en Word. Traiga ambos a ClearHire y solicite la confirmación de cada empleo. Datos comprobados el 20 de diciembre de 2026."
 slug: /compare/resume-genius
 sidebar_label: "Resume Genius"
 last_update:
-  date: 2026-12-01
+  date: 2026-12-20
   author: ClearHire team
 ---
 
@@ -27,7 +27,7 @@ Si le gusta partir de un ejemplo ya redactado, allí encontrará muchos. ClearHi
 
 ## Qué dicen las páginas de Resume Genius
 
-Las consultamos el 1 de diciembre de 2026. La página de precios no mencionaba exportaciones de datos, si los archivos gratuitos llevan su marca ni la confirmación de empleos. Puede comprobar cada fila en <a href="https://resumegenius.com" target="_blank" rel="noopener noreferrer nofollow">el sitio de Resume Genius</a>.
+Las consultamos el 20 de diciembre de 2026. La página de precios no mencionaba exportaciones de datos, si los archivos gratuitos llevan su marca ni la confirmación de empleos. Puede comprobar cada fila en <a href="https://resumegenius.com" target="_blank" rel="noopener noreferrer nofollow">el sitio de Resume Genius</a>.
 
 | Característica | Resume Genius | ClearHire | Página de Resume Genius |
 | --- | --- | --- | --- |

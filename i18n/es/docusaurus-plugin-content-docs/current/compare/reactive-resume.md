@@ -1,11 +1,11 @@
 ---
 id: reactive-resume
 title: "Pasar de Reactive Resume a ClearHire: pasos y datos fechados"
-description: "La exportación JSON de Reactive Resume no se importa aquí: copie desde el archivo Word. Conserve su instalación propia si la usa. Datos comprobados el 1 de diciembre de 2026."
+description: "La exportación JSON de Reactive Resume no se importa aquí: copie desde el archivo Word. Conserve su instalación propia si la usa. Datos comprobados el 20 de diciembre de 2026."
 slug: /compare/reactive-resume
 sidebar_label: "Reactive Resume"
 last_update:
-  date: 2026-12-01
+  date: 2026-12-20
   author: ClearHire team
 ---
 
@@ -28,7 +28,7 @@ Si quiere alojar la herramienta usted mismo y controlar todos los datos, Reactiv
 
 ## Qué dicen las páginas de Reactive Resume
 
-Consultamos su página principal el 1 de diciembre de 2026. No indicaba si los archivos llevan una línea del proveedor ni mencionaba la confirmación de empleos. Puede comprobar cada fila en <a href="https://rxresu.me" target="_blank" rel="noopener noreferrer nofollow">el sitio de Reactive Resume</a>.
+Consultamos su página principal el 20 de diciembre de 2026. No indicaba si los archivos llevan una línea del proveedor ni mencionaba la confirmación de empleos. Puede comprobar cada fila en <a href="https://rxresu.me" target="_blank" rel="noopener noreferrer nofollow">el sitio de Reactive Resume</a>.
 
 | Característica | Reactive Resume | ClearHire | Página de Reactive Resume |
 | --- | --- | --- | --- |

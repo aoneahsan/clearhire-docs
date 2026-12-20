@@ -1,11 +1,11 @@
 ---
 id: seek
 title: "从 SEEK 转到 ClearHire：迁移步骤与已核查事实"
-description: "将 ClearHire 与 SEEK 配合使用：在澳大利亚或新西兰继续通过 SEEK 招聘，也可按公开价格在这里发布，并让候选人使用已核实公司筛选。事实核查于 2026 年 12 月 1 日。"
+description: "将 ClearHire 与 SEEK 配合使用：在澳大利亚或新西兰继续通过 SEEK 招聘，也可按公开价格在这里发布，并让候选人使用已核实公司筛选。事实核查于 2026 年 12 月 20 日。"
 slug: /compare/seek
 sidebar_label: "SEEK"
 last_update:
-  date: 2026-12-01
+  date: 2026-12-20
   author: ClearHire team
 ---
 
@@ -30,7 +30,7 @@ ClearHire 公开价格，允许您发布职位，并让候选人筛选愿意确�
 
 ## SEEK 自有页面说明了什么
 
-核查日期：2026 年 12 月 1 日，来源为职位广告页面。页面没有提及已核实雇主筛选或任职确认。您可以对照 <a href="https://au.employer.seek.com" target="_blank" rel="noopener noreferrer nofollow">SEEK 网站</a>核查。
+核查日期：2026 年 12 月 20 日，来源为职位广告页面。页面没有提及已核实雇主筛选或任职确认。您可以对照 <a href="https://au.employer.seek.com" target="_blank" rel="noopener noreferrer nofollow">SEEK 网站</a>核查。
 
 | 项目 | SEEK | ClearHire | SEEK 来源页面 |
 | --- | --- | --- | --- |
@@ -38,7 +38,7 @@ ClearHire 公开价格，允许您发布职位，并让候选人筛选愿意确�
 
 | SEEK 方案 | 价格 | 说明 | 来源页面 |
 | --- | --- | --- | --- |
-| Basic、Advanced、Premium 职位广告 | 未公开价格 | 仅提供报价：页面列出档位及功能，未列出金额 | <a href="https://au.employer.seek.com/products/jobads/" target="_blank" rel="noopener noreferrer nofollow">au.employer.seek.com/products/jobads</a> |
+| Basic、Advanced、Premium 职位广告 | 未公开价格 | 页面列出档位及功能，未列出金额 | <a href="https://au.employer.seek.com/products/jobads/" target="_blank" rel="noopener noreferrer nofollow">au.employer.seek.com/products/jobads</a> |
 
 ClearHire 的价格见[付费套餐](/features/paid-plans)。并排比较见 [ClearHire 与 SEEK](https://clearhire.aoneahsan.com/compare/seek)。
 

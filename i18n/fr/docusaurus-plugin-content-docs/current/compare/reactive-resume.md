@@ -1,11 +1,11 @@
 ---
 id: reactive-resume
 title: "Passer de Reactive Resume à ClearHire : étapes et faits datés"
-description: "Pour quitter Reactive Resume : son export JSON ne se charge pas ici, alors copiez le texte du fichier Word. Conservez votre installation personnelle si vous en avez une. Faits vérifiés le 1er décembre 2026."
+description: "Pour quitter Reactive Resume : son export JSON ne se charge pas ici, alors copiez le texte du fichier Word. Conservez votre installation personnelle si vous en avez une. Faits vérifiés le 20 décembre 2026."
 slug: /compare/reactive-resume
 sidebar_label: "Reactive Resume"
 last_update:
-  date: 2026-12-01
+  date: 2026-12-20
   author: L’équipe ClearHire
 ---
 
@@ -28,7 +28,7 @@ Si vous voulez faire fonctionner le créateur de CV sur votre propre machine et 
 
 ## Ce qu’indiquent les pages de Reactive Resume
 
-Page d’accueil consultée le 1er décembre 2026. Elle ne précisait pas si ses fichiers portent une mention du service et ne mentionnait pas de confirmation de poste par une autre personne. Les sources figurent sur <a href="https://rxresu.me" target="_blank" rel="noopener noreferrer nofollow">le site de Reactive Resume</a>.
+Page d’accueil consultée le 20 décembre 2026. Elle ne précisait pas si ses fichiers portent une mention du service et ne mentionnait pas de confirmation de poste par une autre personne. Les sources figurent sur <a href="https://rxresu.me" target="_blank" rel="noopener noreferrer nofollow">le site de Reactive Resume</a>.
 
 | Critère | Reactive Resume | ClearHire | Page de Reactive Resume |
 | --- | --- | --- | --- |

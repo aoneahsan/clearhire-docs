@@ -1,11 +1,11 @@
 ---
 id: livecareer
 title: "Passer de LiveCareer à ClearHire : étapes et faits datés"
-description: "Pour quitter LiveCareer : la version gratuite télécharge en TXT, l’essai ajoute PDF, Word et RTF. Reprenez le texte et faites confirmer vos postes. Faits vérifiés le 1er décembre 2026."
+description: "Pour quitter LiveCareer : la version gratuite télécharge en TXT, l’essai ajoute PDF, Word et RTF. Reprenez le texte et faites confirmer vos postes. Faits vérifiés le 20 décembre 2026."
 slug: /compare/livecareer
 sidebar_label: "LiveCareer"
 last_update:
-  date: 2026-12-01
+  date: 2026-12-20
   author: L’équipe ClearHire
 ---
 
@@ -26,7 +26,7 @@ Si vous payez déjà LiveCareer et avez besoin d’un fichier RTF, rester peut �
 
 ## Ce qu’indiquent les pages de LiveCareer
 
-Consultées le 1er décembre 2026. La page des tarifs ne mentionnait ni export de données, ni présence du nom LiveCareer sur les fichiers gratuits, ni lettres de motivation, ni confirmation des postes. Les sources figurent sur <a href="https://www.livecareer.com" target="_blank" rel="noopener noreferrer nofollow">le site de LiveCareer</a>.
+Consultées le 20 décembre 2026. La page des tarifs ne mentionnait ni export de données, ni présence du nom LiveCareer sur les fichiers gratuits, ni lettres de motivation, ni confirmation des postes. Les sources figurent sur <a href="https://www.livecareer.com" target="_blank" rel="noopener noreferrer nofollow">le site de LiveCareer</a>.
 
 | Critère | LiveCareer | ClearHire | Page de LiveCareer |
 | --- | --- | --- | --- |

@@ -1,11 +1,11 @@
 ---
 id: teal
 title: "从 Teal 转到 ClearHire：迁移步骤与已核查事实"
-description: "从 Teal 转到 ClearHire 时，请仔细迁移追踪器：带来仍在进行的申请，选定一份主简历，再请公司确认任职经历。事实核查于 2026 年 12 月 1 日。"
+description: "从 Teal 转到 ClearHire 时，请仔细迁移追踪器：带来仍在进行的申请，选定一份主简历，再请公司确认任职经历。事实核查于 2026 年 12 月 20 日。"
 slug: /compare/teal
 sidebar_label: "Teal"
 last_update:
-  date: 2026-12-01
+  date: 2026-12-20
   author: ClearHire team
 ---
 
@@ -27,7 +27,7 @@ Teal 将简历制作器与职位追踪器放在一起，并可针对每份职位
 
 ## Teal 自有页面说明了什么
 
-核查日期：2026 年 12 月 1 日。Teal 价格页面介绍追踪器和不限数量的简历，但未列出 PDF 或 Word 下载、数据导出、求职信、免费文件是否带 Teal 名称，或任职确认。您可以直接查看 <a href="https://www.tealhq.com" target="_blank" rel="noopener noreferrer nofollow">Teal 网站</a>核对。
+核查日期：2026 年 12 月 20 日。Teal 价格页面介绍追踪器和不限数量的简历，但未列出 PDF 或 Word 下载、数据导出、求职信、免费文件是否带 Teal 名称，或任职确认。您可以直接查看 <a href="https://www.tealhq.com" target="_blank" rel="noopener noreferrer nofollow">Teal 网站</a>核对。
 
 | 项目 | Teal | ClearHire | Teal 来源页面 |
 | --- | --- | --- | --- |

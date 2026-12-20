@@ -1,11 +1,11 @@
 ---
 id: himalayas
 title: "从 Himalayas 转到 ClearHire：迁移步骤与已核查事实"
-description: "将 ClearHire 与 Himalayas 配合使用：远程雇主也能在这里发布职位，求职者可以筛选愿意确认任职经历的公司。事实核查于 2026 年 12 月 1 日。"
+description: "将 ClearHire 与 Himalayas 配合使用：远程雇主也能在这里发布职位，求职者可以筛选愿意确认任职经历的公司。事实核查于 2026 年 12 月 20 日。"
 slug: /compare/himalayas
 sidebar_label: "Himalayas"
 last_update:
-  date: 2026-12-01
+  date: 2026-12-20
   author: ClearHire team
 ---
 
@@ -30,7 +30,7 @@ Himalayas 是远程职位平台。填好公司资料后即可免费发布职位�
 
 ## Himalayas 自有页面说明了什么
 
-核查日期：2026 年 12 月 1 日，来源为价格页面。页面没有提及已核实雇主筛选或任职确认。您可以对照 <a href="https://himalayas.app" target="_blank" rel="noopener noreferrer nofollow">Himalayas 网站</a>核查。
+核查日期：2026 年 12 月 20 日，来源为价格页面。页面没有提及已核实雇主筛选或任职确认。您可以对照 <a href="https://himalayas.app" target="_blank" rel="noopener noreferrer nofollow">Himalayas 网站</a>核查。
 
 | 项目 | Himalayas | ClearHire | Himalayas 来源页面 |
 | --- | --- | --- | --- |

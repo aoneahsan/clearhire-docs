@@ -1,11 +1,11 @@
 ---
 id: wellfound
 title: "从 Wellfound 转到 ClearHire：迁移步骤与已核查事实"
-description: "将 ClearHire 与 Wellfound 配合使用：初创公司可以在两边发布职位，候选人则能筛选愿意确认任职经历的公司。事实核查于 2026 年 12 月 1 日。"
+description: "将 ClearHire 与 Wellfound 配合使用：初创公司可以在两边发布职位，候选人则能筛选愿意确认任职经历的公司。事实核查于 2026 年 12 月 20 日。"
 slug: /compare/wellfound
 sidebar_label: "Wellfound"
 last_update:
-  date: 2026-12-01
+  date: 2026-12-20
   author: ClearHire team
 ---
 
@@ -31,7 +31,7 @@ ClearHire 适合想筛选愿意确认任职经历的公司，并带着经公司�
 
 ## Wellfound 自有页面说明了什么
 
-核查日期：2026 年 12 月 1 日，来源为招聘价格页面。页面没有提及已核实雇主筛选或任职确认。各行来源可在 <a href="https://wellfound.com" target="_blank" rel="noopener noreferrer nofollow">Wellfound 网站</a>查看。
+核查日期：2026 年 12 月 20 日，来源为招聘价格页面。页面没有提及已核实雇主筛选或任职确认。各行来源可在 <a href="https://wellfound.com" target="_blank" rel="noopener noreferrer nofollow">Wellfound 网站</a>查看。
 
 | 项目 | Wellfound | ClearHire | Wellfound 来源页面 |
 | --- | --- | --- | --- |

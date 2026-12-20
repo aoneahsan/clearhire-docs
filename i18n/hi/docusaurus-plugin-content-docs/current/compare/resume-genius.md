@@ -1,11 +1,11 @@
 ---
 id: resume-genius
 title: "Resume Genius से ClearHire पर आना: चरण और दिनांक सहित तथ्य"
-description: "Resume Genius से ClearHire पर आना: मुफ़्त रिज़्यूमे TXT में और मुफ़्त कवर लेटर Word में मिलता है। दोनों लाएँ और हर पद की पुष्टि कराएँ। तथ्य 1 दिसंबर 2026 को जाँचे गए।"
+description: "Resume Genius से ClearHire पर आना: मुफ़्त रिज़्यूमे TXT में और मुफ़्त कवर लेटर Word में मिलता है। दोनों लाएँ और हर पद की पुष्टि कराएँ। तथ्य 20 दिसंबर 2026 को जाँचे गए।"
 slug: /compare/resume-genius
 sidebar_label: "Resume Genius"
 last_update:
-  date: 2026-12-01
+  date: 2026-12-20
   author: ClearHire team
 ---
 
@@ -27,7 +27,7 @@ Resume Genius में शुरू करने के लिए सैकड�
 
 ## Resume Genius के पृष्ठों पर क्या लिखा है
 
-1 दिसंबर 2026 को पढ़ा गया। मूल्य पृष्ठ पर डेटा निर्यात, मुफ़्त दस्तावेज़ पर Resume Genius का नाम या पद की पुष्टि का ज़िक्र नहीं था। हर पंक्ति <a href="https://resumegenius.com" target="_blank" rel="noopener noreferrer nofollow">Resume Genius की साइट</a> पर स्वयं जाँचें।
+20 दिसंबर 2026 को पढ़ा गया। मूल्य पृष्ठ पर डेटा निर्यात, मुफ़्त दस्तावेज़ पर Resume Genius का नाम या पद की पुष्टि का ज़िक्र नहीं था। हर पंक्ति <a href="https://resumegenius.com" target="_blank" rel="noopener noreferrer nofollow">Resume Genius की साइट</a> पर स्वयं जाँचें।
 
 | क्या | Resume Genius | ClearHire | Resume Genius का पृष्ठ |
 | --- | --- | --- | --- |

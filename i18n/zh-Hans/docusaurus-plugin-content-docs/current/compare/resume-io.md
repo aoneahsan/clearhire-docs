@@ -1,11 +1,11 @@
 ---
 id: resume-io
 title: "从 resume.io 转到 ClearHire：迁移步骤与已核查事实"
-description: "从 resume.io 转到 ClearHire：保存 TXT 或试用期内的 PDF，留意每四周续费，将任职经历粘贴过来并请公司确认。事实核查于 2026 年 12 月 1 日。"
+description: "从 resume.io 转到 ClearHire：保存 TXT 或试用期内的 PDF，留意每四周续费，将任职经历粘贴过来并请公司确认。事实核查于 2026 年 12 月 20 日。"
 slug: /compare/resume-io
 sidebar_label: "resume.io"
 last_update:
-  date: 2026-12-01
+  date: 2026-12-20
   author: ClearHire team
 ---
 
@@ -26,7 +26,7 @@ resume.io 可以很快制作出精致模板，并通过短期试用销售：七�
 
 ## resume.io 自有页面说明了什么
 
-核查日期：2026 年 12 月 1 日。价格页面未说明能否下载 Word、是否有数据导出、免费下载文件是否带 resume.io 名称，或是否有人确认任职经历。您可以直接查看 <a href="https://resume.io" target="_blank" rel="noopener noreferrer nofollow">resume.io 网站</a>核对。
+核查日期：2026 年 12 月 20 日。价格页面未说明能否下载 Word、是否有数据导出、免费下载文件是否带 resume.io 名称，或是否有人确认任职经历。您可以直接查看 <a href="https://resume.io" target="_blank" rel="noopener noreferrer nofollow">resume.io 网站</a>核对。
 
 | 项目 | resume.io | ClearHire | resume.io 来源页面 |
 | --- | --- | --- | --- |

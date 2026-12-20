@@ -1,11 +1,11 @@
 ---
 id: comparably
 title: "Comparably and ClearHire: how they differ, where to start"
-description: "Comparably collects anonymous culture ratings; ClearHire reviews sit beside a countersigned role, and both sides can write. Nothing moves across. Facts checked 1 December 2026."
+description: "Comparably collects anonymous culture ratings; ClearHire reviews sit beside a countersigned role, and both sides can write. Nothing moves across. Facts checked 20 December 2026."
 slug: /compare/comparably
 sidebar_label: "Comparably"
 last_update:
-  date: 2026-12-01
+  date: 2026-12-20
   author: ClearHire team
 ---
 
@@ -24,7 +24,7 @@ Ratings on Comparably are anonymous and stay there.
 
 ## What Comparably’s FAQ says
 
-Read on 1 December 2026. Its pricing page denied access; the FAQ did not mention companies writing about people, or role confirmation. Check any row yourself on <a href="https://www.comparably.com" target="_blank" rel="noopener noreferrer nofollow">Comparably’s site</a>.
+Read on 20 December 2026. Its pricing page denied access; the FAQ did not mention companies writing about people, or role confirmation. Check any row yourself on <a href="https://www.comparably.com" target="_blank" rel="noopener noreferrer nofollow">Comparably’s site</a>.
 
 | What | Comparably | ClearHire | Comparably’s page |
 | --- | --- | --- | --- |
@@ -32,7 +32,7 @@ Read on 1 December 2026. Its pricing page denied access; the FAQ did not mention
 
 | Comparably plan | Price | Note | Page |
 | --- | --- | --- | --- |
-| Employer Brand Solutions | No public price | Quote only: premium features, contact sales | <a href="https://www.comparably.com/faq" target="_blank" rel="noopener noreferrer nofollow">comparably.com/faq</a> |
+| Employer Brand Solutions | No public price | Premium features, contact sales | <a href="https://www.comparably.com/faq" target="_blank" rel="noopener noreferrer nofollow">comparably.com/faq</a> |
 
 ClearHire’s plans: [Paid plans](/features/paid-plans). The comparison: [ClearHire vs Comparably](https://clearhire.aoneahsan.com/compare/comparably).
 

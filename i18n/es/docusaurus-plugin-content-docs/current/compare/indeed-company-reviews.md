@@ -1,11 +1,11 @@
 ---
 id: indeed-company-reviews
 title: "Reseñas de empresas de Indeed y ClearHire: diferencias y por dónde empezar"
-description: "Las reseñas de empresas de Indeed son relatos anónimos del lugar de trabajo; en ClearHire se vinculan a un puesto confirmado. No hay datos que trasladar. Consulta del 1 de diciembre de 2026."
+description: "Las reseñas de empresas de Indeed son relatos anónimos del lugar de trabajo; en ClearHire se vinculan a un puesto confirmado. No hay datos que trasladar. Consulta del 20 de diciembre de 2026."
 slug: /compare/indeed-company-reviews
 sidebar_label: "Reseñas de empresas de Indeed"
 last_update:
-  date: 2026-12-01
+  date: 2026-12-20
   author: El equipo de ClearHire
 ---
 
@@ -24,7 +24,7 @@ Las reseñas de Indeed permanecen en Indeed. No se pueden traer aquí, y tampoco
 
 ## Qué dicen las normas de Indeed
 
-Consultadas el 1 de diciembre de 2026. No mencionaban reseñas de empresas sobre personas ni confirmación de puestos. Puede comprobarlo en el <a href="https://www.indeed.com/help/job-seekers/articles/360046789111-company-reviews-best-practices-policies-and-guidelines" target="_blank" rel="noopener noreferrer nofollow">sitio de Indeed Company Reviews</a>.
+Consultadas el 20 de diciembre de 2026. No mencionaban reseñas de empresas sobre personas ni confirmación de puestos. Puede comprobarlo en el <a href="https://www.indeed.com/help/job-seekers/articles/360046789111-company-reviews-best-practices-policies-and-guidelines" target="_blank" rel="noopener noreferrer nofollow">sitio de Indeed Company Reviews</a>.
 
 | Tema | Reseñas de empresas de Indeed | ClearHire | Página de Indeed |
 | --- | --- | --- | --- |

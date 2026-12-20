@@ -1,11 +1,11 @@
 ---
 id: linkedin-verifications
 title: "从 LinkedIn 工作单位核验转到 ClearHire：迁移步骤与已核查事实"
-description: "LinkedIn 工作单位核验徽章不能转移。请在 ClearHire 再次联系公司，先从已离职的经历开始，并在简历中显示答复。事实核查于 2026 年 12 月 1 日。"
+description: "LinkedIn 工作单位核验徽章不能转移。请在 ClearHire 再次联系公司，先从已离职的经历开始，并在简历中显示答复。事实核查于 2026 年 12 月 20 日。"
 slug: /compare/linkedin-verifications
 sidebar_label: "LinkedIn 工作单位核验"
 last_update:
-  date: 2026-12-01
+  date: 2026-12-20
   author: ClearHire team
 ---
 
@@ -28,7 +28,7 @@ ClearHire 适合工作邮箱难以核验的经历：您已经离职的工作。�
 
 ## LinkedIn 帮助页面说明了什么
 
-核查日期：2026 年 12 月 1 日。帮助文章未说明是否支持过去的雇主，也未提及 PDF 下载、公开的公司评价或公司评价个人。您可以直接查看 <a href="https://www.linkedin.com/help/linkedin/answer/a1359065" target="_blank" rel="noopener noreferrer nofollow">LinkedIn 工作单位核验帮助页面</a>核对。
+核查日期：2026 年 12 月 20 日。帮助文章未说明是否支持过去的雇主，也未提及 PDF 下载、公开的公司评价或公司评价个人。您可以直接查看 <a href="https://www.linkedin.com/help/linkedin/answer/a1359065" target="_blank" rel="noopener noreferrer nofollow">LinkedIn 工作单位核验帮助页面</a>核对。
 
 | 项目 | LinkedIn 工作单位核验 | ClearHire | LinkedIn 来源页面 |
 | --- | --- | --- | --- |

@@ -40,7 +40,7 @@ ClearHire अपनी कीमत प्रकाशित करता है
 
 | Glassdoor for Employers प्लान | मूल्य | टिप्पणी | पृष्ठ |
 | --- | --- | --- | --- |
-| Employer branding and bundled hiring | सार्वजनिक मूल्य नहीं | केवल कोटेशन: पृष्ठ पर रकम नहीं; वहाँ कंपनी की छवि Glassdoor से बढ़ाने और भर्ती Indeed से करने को कहा गया है | <a href="https://www.glassdoor.com/employers/" target="_blank" rel="noopener noreferrer nofollow">glassdoor.com/employers</a> |
+| Employer branding and bundled hiring | सार्वजनिक मूल्य नहीं | पृष्ठ पर रकम नहीं; वहाँ कंपनी की छवि Glassdoor से बढ़ाने और भर्ती Indeed से करने को कहा गया है | <a href="https://www.glassdoor.com/employers/" target="_blank" rel="noopener noreferrer nofollow">glassdoor.com/employers</a> |
 
 हमारी ओर के लिए [पेड प्लान](/features/paid-plans) देखें। साथ में तुलना: [ClearHire बनाम Glassdoor for Employers](https://clearhire.aoneahsan.com/compare/glassdoor-jobs)।
 

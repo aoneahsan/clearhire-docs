@@ -1,11 +1,11 @@
 ---
 id: monster
 title: "从 Monster 转到 ClearHire：迁移步骤与已核查事实"
-description: "将 ClearHire 与 Monster 配合使用：无需每日推广预算即可发布职位，按技能搜索人才，让候选人筛选愿意回复任职申报的公司。事实核查于 2026 年 12 月 1 日。"
+description: "将 ClearHire 与 Monster 配合使用：无需每日推广预算即可发布职位，按技能搜索人才，让候选人筛选愿意回复任职申报的公司。事实核查于 2026 年 12 月 20 日。"
 slug: /compare/monster
 sidebar_label: "Monster"
 last_update:
-  date: 2026-12-01
+  date: 2026-12-20
   author: ClearHire team
 ---
 
@@ -30,7 +30,7 @@ ClearHire 发布职位免费，候选人可以筛选愿意回复任职申报的�
 
 ## Monster 自有页面说明了什么
 
-核查日期：2026 年 12 月 1 日，来源为招聘首页。页面没有说明已核实雇主筛选或任职确认。您可以对照 <a href="https://hiring.monster.com" target="_blank" rel="noopener noreferrer nofollow">Monster 网站</a>核查。
+核查日期：2026 年 12 月 20 日，来源为招聘首页。页面没有说明已核实雇主筛选或任职确认。您可以对照 <a href="https://hiring.monster.com" target="_blank" rel="noopener noreferrer nofollow">Monster 网站</a>核查。
 
 | 项目 | Monster | ClearHire | Monster 来源页面 |
 | --- | --- | --- | --- |

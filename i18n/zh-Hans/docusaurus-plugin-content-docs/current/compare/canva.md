@@ -1,11 +1,11 @@
 ---
 id: canva
 title: "从 Canva 转到 ClearHire：迁移步骤与已核查事实"
-description: "将 Canva 简历转到 ClearHire：从设计中的文本框取出文字，录入为任职记录；其他设计作品仍可留在 Canva。事实核查于 2026 年 12 月 1 日。"
+description: "将 Canva 简历转到 ClearHire：从设计中的文本框取出文字，录入为任职记录；其他设计作品仍可留在 Canva。事实核查于 2026 年 12 月 20 日。"
 slug: /compare/canva
 sidebar_label: "Canva"
 last_update:
-  date: 2026-12-01
+  date: 2026-12-20
   author: ClearHire team
 ---
 
@@ -27,7 +27,7 @@ ClearHire 不是自由排版画布。您将任职经历录入为记录，请公�
 
 ## Canva 自有页面说明了什么
 
-核查日期：2026 年 12 月 1 日，来源为价格页面。页面未提及 Word 或数据导出、免费下载是否带 Canva 名称、求职信、申请追踪器或任职确认。您可以直接查看 <a href="https://www.canva.com" target="_blank" rel="noopener noreferrer nofollow">Canva 网站</a>核对。
+核查日期：2026 年 12 月 20 日，来源为价格页面。页面未提及 Word 或数据导出、免费下载是否带 Canva 名称、求职信、申请追踪器或任职确认。您可以直接查看 <a href="https://www.canva.com" target="_blank" rel="noopener noreferrer nofollow">Canva 网站</a>核对。
 
 | 项目 | Canva | ClearHire | Canva 来源页面 |
 | --- | --- | --- | --- |

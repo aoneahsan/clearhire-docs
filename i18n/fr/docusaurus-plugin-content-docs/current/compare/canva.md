@@ -1,11 +1,11 @@
 ---
 id: canva
 title: "Passer de Canva à ClearHire : étapes et faits datés"
-description: "Pour reprendre un CV Canva dans ClearHire, sortez le texte des blocs de mise en page et saisissez-le dans votre parcours. Gardez Canva pour vos autres créations. Faits vérifiés le 1er décembre 2026."
+description: "Pour reprendre un CV Canva dans ClearHire, sortez le texte des blocs de mise en page et saisissez-le dans votre parcours. Gardez Canva pour vos autres créations. Faits vérifiés le 20 décembre 2026."
 slug: /compare/canva
 sidebar_label: "Canva"
 last_update:
-  date: 2026-12-01
+  date: 2026-12-20
   author: L’équipe ClearHire
 ---
 
@@ -27,7 +27,7 @@ ClearHire n’est pas une toile de création libre. Vous saisissez vos postes co
 
 ## Ce qu’indiquent les pages de Canva
 
-Page des tarifs consultée le 1er décembre 2026. Elle ne mentionnait ni export Word ou de données, ni présence du nom Canva sur les téléchargements gratuits, ni lettres de motivation, ni suivi des candidatures, ni confirmation des postes. Vérifiez sur <a href="https://www.canva.com" target="_blank" rel="noopener noreferrer nofollow">le site de Canva</a>.
+Page des tarifs consultée le 20 décembre 2026. Elle ne mentionnait ni export Word ou de données, ni présence du nom Canva sur les téléchargements gratuits, ni lettres de motivation, ni suivi des candidatures, ni confirmation des postes. Vérifiez sur <a href="https://www.canva.com" target="_blank" rel="noopener noreferrer nofollow">le site de Canva</a>.
 
 | Critère | Canva | ClearHire | Page de Canva |
 | --- | --- | --- | --- |

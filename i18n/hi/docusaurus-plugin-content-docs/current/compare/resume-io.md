@@ -1,11 +1,11 @@
 ---
 id: resume-io
 title: "resume.io से ClearHire पर आना: चरण और दिनांक सहित तथ्य"
-description: "resume.io से ClearHire पर आना: TXT या परीक्षण वाला PDF सहेजें, चार सप्ताह के नवीनीकरण की तारीख़ देखें, पद एक बार दर्ज करें और उनकी पुष्टि कराएँ। तथ्य 1 दिसंबर 2026 को जाँचे गए।"
+description: "resume.io से ClearHire पर आना: TXT या परीक्षण वाला PDF सहेजें, चार सप्ताह के नवीनीकरण की तारीख़ देखें, पद एक बार दर्ज करें और उनकी पुष्टि कराएँ। तथ्य 20 दिसंबर 2026 को जाँचे गए।"
 slug: /compare/resume-io
 sidebar_label: "resume.io"
 last_update:
-  date: 2026-12-01
+  date: 2026-12-20
   author: ClearHire team
 ---
 
@@ -26,7 +26,7 @@ PDF के लिए भुगतान और तेज़ी आपकी प�
 
 ## resume.io के पृष्ठों पर क्या लिखा है
 
-1 दिसंबर 2026 को पढ़ा गया। मूल्य पृष्ठ पर Word डाउनलोड, डेटा निर्यात, मुफ़्त दस्तावेज़ पर resume.io का नाम या पद की पुष्टि का ज़िक्र नहीं था। हमारी बात जाँचने के लिए <a href="https://resume.io" target="_blank" rel="noopener noreferrer nofollow">resume.io की साइट</a> खोलें।
+20 दिसंबर 2026 को पढ़ा गया। मूल्य पृष्ठ पर Word डाउनलोड, डेटा निर्यात, मुफ़्त दस्तावेज़ पर resume.io का नाम या पद की पुष्टि का ज़िक्र नहीं था। हमारी बात जाँचने के लिए <a href="https://resume.io" target="_blank" rel="noopener noreferrer nofollow">resume.io की साइट</a> खोलें।
 
 | क्या | resume.io | ClearHire | resume.io का पृष्ठ |
 | --- | --- | --- | --- |

@@ -1,11 +1,11 @@
 ---
 id: workamper
 title: "Pasar de Workamper News a ClearHire: pasos y datos fechados"
-description: "Para llevar su historial de Workamper News a ClearHire, pida a cada empleador de temporada que confirme el puesto, sea cual sea el oficio o el año. Consulta del 1 de diciembre de 2026."
+description: "Para llevar su historial de Workamper News a ClearHire, pida a cada empleador de temporada que confirme el puesto, sea cual sea el oficio o el año. Consulta del 20 de diciembre de 2026."
 slug: /compare/workamper
 sidebar_label: "Workamper News"
 last_update:
-  date: 2026-12-01
+  date: 2026-12-20
   author: El equipo de ClearHire
 ---
 
@@ -27,7 +27,7 @@ Nada de Workamper News se traslada y no pudimos comprobar si confirma las entrad
 
 ## Qué dicen las páginas de Workamper
 
-Consultamos la página de membresías el 1 de diciembre de 2026. Presentaba Dreamer gratis junto a Seeker y Pro de pago. Nada de lo que leímos afirmaba que se confirmaran puestos o que se cubrieran empleos anteriores, ni mencionaba reseñas de empresas. Compruébelo en el <a href="https://workamper.com" target="_blank" rel="noopener noreferrer nofollow">sitio de Workamper News</a>.
+Consultamos la página de membresías el 20 de diciembre de 2026. Presentaba Dreamer gratis junto a Seeker y Pro de pago. Nada de lo que leímos afirmaba que se confirmaran puestos o que se cubrieran empleos anteriores, ni mencionaba reseñas de empresas. Compruébelo en el <a href="https://workamper.com" target="_blank" rel="noopener noreferrer nofollow">sitio de Workamper News</a>.
 
 | Tema | Workamper News | ClearHire | Página de Workamper News |
 | --- | --- | --- | --- |

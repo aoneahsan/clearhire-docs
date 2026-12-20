@@ -1,11 +1,11 @@
 ---
 id: comparably
 title: "Comparably 与 ClearHire：两者有何不同，从哪里开始"
-description: "Comparably 收集匿名职场文化评分；ClearHire 将评价与公司签字确认的任职经历关联，双方都能撰写。两者没有可迁移内容。事实核查于 2026 年 12 月 1 日。"
+description: "Comparably 收集匿名职场文化评分；ClearHire 将评价与公司签字确认的任职经历关联，双方都能撰写。两者没有可迁移内容。事实核查于 2026 年 12 月 20 日。"
 slug: /compare/comparably
 sidebar_label: "Comparably"
 last_update:
-  date: 2026-12-01
+  date: 2026-12-20
   author: ClearHire team
 ---
 
@@ -24,7 +24,7 @@ Comparably 上的评分是匿名的，会留在该平台。
 
 ## Comparably 常见问题页面说明了什么
 
-核查日期：2026 年 12 月 1 日。其价格页面拒绝访问；常见问题页面没有提及公司评价个人或任职确认。您可以在 <a href="https://www.comparably.com" target="_blank" rel="noopener noreferrer nofollow">Comparably 网站</a>自行核对。
+核查日期：2026 年 12 月 20 日。其价格页面拒绝访问；常见问题页面没有提及公司评价个人或任职确认。您可以在 <a href="https://www.comparably.com" target="_blank" rel="noopener noreferrer nofollow">Comparably 网站</a>自行核对。
 
 | 项目 | Comparably | ClearHire | Comparably 来源页面 |
 | --- | --- | --- | --- |
@@ -32,7 +32,7 @@ Comparably 上的评分是匿名的，会留在该平台。
 
 | Comparably 套餐 | 价格 | 说明 | 来源页面 |
 | --- | --- | --- | --- |
-| Employer Brand Solutions | 未公开价格 | 仅提供报价；高级功能须联系销售团队 | <a href="https://www.comparably.com/faq" target="_blank" rel="noopener noreferrer nofollow">comparably.com/faq</a> |
+| Employer Brand Solutions | 未公开价格 | 高级功能须联系销售团队 | <a href="https://www.comparably.com/faq" target="_blank" rel="noopener noreferrer nofollow">comparably.com/faq</a> |
 
 ClearHire 套餐见[付费套餐](/features/paid-plans)。并排比较见 [ClearHire 与 Comparably](https://clearhire.aoneahsan.com/compare/comparably)。
 

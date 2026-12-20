@@ -1,11 +1,11 @@
 ---
 id: resume-genius
 title: "Passer de Resume Genius à ClearHire : étapes et faits datés"
-description: "Pour quitter Resume Genius : le CV gratuit se télécharge en TXT, la lettre de motivation gratuite en Word. Reprenez les deux et faites confirmer chaque poste. Faits vérifiés le 1er décembre 2026."
+description: "Pour quitter Resume Genius : le CV gratuit se télécharge en TXT, la lettre de motivation gratuite en Word. Reprenez les deux et faites confirmer chaque poste. Faits vérifiés le 20 décembre 2026."
 slug: /compare/resume-genius
 sidebar_label: "Resume Genius"
 last_update:
-  date: 2026-12-01
+  date: 2026-12-20
   author: L’équipe ClearHire
 ---
 
@@ -27,7 +27,7 @@ Si vous aimez commencer à partir d’un exemple déjà rempli, Resume Genius en
 
 ## Ce qu’indiquent les pages de Resume Genius
 
-Consultées le 1er décembre 2026. La page des tarifs ne mentionnait ni export de données, ni présence du nom Resume Genius sur les fichiers gratuits, ni confirmation des postes. Vérifiez sur <a href="https://resumegenius.com" target="_blank" rel="noopener noreferrer nofollow">le site de Resume Genius</a>.
+Consultées le 20 décembre 2026. La page des tarifs ne mentionnait ni export de données, ni présence du nom Resume Genius sur les fichiers gratuits, ni confirmation des postes. Vérifiez sur <a href="https://resumegenius.com" target="_blank" rel="noopener noreferrer nofollow">le site de Resume Genius</a>.
 
 | Critère | Resume Genius | ClearHire | Page de Resume Genius |
 | --- | --- | --- | --- |

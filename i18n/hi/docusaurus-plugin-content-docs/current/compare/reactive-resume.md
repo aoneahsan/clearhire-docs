@@ -1,11 +1,11 @@
 ---
 id: reactive-resume
 title: "Reactive Resume से ClearHire पर आना: चरण और दिनांक सहित तथ्य"
-description: "Reactive Resume से ClearHire पर आना: उसका JSON निर्यात यहाँ नहीं खुलता, इसलिए Word दस्तावेज़ से कॉपी करें। स्वयं सर्वर चलाते हैं तो उसकी प्रति रखें। तथ्य 1 दिसंबर 2026 को जाँचे गए।"
+description: "Reactive Resume से ClearHire पर आना: उसका JSON निर्यात यहाँ नहीं खुलता, इसलिए Word दस्तावेज़ से कॉपी करें। स्वयं सर्वर चलाते हैं तो उसकी प्रति रखें। तथ्य 20 दिसंबर 2026 को जाँचे गए।"
 slug: /compare/reactive-resume
 sidebar_label: "Reactive Resume"
 last_update:
-  date: 2026-12-01
+  date: 2026-12-20
   author: ClearHire team
 ---
 
@@ -28,7 +28,7 @@ Reactive Resume MIT लाइसेंस वाला ओपन सोर्स
 
 ## Reactive Resume के पृष्ठों पर क्या लिखा है
 
-मुखपृष्ठ 1 दिसंबर 2026 को पढ़ा गया। उस पर दस्तावेज़ में प्रदाता का नाम या पद की पुष्टि का ज़िक्र नहीं था। हर पंक्ति का स्रोत <a href="https://rxresu.me" target="_blank" rel="noopener noreferrer nofollow">Reactive Resume की साइट</a> पर है।
+मुखपृष्ठ 20 दिसंबर 2026 को पढ़ा गया। उस पर दस्तावेज़ में प्रदाता का नाम या पद की पुष्टि का ज़िक्र नहीं था। हर पंक्ति का स्रोत <a href="https://rxresu.me" target="_blank" rel="noopener noreferrer nofollow">Reactive Resume की साइट</a> पर है।
 
 | क्या | Reactive Resume | ClearHire | Reactive Resume का पृष्ठ |
 | --- | --- | --- | --- |

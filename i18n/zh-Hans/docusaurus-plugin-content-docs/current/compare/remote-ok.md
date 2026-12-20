@@ -1,11 +1,11 @@
 ---
 id: remote-ok
 title: "从 Remote OK 转到 ClearHire：迁移步骤与已核查事实"
-description: "将 ClearHire 与 Remote OK 配合使用：后者的 Verified 标记表示邮箱域名匹配；我们的标记表示公司指定人员会回复任职申报。事实核查于 2026 年 12 月 1 日。"
+description: "将 ClearHire 与 Remote OK 配合使用：后者的 Verified 标记表示邮箱域名匹配；我们的标记表示公司指定人员会回复任职申报。事实核查于 2026 年 12 月 20 日。"
 slug: /compare/remote-ok
 sidebar_label: "Remote OK"
 last_update:
-  date: 2026-12-01
+  date: 2026-12-20
   author: ClearHire team
 ---
 
@@ -29,7 +29,7 @@ ClearHire 的雇主标记承诺的是另一件事：公司指定的人员会回�
 
 ## Remote OK 自有页面说明了什么
 
-核查日期：2026 年 12 月 1 日，来源为远程招聘页面。页面没有提及任职确认。您可以对照 <a href="https://remoteok.com" target="_blank" rel="noopener noreferrer nofollow">Remote OK 网站</a>核查。
+核查日期：2026 年 12 月 20 日，来源为远程招聘页面。页面没有提及任职确认。您可以对照 <a href="https://remoteok.com" target="_blank" rel="noopener noreferrer nofollow">Remote OK 网站</a>核查。
 
 | 项目 | Remote OK | ClearHire | Remote OK 来源页面 |
 | --- | --- | --- | --- |
@@ -38,7 +38,7 @@ ClearHire 的雇主标记承诺的是另一件事：公司指定的人员会回�
 
 | Remote OK 方案 | 价格 | 说明 | 来源页面 |
 | --- | --- | --- | --- |
-| 发布职位 | 未公开价格 | 仅提供报价：基础价格在发布表单中设置，我们可读取的页面文字没有列出；品牌颜色突出显示附加服务标价另加 $499 | <a href="https://remoteok.com/hire-remotely" target="_blank" rel="noopener noreferrer nofollow">remoteok.com/hire-remotely</a> |
+| 发布职位 | 未公开价格 | 基础价格在发布表单中设置，我们可读取的页面文字没有列出；品牌颜色突出显示附加服务标价另加 $499 | <a href="https://remoteok.com/hire-remotely" target="_blank" rel="noopener noreferrer nofollow">remoteok.com/hire-remotely</a> |
 
 ClearHire 套餐见[付费套餐](/features/paid-plans)。并排比较见 [ClearHire 与 Remote OK](https://clearhire.aoneahsan.com/compare/remote-ok)。
 

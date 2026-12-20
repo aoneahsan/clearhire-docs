@@ -1,11 +1,11 @@
 ---
 id: linkedin-verifications
 title: "Pasar de la verificación laboral de LinkedIn a ClearHire: pasos y datos fechados"
-description: "La insignia laboral de LinkedIn no se traslada. Consulte de nuevo a la empresa en ClearHire, empezando por puestos anteriores, y muestre la respuesta en su currículum. Consulta del 1 de diciembre de 2026."
+description: "La insignia laboral de LinkedIn no se traslada. Consulte de nuevo a la empresa en ClearHire, empezando por puestos anteriores, y muestre la respuesta en su currículum. Consulta del 20 de diciembre de 2026."
 slug: /compare/linkedin-verifications
 sidebar_label: "Verificación laboral de LinkedIn"
 last_update:
-  date: 2026-12-01
+  date: 2026-12-20
   author: El equipo de ClearHire
 ---
 
@@ -28,7 +28,7 @@ La insignia permanece en LinkedIn. No se traslada, así que tendrá que consulta
 
 ## Qué dice la página de ayuda de LinkedIn
 
-Consultada el 1 de diciembre de 2026. No aclaraba si cubre empleadores anteriores ni mencionaba descargas PDF, reseñas públicas de empresas o reseñas de empresas sobre personas. Puede comprobarlo en la <a href="https://www.linkedin.com/help/linkedin/answer/a1359065" target="_blank" rel="noopener noreferrer nofollow">ayuda de LinkedIn</a>.
+Consultada el 20 de diciembre de 2026. No aclaraba si cubre empleadores anteriores ni mencionaba descargas PDF, reseñas públicas de empresas o reseñas de empresas sobre personas. Puede comprobarlo en la <a href="https://www.linkedin.com/help/linkedin/answer/a1359065" target="_blank" rel="noopener noreferrer nofollow">ayuda de LinkedIn</a>.
 
 | Tema | Verificación laboral de LinkedIn | ClearHire | Página de LinkedIn |
 | --- | --- | --- | --- |

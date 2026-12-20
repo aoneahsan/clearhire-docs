@@ -1,11 +1,11 @@
 ---
 id: remote-ok
 title: "Pasar de Remote OK a ClearHire: pasos y datos fechados"
-description: "Use ClearHire junto a Remote OK: allí Verified indica que coincide un dominio de correo; aquí significa que una persona identificada responde a una declaración laboral. Consulta del 1 de diciembre de 2026."
+description: "Use ClearHire junto a Remote OK: allí Verified indica que coincide un dominio de correo; aquí significa que una persona identificada responde a una declaración laboral. Consulta del 20 de diciembre de 2026."
 slug: /compare/remote-ok
 sidebar_label: "Remote OK"
 last_update:
-  date: 2026-12-01
+  date: 2026-12-20
   author: El equipo de ClearHire
 ---
 
@@ -29,7 +29,7 @@ La marca de empresa de ClearHire afirma otra cosa: que una persona identificada 
 
 ## Qué dice la página de Remote OK
 
-Consultamos su página de contratación remota el 1 de diciembre de 2026. No mencionaba confirmación de puestos. Compruebe los datos en el <a href="https://remoteok.com" target="_blank" rel="noopener noreferrer nofollow">sitio de Remote OK</a>.
+Consultamos su página de contratación remota el 20 de diciembre de 2026. No mencionaba confirmación de puestos. Compruebe los datos en el <a href="https://remoteok.com" target="_blank" rel="noopener noreferrer nofollow">sitio de Remote OK</a>.
 
 | Tema | Remote OK | ClearHire | Página de Remote OK |
 | --- | --- | --- | --- |
@@ -38,7 +38,7 @@ Consultamos su página de contratación remota el 1 de diciembre de 2026. No men
 
 | Plan de Remote OK | Precio | Nota | Página |
 | --- | --- | --- | --- |
-| Oferta de empleo | Precio no público | Presupuesto: el precio base se fija en el formulario y no aparecía en el texto que pudimos leer; el destacado con color de marca figura como complemento de +$499. | <a href="https://remoteok.com/hire-remotely" target="_blank" rel="noopener noreferrer nofollow">remoteok.com/hire-remotely</a> |
+| Oferta de empleo | Precio no público | El precio base se fija en el formulario y no aparecía en el texto que pudimos leer; el destacado con color de marca figura como complemento de +$499. | <a href="https://remoteok.com/hire-remotely" target="_blank" rel="noopener noreferrer nofollow">remoteok.com/hire-remotely</a> |
 
 Planes de ClearHire: [planes de pago](/features/paid-plans). Comparación directa: [ClearHire frente a Remote OK](https://clearhire.aoneahsan.com/compare/remote-ok).
 

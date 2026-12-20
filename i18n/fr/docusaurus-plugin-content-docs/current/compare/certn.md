@@ -1,11 +1,11 @@
 ---
 id: certn
 title: "Certn et ClearHire : différences et premiers pas"
-description: "Certn vérifie les candidats pour les employeurs en contactant d’anciens employeurs pour les postes et les dates ; ClearHire conserve leur réponse dans le dossier de la personne. Aucun transfert possible. Faits vérifiés le 1er décembre 2026."
+description: "Certn vérifie les candidats pour les employeurs en contactant d’anciens employeurs pour les postes et les dates ; ClearHire conserve leur réponse dans le dossier de la personne. Aucun transfert possible. Faits vérifiés le 20 décembre 2026."
 slug: /compare/certn
 sidebar_label: "Certn"
 last_update:
-  date: 2026-12-01
+  date: 2026-12-20
   author: L’équipe ClearHire
 ---
 
@@ -24,7 +24,7 @@ Le résultat Certn appartient à l’employeur qui l’a commandé. Il ne se tra
 
 ## Ce qu’indique la page de Certn
 
-Page de tarifs consultée le 1er décembre 2026. Elle ne mentionnait ni formule gratuite ni avis sur les entreprises. Les sources figurent sur <a href="https://certn.co" target="_blank" rel="noopener noreferrer nofollow">le site de Certn</a>.
+Page de tarifs consultée le 20 décembre 2026. Elle ne mentionnait ni formule gratuite ni avis sur les entreprises. Les sources figurent sur <a href="https://certn.co" target="_blank" rel="noopener noreferrer nofollow">le site de Certn</a>.
 
 | Critère | Certn | ClearHire | Page de Certn |
 | --- | --- | --- | --- |

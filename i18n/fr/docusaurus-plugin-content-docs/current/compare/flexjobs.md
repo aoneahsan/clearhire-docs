@@ -1,11 +1,11 @@
 ---
 id: flexjobs
 title: "Passer de FlexJobs à ClearHire : étapes et faits datés"
-description: "Pour les candidats quittant FlexJobs : ClearHire propose des offres gratuites, avec une marque indiquant que l’entreprise répond aux demandes de confirmation, pas que chaque annonce a été contrôlée. Faits vérifiés le 1er décembre 2026."
+description: "Pour les candidats quittant FlexJobs : ClearHire propose des offres gratuites, avec une marque indiquant que l’entreprise répond aux demandes de confirmation, pas que chaque annonce a été contrôlée. Faits vérifiés le 20 décembre 2026."
 slug: /compare/flexjobs
 sidebar_label: "FlexJobs"
 last_update:
-  date: 2026-12-01
+  date: 2026-12-20
   author: L’équipe ClearHire
 ---
 
@@ -30,7 +30,7 @@ Le tableau d’offres ClearHire est gratuit pour les candidats. Sa marque d’em
 
 ## Ce qu’indiquent les pages de FlexJobs
 
-Consultées le 1er décembre 2026. La page des tarifs ne mentionnait pas la confirmation des postes. La promesse de « contrôler et vérifier chaque offre » porte sur les annonces, d’où la réponse « En partie » dans la ligne du filtre. Vérifiez sur <a href="https://www.flexjobs.com" target="_blank" rel="noopener noreferrer nofollow">le site de FlexJobs</a>.
+Consultées le 20 décembre 2026. La page des tarifs ne mentionnait pas la confirmation des postes. La promesse de « contrôler et vérifier chaque offre » porte sur les annonces, d’où la réponse « En partie » dans la ligne du filtre. Vérifiez sur <a href="https://www.flexjobs.com" target="_blank" rel="noopener noreferrer nofollow">le site de FlexJobs</a>.
 
 | Critère | FlexJobs | ClearHire | Page de FlexJobs |
 | --- | --- | --- | --- |

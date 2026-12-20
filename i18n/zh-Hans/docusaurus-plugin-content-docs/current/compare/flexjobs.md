@@ -1,11 +1,11 @@
 ---
 id: flexjobs
 title: "从 FlexJobs 转到 ClearHire：迁移步骤与已核查事实"
-description: "求职者从 FlexJobs 转到 ClearHire：免费职位板上的雇主标记表示公司回复任职申报，不表示职位经过人工筛查。事实核查于 2026 年 12 月 1 日。"
+description: "求职者从 FlexJobs 转到 ClearHire：免费职位板上的雇主标记表示公司回复任职申报，不表示职位经过人工筛查。事实核查于 2026 年 12 月 20 日。"
 slug: /compare/flexjobs
 sidebar_label: "FlexJobs"
 last_update:
-  date: 2026-12-01
+  date: 2026-12-20
   author: ClearHire team
 ---
 
@@ -30,7 +30,7 @@ ClearHire 的职位板对求职者免费。它的雇主标记含义不同：表�
 
 ## FlexJobs 自有页面说明了什么
 
-核查日期：2026 年 12 月 1 日。价格页面没有提及任职确认。它所说的“筛查和核验每一个职位”针对职位发布，因此筛选项一行标为“部分符合”。您可以对照 <a href="https://www.flexjobs.com" target="_blank" rel="noopener noreferrer nofollow">FlexJobs 网站</a>核查。
+核查日期：2026 年 12 月 20 日。价格页面没有提及任职确认。它所说的“筛查和核验每一个职位”针对职位发布，因此筛选项一行标为“部分符合”。您可以对照 <a href="https://www.flexjobs.com" target="_blank" rel="noopener noreferrer nofollow">FlexJobs 网站</a>核查。
 
 | 项目 | FlexJobs | ClearHire | FlexJobs 来源页面 |
 | --- | --- | --- | --- |

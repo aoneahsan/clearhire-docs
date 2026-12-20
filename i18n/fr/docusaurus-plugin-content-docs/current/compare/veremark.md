@@ -1,11 +1,11 @@
 ---
 id: veremark
 title: "Veremark et ClearHire : différences et premiers pas"
-description: "Veremark vend des vérifications d’emploi aux équipes de recrutement, par candidat ; ClearHire conserve les postes confirmés avec la personne. Aucun transfert possible. Faits vérifiés le 1er décembre 2026."
+description: "Veremark vend des vérifications d’emploi aux équipes de recrutement, par candidat ; ClearHire conserve les postes confirmés avec la personne. Aucun transfert possible. Faits vérifiés le 20 décembre 2026."
 slug: /compare/veremark
 sidebar_label: "Veremark"
 last_update:
-  date: 2026-12-01
+  date: 2026-12-20
   author: L’équipe ClearHire
 ---
 
@@ -24,7 +24,7 @@ Chaque contrôle Veremark appartient à l’équipe de recrutement qui l’a ach
 
 ## Ce qu’indique la page de Veremark
 
-Page de tarifs consultée le 1er décembre 2026. Elle ne mentionnait ni formule gratuite ni avis sur les entreprises. Vérifiez la comparaison sur <a href="https://www.veremark.com" target="_blank" rel="noopener noreferrer nofollow">le site de Veremark</a>.
+Page de tarifs consultée le 20 décembre 2026. Elle ne mentionnait ni formule gratuite ni avis sur les entreprises. Vérifiez la comparaison sur <a href="https://www.veremark.com" target="_blank" rel="noopener noreferrer nofollow">le site de Veremark</a>.
 
 | Critère | Veremark | ClearHire | Page de Veremark |
 | --- | --- | --- | --- |

@@ -29,9 +29,9 @@ ClearHire публикует цены Pro и Team. Вы запрашиваете
 
 | Тариф ZipRecruiter | Цена | Примечание | Страница |
 | --- | --- | --- | --- |
-| Standard | Публичной цены нет | Стоимость по запросу: предложение «Try for Free», суммы на странице тарифов нет | <a href="https://www.ziprecruiter.com/pricing" target="_blank" rel="noopener noreferrer nofollow">ziprecruiter.com/pricing</a> |
-| Premium | Публичной цены нет | Стоимость по запросу: суммы на странице тарифов нет | <a href="https://www.ziprecruiter.com/pricing" target="_blank" rel="noopener noreferrer nofollow">ziprecruiter.com/pricing</a> |
-| Pro | Публичной цены нет | Стоимость по запросу: для начала нужно написать или позвонить; суммы на странице нет | <a href="https://www.ziprecruiter.com/pricing" target="_blank" rel="noopener noreferrer nofollow">ziprecruiter.com/pricing</a> |
+| Standard | Публичной цены нет | Предложение «Try for Free», суммы на странице тарифов нет | <a href="https://www.ziprecruiter.com/pricing" target="_blank" rel="noopener noreferrer nofollow">ziprecruiter.com/pricing</a> |
+| Premium | Публичной цены нет | — | <a href="https://www.ziprecruiter.com/pricing" target="_blank" rel="noopener noreferrer nofollow">ziprecruiter.com/pricing</a> |
+| Pro | Публичной цены нет | Для начала нужно написать или позвонить; суммы на странице нет | <a href="https://www.ziprecruiter.com/pricing" target="_blank" rel="noopener noreferrer nofollow">ziprecruiter.com/pricing</a> |
 
 Наши опубликованные цены и порядок запроса: [Платные планы](/features/paid-plans). Сравнение: [ClearHire и ZipRecruiter](https://clearhire.aoneahsan.com/compare/ziprecruiter).
 

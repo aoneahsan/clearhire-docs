@@ -1,11 +1,11 @@
 ---
 id: livecareer
 title: "LiveCareer से ClearHire पर आना: चरण और दिनांक सहित तथ्य"
-description: "LiveCareer से ClearHire पर आना: मुफ़्त संस्करण TXT देता है; परीक्षण प्लान PDF, Word और RTF जोड़ता है। पाठ यहाँ लाकर पदों की पुष्टि कराएँ। तथ्य 1 दिसंबर 2026 को जाँचे गए।"
+description: "LiveCareer से ClearHire पर आना: मुफ़्त संस्करण TXT देता है; परीक्षण प्लान PDF, Word और RTF जोड़ता है। पाठ यहाँ लाकर पदों की पुष्टि कराएँ। तथ्य 20 दिसंबर 2026 को जाँचे गए।"
 slug: /compare/livecareer
 sidebar_label: "LiveCareer"
 last_update:
-  date: 2026-12-01
+  date: 2026-12-20
   author: ClearHire team
 ---
 
@@ -26,7 +26,7 @@ LiveCareer पहले से लिखी सामग्री देता �
 
 ## LiveCareer के पृष्ठों पर क्या लिखा है
 
-1 दिसंबर 2026 को पढ़ा गया। मूल्य पृष्ठ पर डेटा निर्यात, मुफ़्त दस्तावेज़ पर LiveCareer का नाम, कवर लेटर या पद की पुष्टि का ज़िक्र नहीं था। हर पंक्ति का स्रोत <a href="https://www.livecareer.com" target="_blank" rel="noopener noreferrer nofollow">LiveCareer की साइट</a> पर है।
+20 दिसंबर 2026 को पढ़ा गया। मूल्य पृष्ठ पर डेटा निर्यात, मुफ़्त दस्तावेज़ पर LiveCareer का नाम, कवर लेटर या पद की पुष्टि का ज़िक्र नहीं था। हर पंक्ति का स्रोत <a href="https://www.livecareer.com" target="_blank" rel="noopener noreferrer nofollow">LiveCareer की साइट</a> पर है।
 
 | क्या | LiveCareer | ClearHire | LiveCareer का पृष्ठ |
 | --- | --- | --- | --- |

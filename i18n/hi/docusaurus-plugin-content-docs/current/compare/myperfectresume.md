@@ -1,11 +1,11 @@
 ---
 id: myperfectresume
 title: "MyPerfectResume से ClearHire पर आना: चरण और दिनांक सहित तथ्य"
-description: "MyPerfectResume से ClearHire पर आना: मुफ़्त डाउनलोड TXT हैं, PDF और Word नवीनीकृत होने वाले प्लान पर हैं। अपने काम के अनुसार लिखे शब्द लाएँ और पदों की पुष्टि कराएँ। तथ्य 1 दिसंबर 2026 को जाँचे गए।"
+description: "MyPerfectResume से ClearHire पर आना: मुफ़्त डाउनलोड TXT हैं, PDF और Word नवीनीकृत होने वाले प्लान पर हैं। अपने काम के अनुसार लिखे शब्द लाएँ और पदों की पुष्टि कराएँ। तथ्य 20 दिसंबर 2026 को जाँचे गए।"
 slug: /compare/myperfectresume
 sidebar_label: "MyPerfectResume"
 last_update:
-  date: 2026-12-01
+  date: 2026-12-20
   author: ClearHire team
 ---
 
@@ -27,7 +27,7 @@ MyPerfectResume हर तरह के काम के लिए पहले 
 
 ## MyPerfectResume के पृष्ठों पर क्या लिखा है
 
-1 दिसंबर 2026 को पढ़ा गया। मूल्य पृष्ठ पर डेटा निर्यात, मुफ़्त दस्तावेज़ पर उसके नाम या पद की पुष्टि का ज़िक्र नहीं था। हर पंक्ति <a href="https://www.myperfectresume.com" target="_blank" rel="noopener noreferrer nofollow">MyPerfectResume की साइट</a> पर स्वयं जाँचें।
+20 दिसंबर 2026 को पढ़ा गया। मूल्य पृष्ठ पर डेटा निर्यात, मुफ़्त दस्तावेज़ पर उसके नाम या पद की पुष्टि का ज़िक्र नहीं था। हर पंक्ति <a href="https://www.myperfectresume.com" target="_blank" rel="noopener noreferrer nofollow">MyPerfectResume की साइट</a> पर स्वयं जाँचें। 20 दिसंबर 2026 को पेज ने हमें कनाडाई डॉलर में कीमतें दिखाईं, इसलिए यहाँ की अमेरिकी कीमतें 1 दिसंबर को पढ़ी गई हैं।
 
 | क्या | MyPerfectResume | ClearHire | MyPerfectResume का पृष्ठ |
 | --- | --- | --- | --- |
@@ -39,7 +39,7 @@ MyPerfectResume हर तरह के काम के लिए पहले 
 | MyPerfectResume प्लान | मूल्य | टिप्पणी | पृष्ठ |
 | --- | --- | --- | --- |
 | Free plan | $0 प्रति माह | TXT प्रारूप में असीमित डाउनलोड | <a href="https://www.myperfectresume.com/pricing" target="_blank" rel="noopener noreferrer nofollow">myperfectresume.com/pricing</a> |
-| 14-day trial | सार्वजनिक मूल्य नहीं | केवल कोटेशन: 14 दिन बाद हर 4 सप्ताह में $23.95 पर अपने आप नवीनीकरण; परीक्षण की रकम पढ़े गए पृष्ठ पर नहीं थी | <a href="https://www.myperfectresume.com/pricing" target="_blank" rel="noopener noreferrer nofollow">myperfectresume.com/pricing</a> |
+| 14-day trial | सार्वजनिक मूल्य नहीं | 14 दिन बाद हर 4 सप्ताह में $23.95 पर अपने आप नवीनीकरण; परीक्षण की रकम पढ़े गए पृष्ठ पर नहीं थी | <a href="https://www.myperfectresume.com/pricing" target="_blank" rel="noopener noreferrer nofollow">myperfectresume.com/pricing</a> |
 | Annual | $95.40 प्रति वर्ष | पहले भुगतान, $7.95/माह के बराबर; हर साल नवीनीकरण | <a href="https://www.myperfectresume.com/pricing" target="_blank" rel="noopener noreferrer nofollow">myperfectresume.com/pricing</a> |
 
 ClearHire की कीमतें [पेड प्लान](/features/paid-plans) पर हैं। तुलना: [ClearHire बनाम MyPerfectResume](https://clearhire.aoneahsan.com/compare/myperfectresume)।

@@ -1,11 +1,11 @@
 ---
 id: checkr
 title: "Checkr 与 ClearHire：两者有何不同，从哪里开始"
-description: "Checkr 在发出录用意向后为雇主执行背景调查；ClearHire 帮助求职者提前保存经公司确认的任职经历。两者没有可迁移内容。事实核查于 2026 年 12 月 1 日。"
+description: "Checkr 在发出录用意向后为雇主执行背景调查；ClearHire 帮助求职者提前保存经公司确认的任职经历。两者没有可迁移内容。事实核查于 2026 年 12 月 20 日。"
 slug: /compare/checkr
 sidebar_label: "Checkr"
 last_update:
-  date: 2026-12-01
+  date: 2026-12-20
   author: ClearHire team
 ---
 
@@ -24,7 +24,7 @@ Checkr 报告由雇主下单，候选人并不拥有它，因此无法将其中�
 
 ## Checkr 自有页面说明了什么
 
-核查日期：2026 年 12 月 1 日，来源为价格页面。页面没有提及公开的公司评价。您可以对照 <a href="https://checkr.com" target="_blank" rel="noopener noreferrer nofollow">Checkr 网站</a>核查。
+核查日期：2026 年 12 月 20 日，来源为价格页面。页面没有提及公开的公司评价。您可以对照 <a href="https://checkr.com" target="_blank" rel="noopener noreferrer nofollow">Checkr 网站</a>核查。
 
 | 项目 | Checkr | ClearHire | Checkr 来源页面 |
 | --- | --- | --- | --- |

@@ -1,11 +1,11 @@
 ---
 id: novoresume
 title: "Pasar de Novoresume a ClearHire: pasos y datos fechados"
-description: "El currículum Basic de una página de Novoresume sale como PDF con marca. Traslade el texto, cree varias versiones y solicite la confirmación de cada empleo. Datos comprobados el 1 de diciembre de 2026."
+description: "El currículum Basic de una página de Novoresume sale como PDF con marca. Traslade el texto, cree varias versiones y solicite la confirmación de cada empleo. Datos comprobados el 20 de diciembre de 2026."
 slug: /compare/novoresume
 sidebar_label: "Novoresume"
 last_update:
-  date: 2026-12-01
+  date: 2026-12-20
   author: ClearHire team
 ---
 
@@ -26,7 +26,7 @@ Si una sola página bien hecha siempre le bastará, es una oferta razonable. Cle
 
 ## Qué dicen las páginas de Novoresume
 
-Las consultamos el 1 de diciembre de 2026. Su página de precios no mencionaba descargas en Word, exportaciones de datos ni confirmación de empleos. Puede comprobarlo en <a href="https://novoresume.com" target="_blank" rel="noopener noreferrer nofollow">el sitio de Novoresume</a>.
+Las consultamos el 20 de diciembre de 2026. Su página de precios no mencionaba descargas en Word, exportaciones de datos ni confirmación de empleos. Puede comprobarlo en <a href="https://novoresume.com" target="_blank" rel="noopener noreferrer nofollow">el sitio de Novoresume</a>.
 
 | Característica | Novoresume | ClearHire | Página de Novoresume |
 | --- | --- | --- | --- |
@@ -38,7 +38,7 @@ Las consultamos el 1 de diciembre de 2026. Su página de precios no mencionaba d
 | Plan de Novoresume | Precio | Nota | Página |
 | --- | --- | --- | --- |
 | Basic | $0 al mes | Gratuito y sin caducidad; el PDF lleva la marca de Novoresume | <a href="https://novoresume.com/pricing" target="_blank" rel="noopener noreferrer nofollow">novoresume.com/pricing</a> |
-| Pro | Precio no publicado | Solo presupuesto: pago único por 1, 3 o 6 meses; no pudimos leer el importe en el texto de la página | <a href="https://novoresume.com/pricing" target="_blank" rel="noopener noreferrer nofollow">novoresume.com/pricing</a> |
+| Pro | Precio no publicado | Pago único por 1, 3 o 6 meses; no pudimos leer el importe en el texto de la página | <a href="https://novoresume.com/pricing" target="_blank" rel="noopener noreferrer nofollow">novoresume.com/pricing</a> |
 
 Nuestros planes: [Planes de pago](/features/paid-plans). Comparación completa: [ClearHire frente a Novoresume](https://clearhire.aoneahsan.com/compare/novoresume).
 

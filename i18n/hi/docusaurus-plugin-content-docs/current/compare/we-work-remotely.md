@@ -1,11 +1,11 @@
 ---
 id: we-work-remotely
 title: "We Work Remotely से ClearHire पर आना: चरण और दिनांक सहित तथ्य"
-description: "We Work Remotely के साथ ClearHire का उपयोग: यहाँ प्रति पोस्ट शुल्क के बिना पद डालें और उम्मीदवारों को जवाब देने वाली कंपनियों का फ़िल्टर दें। तथ्य 1 दिसंबर 2026 को जाँचे गए।"
+description: "We Work Remotely के साथ ClearHire का उपयोग: यहाँ प्रति पोस्ट शुल्क के बिना पद डालें और उम्मीदवारों को जवाब देने वाली कंपनियों का फ़िल्टर दें। तथ्य 20 दिसंबर 2026 को जाँचे गए।"
 slug: /compare/we-work-remotely
 sidebar_label: "We Work Remotely"
 last_update:
-  date: 2026-12-01
+  date: 2026-12-20
   author: ClearHire team
 ---
 
@@ -30,7 +30,7 @@ ClearHire पर उम्मीदवार रोज़गार की पु
 
 ## We Work Remotely के पृष्ठ पर क्या लिखा है
 
-प्लान पृष्ठ 1 दिसंबर 2026 को पढ़ा गया। उस पर सत्यापित कंपनियों से फ़िल्टर करने या पद की पुष्टि का ज़िक्र नहीं था। हमारी बात जाँचने के लिए <a href="https://weworkremotely.com" target="_blank" rel="noopener noreferrer nofollow">We Work Remotely की साइट</a> खोलें।
+प्लान पृष्ठ 20 दिसंबर 2026 को पढ़ा गया। उस पर सत्यापित कंपनियों से फ़िल्टर करने या पद की पुष्टि का ज़िक्र नहीं था। हमारी बात जाँचने के लिए <a href="https://weworkremotely.com" target="_blank" rel="noopener noreferrer nofollow">We Work Remotely की साइट</a> खोलें। 20 दिसंबर 2026 को पेज ने कुछ आगंतुकों को वार्षिक प्लान की जगह हर 30 दिन में $99 से शुरू Quarterly Hiring Plan दिखाया। थोक पोस्ट पर अब भी $179.40 की जगह $134.55 दिखा।
 
 | क्या | We Work Remotely | ClearHire | We Work Remotely का पृष्ठ |
 | --- | --- | --- | --- |
@@ -39,7 +39,7 @@ ClearHire पर उम्मीदवार रोज़गार की पु
 | We Work Remotely प्लान | मूल्य | टिप्पणी | पृष्ठ |
 | --- | --- | --- | --- |
 | Standard Job Post | $299 प्रति पोस्ट | — | <a href="https://weworkremotely.com/remote-jobs/find-your-plan" target="_blank" rel="noopener noreferrer nofollow">weworkremotely.com/…</a> |
-| Bulk Job Posts | $179.40 प्रति पोस्ट | $179.40/नौकरी से, 12 महीनों के भीतर उपयोग; Black Friday प्रस्ताव में 4 दिसंबर 2026 तक $134.55/नौकरी था | <a href="https://weworkremotely.com/remote-jobs/find-your-plan" target="_blank" rel="noopener noreferrer nofollow">weworkremotely.com/…</a> |
+| Bulk Job Posts | $179.40 प्रति पोस्ट | $179.40/नौकरी से, 12 महीनों के भीतर उपयोग; 20 दिसंबर 2026 को पेज पर इसकी जगह $134.55/नौकरी दिखा | <a href="https://weworkremotely.com/remote-jobs/find-your-plan" target="_blank" rel="noopener noreferrer nofollow">weworkremotely.com/…</a> |
 | Annual Hiring Plan | $49.99 प्रति 30 दिन | सदस्यता: एक पोस्ट 12 महीनों तक सक्रिय, हर 30 दिन में बदली जा सकती है | <a href="https://weworkremotely.com/remote-jobs/find-your-plan" target="_blank" rel="noopener noreferrer nofollow">weworkremotely.com/…</a> |
 
 हमारी कीमतें: [पेड प्लान](/features/paid-plans)। साथ में तुलना: [ClearHire बनाम We Work Remotely](https://clearhire.aoneahsan.com/compare/we-work-remotely)।

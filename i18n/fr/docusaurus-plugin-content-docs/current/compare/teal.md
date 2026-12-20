@@ -1,11 +1,11 @@
 ---
 id: teal
 title: "Passer de Teal à ClearHire : étapes et faits datés"
-description: "Quitter Teal pour ClearHire : transférez soigneusement le suivi de vos candidatures. Reprenez les candidatures actives et un CV de référence, puis faites confirmer vos postes. Informations vérifiées le 1er décembre 2026."
+description: "Quitter Teal pour ClearHire : transférez soigneusement le suivi de vos candidatures. Reprenez les candidatures actives et un CV de référence, puis faites confirmer vos postes. Informations vérifiées le 20 décembre 2026."
 slug: /compare/teal
 sidebar_label: "Teal"
 last_update:
-  date: 2026-12-01
+  date: 2026-12-20
   author: Équipe ClearHire
 ---
 
@@ -27,7 +27,7 @@ Pour beaucoup de personnes, le suivi des candidatures est au cœur de l’usage 
 
 ## Ce qu’indiquent les pages de Teal
 
-Consultée le 1er décembre 2026, la page des tarifs de Teal présentait le suivi et les CV illimités. Elle ne précisait ni les téléchargements PDF ou Word, ni l’exportation des données, les lettres de motivation, la présence éventuelle du nom Teal sur les fichiers gratuits ou la confirmation des postes. Vous pouvez vérifier sur <a href="https://www.tealhq.com" target="_blank" rel="noopener noreferrer nofollow">le site de Teal</a>.
+Consultée le 20 décembre 2026, la page des tarifs de Teal présentait le suivi et les CV illimités. Elle ne précisait ni les téléchargements PDF ou Word, ni l’exportation des données, les lettres de motivation, la présence éventuelle du nom Teal sur les fichiers gratuits ou la confirmation des postes. Vous pouvez vérifier sur <a href="https://www.tealhq.com" target="_blank" rel="noopener noreferrer nofollow">le site de Teal</a>.
 
 | Fonction | Teal | ClearHire | Page de Teal |
 | --- | --- | --- | --- |

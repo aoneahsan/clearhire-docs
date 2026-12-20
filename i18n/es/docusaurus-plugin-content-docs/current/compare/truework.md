@@ -1,11 +1,11 @@
 ---
 id: truework
 title: "Truework y ClearHire: diferencias y por dónde empezar"
-description: "Truework vende verificaciones laborales y de ingresos a prestamistas; ClearHire conserva un registro para la persona. No hay datos que trasladar. Consulta del 1 de diciembre de 2026."
+description: "Truework vende verificaciones laborales y de ingresos a prestamistas; ClearHire conserva un registro para la persona. No hay datos que trasladar. Consulta del 20 de diciembre de 2026."
 slug: /compare/truework
 sidebar_label: "Truework"
 last_update:
-  date: 2026-12-01
+  date: 2026-12-20
   author: El equipo de ClearHire
 ---
 
@@ -24,7 +24,7 @@ Una verificación de Truework es un informe encargado por un prestamista. No per
 
 ## Qué dice la página de Truework
 
-Consultamos la página de precios el 1 de diciembre de 2026. No mencionaba un plan gratuito, si abarca puestos anteriores ni reseñas de empresas. La fuente de cada fila está en el <a href="https://www.truework.com" target="_blank" rel="noopener noreferrer nofollow">sitio de Truework</a>.
+Consultamos la página de precios el 20 de diciembre de 2026. No mencionaba un plan gratuito, si abarca puestos anteriores ni reseñas de empresas. La fuente de cada fila está en el <a href="https://www.truework.com" target="_blank" rel="noopener noreferrer nofollow">sitio de Truework</a>.
 
 | Tema | Truework | ClearHire | Página de Truework |
 | --- | --- | --- | --- |

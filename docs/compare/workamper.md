@@ -1,11 +1,11 @@
 ---
 id: workamper
 title: "Moving from Workamper News to ClearHire: steps and dated facts"
-description: "Moving your Workamper News history to ClearHire: ask each seasonal employer to countersign the role, any trade, any year. Facts checked 1 December 2026."
+description: "Moving your Workamper News history to ClearHire: ask each seasonal employer to countersign the role, any trade, any year. Facts checked 20 December 2026."
 slug: /compare/workamper
 sidebar_label: "Workamper News"
 last_update:
-  date: 2026-12-01
+  date: 2026-12-20
   author: ClearHire team
 ---
 
@@ -27,7 +27,7 @@ Nothing on Workamper News carries over, and we could not read whether it confirm
 
 ## What Workamper’s pages say
 
-Read on 1 December 2026, on the membership page. It lists a free Dreamer membership beside the paid Seeker and Pro; nothing we read stated role confirmation, past roles, or company reviews. Check us against <a href="https://workamper.com" target="_blank" rel="noopener noreferrer nofollow">Workamper News’s site</a>.
+Read on 20 December 2026, on the membership page. It lists a free Dreamer membership beside the paid Seeker and Pro; nothing we read stated role confirmation, past roles, or company reviews. Check us against <a href="https://workamper.com" target="_blank" rel="noopener noreferrer nofollow">Workamper News’s site</a>.
 
 | What | Workamper News | ClearHire | Workamper News’s page |
 | --- | --- | --- | --- |

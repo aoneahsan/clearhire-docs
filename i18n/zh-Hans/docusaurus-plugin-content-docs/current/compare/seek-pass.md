@@ -1,11 +1,11 @@
 ---
 id: seek-pass
 title: "从 SEEK Pass Career History 转到 ClearHire：迁移步骤与已核查事实"
-description: "SEEK Pass Career History 的标记不能转移。请在 ClearHire 重新联系公司，包括已离职的任职经历；答复会随简历文件带出。事实核查于 2026 年 12 月 1 日。"
+description: "SEEK Pass Career History 的标记不能转移。请在 ClearHire 重新联系公司，包括已离职的任职经历；答复会随简历文件带出。事实核查于 2026 年 12 月 20 日。"
 slug: /compare/seek-pass
 sidebar_label: "SEEK Pass, Career History"
 last_update:
-  date: 2026-12-01
+  date: 2026-12-20
   author: ClearHire team
 ---
 
@@ -27,7 +27,7 @@ ClearHire 则请公司指定的人员回答，既涵盖现任工作，也涵盖�
 
 ## SEEK Pass 自有页面说明了什么
 
-核查日期：2026 年 12 月 1 日。页面未说明是否涵盖过去的任职经历，也没有提及公开的公司评价。您可以在 <a href="https://seekpass.co/credentials/career-history" target="_blank" rel="noopener noreferrer nofollow">SEEK Pass Career History 网站</a>自行核对。
+核查日期：2026 年 12 月 20 日。页面未说明是否涵盖过去的任职经历，也没有提及公开的公司评价。您可以在 <a href="https://seekpass.co/credentials/career-history" target="_blank" rel="noopener noreferrer nofollow">SEEK Pass Career History 网站</a>自行核对。
 
 | 项目 | SEEK Pass, Career History | ClearHire | SEEK Pass 来源页面 |
 | --- | --- | --- | --- |

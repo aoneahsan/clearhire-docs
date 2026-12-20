@@ -1,11 +1,11 @@
 ---
 id: blind
 title: "Blind 与 ClearHire：两者有何不同，从哪里开始"
-description: "Blind 让经过验证的职场人士匿名交流；ClearHire 在您的任职记录中附上具名公司的答复。两者没有可迁移内容。事实核查于 2026 年 12 月 1 日。"
+description: "Blind 让经过验证的职场人士匿名交流；ClearHire 在您的任职记录中附上具名公司的答复。两者没有可迁移内容。事实核查于 2026 年 12 月 20 日。"
 slug: /compare/blind
 sidebar_label: "Blind"
 last_update:
-  date: 2026-12-01
+  date: 2026-12-20
   author: ClearHire team
 ---
 
@@ -25,7 +25,7 @@ Blind 以匿名为设计前提，没有属于您的具名记录可带过来。
 
 ## Blind 首页说明了什么
 
-核查日期：2026 年 12 月 1 日。当时只有首页可读；常见问题和帮助页面为空。首页没有提及公司评价个人或任职确认。您可以在 <a href="https://www.teamblind.com" target="_blank" rel="noopener noreferrer nofollow">Blind 网站</a>自行核对。
+核查日期：2026 年 12 月 20 日。当时只有首页可读；常见问题和帮助页面为空。首页没有提及公司评价个人或任职确认。您可以在 <a href="https://www.teamblind.com" target="_blank" rel="noopener noreferrer nofollow">Blind 网站</a>自行核对。
 
 | 项目 | Blind | ClearHire | Blind 来源页面 |
 | --- | --- | --- | --- |

@@ -1,11 +1,11 @@
 ---
 id: comparably
 title: "Comparably и ClearHire: различия и с чего начать"
-description: "Comparably собирает анонимные оценки культуры; в ClearHire отзыв связан с подтверждённой должностью, и писать могут обе стороны. Переноса нет. Факты проверены 1 декабря 2026 года."
+description: "Comparably собирает анонимные оценки культуры; в ClearHire отзыв связан с подтверждённой должностью, и писать могут обе стороны. Переноса нет. Факты проверены 20 декабря 2026 года."
 slug: /compare/comparably
 sidebar_label: "Comparably"
 last_update:
-  date: 2026-12-01
+  date: 2026-12-20
   author: ClearHire team
 ---
 
@@ -24,7 +24,7 @@ Comparably собирает анонимные оценки и отзывы о �
 
 ## Что сказано в FAQ Comparably
 
-Проверено 1 декабря 2026 года. Страница цен была недоступна; в FAQ не говорилось об отзывах компаний о людях или подтверждении должностей. Проверьте строки самостоятельно на <a href="https://www.comparably.com" target="_blank" rel="noopener noreferrer nofollow">сайте Comparably</a>.
+Проверено 20 декабря 2026 года. Страница цен была недоступна; в FAQ не говорилось об отзывах компаний о людях или подтверждении должностей. Проверьте строки самостоятельно на <a href="https://www.comparably.com" target="_blank" rel="noopener noreferrer nofollow">сайте Comparably</a>.
 
 | Возможность | Comparably | ClearHire | Страница Comparably |
 | --- | --- | --- | --- |
@@ -32,7 +32,7 @@ Comparably собирает анонимные оценки и отзывы о �
 
 | План Comparably | Цена | Примечание | Страница |
 | --- | --- | --- | --- |
-| Employer Brand Solutions | Публичной цены нет | По запросу: премиальные функции, обращение в отдел продаж | <a href="https://www.comparably.com/faq" target="_blank" rel="noopener noreferrer nofollow">comparably.com/faq</a> |
+| Employer Brand Solutions | Публичной цены нет | Премиальные функции, обращение в отдел продаж | <a href="https://www.comparably.com/faq" target="_blank" rel="noopener noreferrer nofollow">comparably.com/faq</a> |
 
 Планы ClearHire: [платные планы](/features/paid-plans). Подробное сравнение: [ClearHire и Comparably](https://clearhire.aoneahsan.com/compare/comparably).
 

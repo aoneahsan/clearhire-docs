@@ -1,11 +1,11 @@
 ---
 id: indeed
 title: "Pasar de Indeed a ClearHire: pasos y datos fechados"
-description: "Use ClearHire junto a Indeed: vuelva a publicar la oferta aquí, reúna sus candidaturas en un tablero y filtre por empresas que responden a declaraciones laborales. Consulta del 1 de diciembre de 2026."
+description: "Use ClearHire junto a Indeed: vuelva a publicar la oferta aquí, reúna sus candidaturas en un tablero y filtre por empresas que responden a declaraciones laborales. Consulta del 20 de diciembre de 2026."
 slug: /compare/indeed
 sidebar_label: "Indeed"
 last_update:
-  date: 2026-12-01
+  date: 2026-12-20
   author: El equipo de ClearHire
 ---
 
@@ -31,7 +31,7 @@ ClearHire añade algo más concreto: un filtro que muestra solo ofertas de empre
 
 ## Qué dicen las páginas de Indeed
 
-Consultamos la FAQ para empresas el 1 de diciembre de 2026 porque la página de precios de contratación impide la lectura automatizada. No decía nada sobre filtros de empresas verificadas, confirmación de puestos o reseñas de empresas, así que omitimos esas filas. Compruebe la información en el <a href="https://www.indeed.com" target="_blank" rel="noopener noreferrer nofollow">sitio de Indeed</a>.
+Consultamos la FAQ para empresas el 20 de diciembre de 2026 porque la página de precios de contratación impide la lectura automatizada. No decía nada sobre filtros de empresas verificadas, confirmación de puestos o reseñas de empresas, así que omitimos esas filas. Compruebe la información en el <a href="https://www.indeed.com" target="_blank" rel="noopener noreferrer nofollow">sitio de Indeed</a>.
 
 | Tema | Indeed | ClearHire | Página de Indeed |
 | --- | --- | --- | --- |
@@ -40,7 +40,7 @@ Consultamos la FAQ para empresas el 1 de diciembre de 2026 porque la página de 
 | Plan de Indeed | Precio | Nota | Página |
 | --- | --- | --- | --- |
 | Oferta gratuita | $0 por oferta | Hasta tres ofertas gratis por mes natural, activas hasta 30 días cada una, publicadas directamente en Indeed en Estados Unidos, Canadá, Gran Bretaña, Alemania y Países Bajos. | <a href="https://www.indeed.com/hire/resources/howtohub/faq" target="_blank" rel="noopener noreferrer nofollow">indeed.com/hire/…/faq</a> |
-| Oferta promocionada | Precio no público | Presupuesto: publicación de pago. Indeed recomienda un importe según puesto y ubicación e informa del coste por clic. | <a href="https://www.indeed.com/hire/resources/howtohub/faq" target="_blank" rel="noopener noreferrer nofollow">indeed.com/hire/…/faq</a> |
+| Oferta promocionada | Precio no público | Publicación de pago. Indeed recomienda un importe según puesto y ubicación e informa del coste por clic. | <a href="https://www.indeed.com/hire/resources/howtohub/faq" target="_blank" rel="noopener noreferrer nofollow">indeed.com/hire/…/faq</a> |
 
 Nuestros planes están en [planes de pago](/features/paid-plans). [ClearHire frente a Indeed](https://clearhire.aoneahsan.com/compare/indeed) ofrece la comparación directa.
 

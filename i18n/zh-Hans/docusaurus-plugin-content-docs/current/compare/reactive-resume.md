@@ -1,11 +1,11 @@
 ---
 id: reactive-resume
 title: "从 Reactive Resume 转到 ClearHire：迁移步骤与已核查事实"
-description: "从 Reactive Resume 转到 ClearHire：它的 JSON 无法在这里导入，请从 Word 文件复制。如果您自行托管，也可保留原有副本。事实核查于 2026 年 12 月 1 日。"
+description: "从 Reactive Resume 转到 ClearHire：它的 JSON 无法在这里导入，请从 Word 文件复制。如果您自行托管，也可保留原有副本。事实核查于 2026 年 12 月 20 日。"
 slug: /compare/reactive-resume
 sidebar_label: "Reactive Resume"
 last_update:
-  date: 2026-12-01
+  date: 2026-12-20
   author: ClearHire team
 ---
 
@@ -28,7 +28,7 @@ Reactive Resume 采用 MIT 许可证开源。所有功能都免费，没有付�
 
 ## Reactive Resume 自有页面说明了什么
 
-核查日期：2026 年 12 月 1 日，来源为首页。页面未说明文件是否带供应商品牌字样，也未提及公司确认任职经历。各行来源可在 <a href="https://rxresu.me" target="_blank" rel="noopener noreferrer nofollow">Reactive Resume 网站</a>查看。
+核查日期：2026 年 12 月 20 日，来源为首页。页面未说明文件是否带供应商品牌字样，也未提及公司确认任职经历。各行来源可在 <a href="https://rxresu.me" target="_blank" rel="noopener noreferrer nofollow">Reactive Resume 网站</a>查看。
 
 | 项目 | Reactive Resume | ClearHire | Reactive Resume 来源页面 |
 | --- | --- | --- | --- |

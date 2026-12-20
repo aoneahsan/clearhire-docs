@@ -1,11 +1,11 @@
 ---
 id: workamper
 title: "Passer de Workamper News à ClearHire : étapes et faits datés"
-description: "Reconstituez votre parcours Workamper News dans ClearHire : demandez à chaque employeur saisonnier de confirmer le poste, quel que soit le métier ou l’année. Faits vérifiés le 1er décembre 2026."
+description: "Reconstituez votre parcours Workamper News dans ClearHire : demandez à chaque employeur saisonnier de confirmer le poste, quel que soit le métier ou l’année. Faits vérifiés le 20 décembre 2026."
 slug: /compare/workamper
 sidebar_label: "Workamper News"
 last_update:
-  date: 2026-12-01
+  date: 2026-12-20
   author: L’équipe ClearHire
 ---
 
@@ -27,7 +27,7 @@ Aucune donnée de Workamper News ne se transfère automatiquement, et nous n’a
 
 ## Ce qu’indiquent les pages de Workamper
 
-Page des adhésions consultée le 1er décembre 2026. Elle présente Dreamer, gratuit, à côté de Seeker et Pro, payants. Aucun texte lu ne confirmait la vérification de postes, la prise en charge d’anciens postes ou les avis sur les entreprises. Vérifiez sur <a href="https://workamper.com" target="_blank" rel="noopener noreferrer nofollow">le site de Workamper News</a>.
+Page des adhésions consultée le 20 décembre 2026. Elle présente Dreamer, gratuit, à côté de Seeker et Pro, payants. Aucun texte lu ne confirmait la vérification de postes, la prise en charge d’anciens postes ou les avis sur les entreprises. Vérifiez sur <a href="https://workamper.com" target="_blank" rel="noopener noreferrer nofollow">le site de Workamper News</a>.
 
 | Critère | Workamper News | ClearHire | Page de Workamper News |
 | --- | --- | --- | --- |

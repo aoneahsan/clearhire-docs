@@ -1,11 +1,11 @@
 ---
 id: flexjobs
 title: "Pasar de FlexJobs a ClearHire: pasos y datos fechados"
-description: "Si busca empleo y usa FlexJobs, ClearHire ofrece una bolsa gratuita donde la marca de empresa significa que responde a declaraciones laborales, no que una oferta pasó una revisión. Consulta del 1 de diciembre de 2026."
+description: "Si busca empleo y usa FlexJobs, ClearHire ofrece una bolsa gratuita donde la marca de empresa significa que responde a declaraciones laborales, no que una oferta pasó una revisión. Consulta del 20 de diciembre de 2026."
 slug: /compare/flexjobs
 sidebar_label: "FlexJobs"
 last_update:
-  date: 2026-12-01
+  date: 2026-12-20
   author: El equipo de ClearHire
 ---
 
@@ -30,7 +30,7 @@ La bolsa de ClearHire es gratuita para candidatos. Su marca de empresa indica ot
 
 ## Qué dicen las páginas de FlexJobs
 
-Consultadas el 1 de diciembre de 2026. La página de precios no mencionaba confirmaciones de puestos. Su afirmación de que revisa y verifica todas las ofertas se refiere a las publicaciones; por eso el filtro figura como Parcialmente. Compruébelo en el <a href="https://www.flexjobs.com" target="_blank" rel="noopener noreferrer nofollow">sitio de FlexJobs</a>.
+Consultadas el 20 de diciembre de 2026. La página de precios no mencionaba confirmaciones de puestos. Su afirmación de que revisa y verifica todas las ofertas se refiere a las publicaciones; por eso el filtro figura como Parcialmente. Compruébelo en el <a href="https://www.flexjobs.com" target="_blank" rel="noopener noreferrer nofollow">sitio de FlexJobs</a>.
 
 | Tema | FlexJobs | ClearHire | Página de FlexJobs |
 | --- | --- | --- | --- |

@@ -1,11 +1,11 @@
 ---
 id: indeed-company-reviews
 title: "Avis sur les entreprises Indeed et ClearHire : différences et premiers pas"
-description: "Les avis Indeed sur les entreprises sont des récits anonymes du travail ; les avis ClearHire accompagnent un poste confirmé. Aucun transfert possible. Faits vérifiés le 1er décembre 2026."
+description: "Les avis Indeed sur les entreprises sont des récits anonymes du travail ; les avis ClearHire accompagnent un poste confirmé. Aucun transfert possible. Faits vérifiés le 20 décembre 2026."
 slug: /compare/indeed-company-reviews
 sidebar_label: "Avis Indeed sur les entreprises"
 last_update:
-  date: 2026-12-01
+  date: 2026-12-20
   author: L’équipe ClearHire
 ---
 
@@ -24,7 +24,7 @@ Les avis Indeed restent sur Indeed. Vous ne pouvez pas les transférer et n’au
 
 ## Ce qu’indiquent les règles d’Indeed
 
-Consultées le 1er décembre 2026. Elles ne mentionnaient ni avis des entreprises sur des personnes ni confirmation de poste. Vous pouvez vérifier sur <a href="https://www.indeed.com/help/job-seekers/articles/360046789111-company-reviews-best-practices-policies-and-guidelines" target="_blank" rel="noopener noreferrer nofollow">le site des avis Indeed</a>.
+Consultées le 20 décembre 2026. Elles ne mentionnaient ni avis des entreprises sur des personnes ni confirmation de poste. Vous pouvez vérifier sur <a href="https://www.indeed.com/help/job-seekers/articles/360046789111-company-reviews-best-practices-policies-and-guidelines" target="_blank" rel="noopener noreferrer nofollow">le site des avis Indeed</a>.
 
 | Critère | Avis Indeed sur les entreprises | ClearHire | Page des avis Indeed |
 | --- | --- | --- | --- |

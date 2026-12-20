@@ -1,11 +1,11 @@
 ---
 id: workamper
 title: "从 Workamper News 转到 ClearHire：迁移步骤与已核查事实"
-description: "将 Workamper News 上的任职经历记入 ClearHire：请每位季节性雇主确认您的工作，不限行业或年份。事实核查于 2026 年 12 月 1 日。"
+description: "将 Workamper News 上的任职经历记入 ClearHire：请每位季节性雇主确认您的工作，不限行业或年份。事实核查于 2026 年 12 月 20 日。"
 slug: /compare/workamper
 sidebar_label: "Workamper News"
 last_update:
-  date: 2026-12-01
+  date: 2026-12-20
   author: ClearHire team
 ---
 
@@ -27,7 +27,7 @@ Workamper News 的内容不能直接转入 ClearHire；我们也未能查到它�
 
 ## Workamper 自有页面说明了什么
 
-核查日期：2026 年 12 月 1 日，来源为会员页面。它在付费的 Seeker 和 Pro 旁列出了免费的 Dreamer 会员；我们读到的内容未说明任职确认、过去的任职经历或公司评价。您可以对照 <a href="https://workamper.com" target="_blank" rel="noopener noreferrer nofollow">Workamper News 网站</a>核查。
+核查日期：2026 年 12 月 20 日，来源为会员页面。它在付费的 Seeker 和 Pro 旁列出了免费的 Dreamer 会员；我们读到的内容未说明任职确认、过去的任职经历或公司评价。您可以对照 <a href="https://workamper.com" target="_blank" rel="noopener noreferrer nofollow">Workamper News 网站</a>核查。
 
 | 项目 | Workamper News | ClearHire | Workamper 来源页面 |
 | --- | --- | --- | --- |

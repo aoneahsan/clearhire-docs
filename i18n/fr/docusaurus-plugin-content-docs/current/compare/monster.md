@@ -1,11 +1,11 @@
 ---
 id: monster
 title: "Passer de Monster à ClearHire : étapes et faits datés"
-description: "Utiliser ClearHire à côté de Monster : publier sans budget quotidien, chercher des talents par compétence et laisser les candidats filtrer les entreprises qui répondent aux demandes de confirmation. Faits vérifiés le 1er décembre 2026."
+description: "Utiliser ClearHire à côté de Monster : publier sans budget quotidien, chercher des talents par compétence et laisser les candidats filtrer les entreprises qui répondent aux demandes de confirmation. Faits vérifiés le 20 décembre 2026."
 slug: /compare/monster
 sidebar_label: "Monster"
 last_update:
-  date: 2026-12-01
+  date: 2026-12-20
   author: L’équipe ClearHire
 ---
 
@@ -30,7 +30,7 @@ Sur ClearHire, publier une offre est gratuit, et les candidats peuvent filtrer l
 
 ## Ce qu’indiquent les pages de Monster
 
-Page d’accueil destinée aux recruteurs consultée le 1er décembre 2026. Elle ne décrivait ni filtre des employeurs vérifiés ni confirmation de poste. Vérifiez sur <a href="https://hiring.monster.com" target="_blank" rel="noopener noreferrer nofollow">le site de Monster</a>.
+Page d’accueil destinée aux recruteurs consultée le 20 décembre 2026. Elle ne décrivait ni filtre des employeurs vérifiés ni confirmation de poste. Vérifiez sur <a href="https://hiring.monster.com" target="_blank" rel="noopener noreferrer nofollow">le site de Monster</a>.
 
 | Critère | Monster | ClearHire | Page de Monster |
 | --- | --- | --- | --- |

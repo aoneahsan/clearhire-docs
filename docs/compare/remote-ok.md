@@ -1,11 +1,11 @@
 ---
 id: remote-ok
 title: "Moving from Remote OK to ClearHire: steps and dated facts"
-description: "Using ClearHire beside Remote OK: its Verified tag means an email domain matched; ours means a named person answers employment claims. Facts checked 1 December 2026."
+description: "Using ClearHire beside Remote OK: its Verified tag means an email domain matched; ours means a named person answers employment claims. Facts checked 20 December 2026."
 slug: /compare/remote-ok
 sidebar_label: "Remote OK"
 last_update:
-  date: 2026-12-01
+  date: 2026-12-20
   author: ClearHire team
 ---
 
@@ -29,7 +29,7 @@ ClearHire’s employer mark is a different promise: a named person at the compan
 
 ## What Remote OK’s page says
 
-Read on 1 December 2026, on the hire-remotely page. It did not mention role confirmation. Check us against <a href="https://remoteok.com" target="_blank" rel="noopener noreferrer nofollow">Remote OK’s site</a>.
+Read on 20 December 2026, on the hire-remotely page. It did not mention role confirmation. Check us against <a href="https://remoteok.com" target="_blank" rel="noopener noreferrer nofollow">Remote OK’s site</a>.
 
 | What | Remote OK | ClearHire | Remote OK’s page |
 | --- | --- | --- | --- |
@@ -38,7 +38,7 @@ Read on 1 December 2026, on the hire-remotely page. It did not mention role conf
 
 | Remote OK plan | Price | Note | Page |
 | --- | --- | --- | --- |
-| Job post | No public price | Quote only: the base price is set in the posting form and was not in the page text we could read; a brand-colour highlight add-on is listed at +$499 | <a href="https://remoteok.com/hire-remotely" target="_blank" rel="noopener noreferrer nofollow">remoteok.com/hire-remotely</a> |
+| Job post | No public price | The base price is set in the posting form and was not in the page text we could read; a brand-colour highlight add-on is listed at +$499 | <a href="https://remoteok.com/hire-remotely" target="_blank" rel="noopener noreferrer nofollow">remoteok.com/hire-remotely</a> |
 
 ClearHire’s plans: [Paid plans](/features/paid-plans). The comparison: [ClearHire vs Remote OK](https://clearhire.aoneahsan.com/compare/remote-ok).
 

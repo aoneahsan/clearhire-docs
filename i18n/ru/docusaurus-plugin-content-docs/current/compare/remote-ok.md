@@ -1,11 +1,11 @@
 ---
 id: remote-ok
 title: "Переход с Remote OK на ClearHire: шаги и проверенные факты"
-description: "Используйте ClearHire вместе с Remote OK: его отметка Verified означает совпадение домена почты, а наша — что представитель компании отвечает на запросы о подтверждении работы. Факты проверены 1 декабря 2026 года."
+description: "Используйте ClearHire вместе с Remote OK: его отметка Verified означает совпадение домена почты, а наша — что представитель компании отвечает на запросы о подтверждении работы. Факты проверены 20 декабря 2026 года."
 slug: /compare/remote-ok
 sidebar_label: "Remote OK"
 last_update:
-  date: 2026-12-01
+  date: 2026-12-20
   author: ClearHire team
 ---
 
@@ -29,7 +29,7 @@ last_update:
 
 ## Что написано на сайте Remote OK
 
-Страница для работодателей прочитана 1 декабря 2026 года. Подтверждение должностей на ней не упоминалось. Сверьте сведения с <a href="https://remoteok.com" target="_blank" rel="noopener noreferrer nofollow">сайтом Remote OK</a>.
+Страница для работодателей прочитана 20 декабря 2026 года. Подтверждение должностей на ней не упоминалось. Сверьте сведения с <a href="https://remoteok.com" target="_blank" rel="noopener noreferrer nofollow">сайтом Remote OK</a>.
 
 | Возможность | Remote OK | ClearHire | Страница Remote OK |
 | --- | --- | --- | --- |
@@ -38,7 +38,7 @@ last_update:
 
 | Тариф Remote OK | Цена | Примечание | Страница |
 | --- | --- | --- | --- |
-| Размещение вакансии | Публичной цены нет | Стоимость по запросу: базовая цена задаётся в форме размещения и отсутствовала в прочитанном тексте страницы; выделение фирменным цветом указано за дополнительные $499 | <a href="https://remoteok.com/hire-remotely" target="_blank" rel="noopener noreferrer nofollow">remoteok.com/hire-remotely</a> |
+| Размещение вакансии | Публичной цены нет | Базовая цена задаётся в форме размещения и отсутствовала в прочитанном тексте страницы; выделение фирменным цветом указано за дополнительные $499 | <a href="https://remoteok.com/hire-remotely" target="_blank" rel="noopener noreferrer nofollow">remoteok.com/hire-remotely</a> |
 
 Тарифы ClearHire: [Платные планы](/features/paid-plans). Сравнение: [ClearHire и Remote OK](https://clearhire.aoneahsan.com/compare/remote-ok).
 

@@ -1,11 +1,11 @@
 ---
 id: linkedin-jobs
 title: "Passer de LinkedIn Jobs à ClearHire : étapes et faits datés"
-description: "Utiliser ClearHire à côté de LinkedIn Jobs : publiez aussi votre offre ici avec un prix affiché, gardez LinkedIn pour son réseau et suivez les candidatures des deux sites dans une liste. Faits vérifiés le 1er décembre 2026."
+description: "Utiliser ClearHire à côté de LinkedIn Jobs : publiez aussi votre offre ici avec un prix affiché, gardez LinkedIn pour son réseau et suivez les candidatures des deux sites dans une liste. Faits vérifiés le 20 décembre 2026."
 slug: /compare/linkedin-jobs
 sidebar_label: "LinkedIn Jobs"
 last_update:
-  date: 2026-12-01
+  date: 2026-12-20
   author: L’équipe ClearHire
 ---
 
@@ -31,7 +31,7 @@ ClearHire publie ses tarifs, donne aux candidats un filtre pour les entreprises 
 
 ## Ce qu’indique la page de LinkedIn
 
-Consultée le 1er décembre 2026. La page de publication d’offres ne mentionnait ni filtre d’employeurs vérifiés ni confirmation de poste. La vérification du lieu de travail sur LinkedIn est une autre fonction, décrite dans [son propre guide](/compare/linkedin-verifications). Vérifiez sur <a href="https://business.linkedin.com/talent-solutions/post-jobs" target="_blank" rel="noopener noreferrer nofollow">le site de LinkedIn Jobs</a>.
+Consultée le 20 décembre 2026. La page de publication d’offres ne mentionnait ni filtre d’employeurs vérifiés ni confirmation de poste. La vérification du lieu de travail sur LinkedIn est une autre fonction, décrite dans [son propre guide](/compare/linkedin-verifications). Vérifiez sur <a href="https://business.linkedin.com/talent-solutions/post-jobs" target="_blank" rel="noopener noreferrer nofollow">le site de LinkedIn Jobs</a>.
 
 | Critère | LinkedIn Jobs | ClearHire | Page de LinkedIn Jobs |
 | --- | --- | --- | --- |
@@ -39,7 +39,7 @@ Consultée le 1er décembre 2026. La page de publication d’offres ne mentionna
 
 | Formule LinkedIn Jobs | Prix | Précision | Page |
 | --- | --- | --- | --- |
-| Publication d’une offre | Aucun prix public | Sur devis uniquement : le prix varie selon vos besoins de recrutement | <a href="https://business.linkedin.com/talent-solutions/post-jobs" target="_blank" rel="noopener noreferrer nofollow">business.linkedin.com/…</a> |
+| Publication d’une offre | Aucun prix public | Le prix varie selon vos besoins de recrutement | <a href="https://business.linkedin.com/talent-solutions/post-jobs" target="_blank" rel="noopener noreferrer nofollow">business.linkedin.com/…</a> |
 
 Comparaison détaillée : [ClearHire face à LinkedIn Jobs](https://clearhire.aoneahsan.com/compare/linkedin-jobs).
 

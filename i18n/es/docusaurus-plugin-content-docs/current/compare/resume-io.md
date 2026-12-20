@@ -1,11 +1,11 @@
 ---
 id: resume-io
 title: "Pasar de resume.io a ClearHire: pasos y datos fechados"
-description: "Guarde el TXT o el PDF de prueba de resume.io, tenga presente la renovación cada cuatro semanas, registre sus empleos y solicite sus confirmaciones. Datos comprobados el 1 de diciembre de 2026."
+description: "Guarde el TXT o el PDF de prueba de resume.io, tenga presente la renovación cada cuatro semanas, registre sus empleos y solicite sus confirmaciones. Datos comprobados el 20 de diciembre de 2026."
 slug: /compare/resume-io
 sidebar_label: "resume.io"
 last_update:
-  date: 2026-12-01
+  date: 2026-12-20
   author: ClearHire team
 ---
 
@@ -26,7 +26,7 @@ Si no le importa pagar por el PDF y valora la rapidez, resume.io está pensado p
 
 ## Qué dicen las páginas de resume.io
 
-Las consultamos el 1 de diciembre de 2026. La página de precios no aclaraba si se puede descargar Word, exportar datos, si las descargas gratuitas llevan su marca ni si alguien confirma los empleos. Puede comprobarlo en <a href="https://resume.io" target="_blank" rel="noopener noreferrer nofollow">el sitio de resume.io</a>.
+Las consultamos el 20 de diciembre de 2026. La página de precios no aclaraba si se puede descargar Word, exportar datos, si las descargas gratuitas llevan su marca ni si alguien confirma los empleos. Puede comprobarlo en <a href="https://resume.io" target="_blank" rel="noopener noreferrer nofollow">el sitio de resume.io</a>.
 
 | Característica | resume.io | ClearHire | Página de resume.io |
 | --- | --- | --- | --- |

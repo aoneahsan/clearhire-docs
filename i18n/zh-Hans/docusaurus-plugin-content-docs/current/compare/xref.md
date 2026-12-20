@@ -1,11 +1,11 @@
 ---
 id: xref
 title: "Xref 与 ClearHire：两者有何不同，从哪里开始"
-description: "Xref 为雇主自动开展推荐人核查；ClearHire 任职记录属于当事人，经公司确认后可供其后续雇主查看。两者没有可迁移内容。事实核查于 2026 年 12 月 1 日。"
+description: "Xref 为雇主自动开展推荐人核查；ClearHire 任职记录属于当事人，经公司确认后可供其后续雇主查看。两者没有可迁移内容。事实核查于 2026 年 12 月 20 日。"
 slug: /compare/xref
 sidebar_label: "Xref"
 last_update:
-  date: 2026-12-01
+  date: 2026-12-20
   author: ClearHire team
 ---
 
@@ -24,7 +24,7 @@ Xref 的推荐人答复为提出请求的雇主收集，会留在该雇主手中
 
 ## Xref 自有页面说明了什么
 
-核查日期：2026 年 12 月 1 日，来源为价格页面。页面未说明是否涵盖过去的任职经历，也没有提及公司评价。您可以在 <a href="https://www.xref.com" target="_blank" rel="noopener noreferrer nofollow">Xref 网站</a>自行核对。
+核查日期：2026 年 12 月 20 日，来源为价格页面。页面未说明是否涵盖过去的任职经历，也没有提及公司评价。您可以在 <a href="https://www.xref.com" target="_blank" rel="noopener noreferrer nofollow">Xref 网站</a>自行核对。
 
 | 项目 | Xref | ClearHire | Xref 来源页面 |
 | --- | --- | --- | --- |

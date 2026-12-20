@@ -1,11 +1,11 @@
 ---
 id: jobicy
 title: "从 Jobicy 转到 ClearHire：迁移步骤与已核查事实"
-description: "将 ClearHire 与 Jobicy 配合使用：那里有一次性付费的 30 天远程职位发布，这里可另行发布并让候选人筛选愿意回复任职申报的公司。事实核查于 2026 年 12 月 1 日。"
+description: "将 ClearHire 与 Jobicy 配合使用：那里有一次性付费的 30 天远程职位发布，这里可另行发布并让候选人筛选愿意回复任职申报的公司。事实核查于 2026 年 12 月 20 日。"
 slug: /compare/jobicy
 sidebar_label: "Jobicy"
 last_update:
-  date: 2026-12-01
+  date: 2026-12-20
   author: ClearHire team
 ---
 
@@ -30,7 +30,7 @@ ClearHire 的职位发布免费，候选人可以筛选愿意回复任职申报�
 
 ## Jobicy 自有页面说明了什么
 
-核查日期：2026 年 12 月 1 日，来源为价格页面。它没有提及已核实雇主筛选或任职确认。各行来源可在 <a href="https://jobicy.com" target="_blank" rel="noopener noreferrer nofollow">Jobicy 网站</a>查看。
+核查日期：2026 年 12 月 20 日，来源为价格页面。它没有提及已核实雇主筛选或任职确认。各行来源可在 <a href="https://jobicy.com" target="_blank" rel="noopener noreferrer nofollow">Jobicy 网站</a>查看。
 
 | 项目 | Jobicy | ClearHire | Jobicy 来源页面 |
 | --- | --- | --- | --- |

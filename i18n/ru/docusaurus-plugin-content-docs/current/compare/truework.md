@@ -1,11 +1,11 @@
 ---
 id: truework
 title: "Truework и ClearHire: различия и с чего начать"
-description: "Truework продаёт проверки трудоустройства и дохода кредиторам; ClearHire хранит подтверждённую запись для самого человека. Переноса нет. Факты проверены 1 декабря 2026 года."
+description: "Truework продаёт проверки трудоустройства и дохода кредиторам; ClearHire хранит подтверждённую запись для самого человека. Переноса нет. Факты проверены 20 декабря 2026 года."
 slug: /compare/truework
 sidebar_label: "Truework"
 last_update:
-  date: 2026-12-01
+  date: 2026-12-20
   author: ClearHire team
 ---
 
@@ -24,7 +24,7 @@ ClearHire создан для человека, чья это трудовая �
 
 ## Что сказано на странице Truework
 
-Страница цен проверена 1 декабря 2026 года. Она не упоминала бесплатный план, поддержку прежних должностей или отзывы о компаниях. Источник строки — <a href="https://www.truework.com" target="_blank" rel="noopener noreferrer nofollow">сайт Truework</a>.
+Страница цен проверена 20 декабря 2026 года. Она не упоминала бесплатный план, поддержку прежних должностей или отзывы о компаниях. Источник строки — <a href="https://www.truework.com" target="_blank" rel="noopener noreferrer nofollow">сайт Truework</a>.
 
 | Возможность | Truework | ClearHire | Страница Truework |
 | --- | --- | --- | --- |

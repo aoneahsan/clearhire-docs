@@ -29,9 +29,9 @@ ClearHire 公开列出 Pro 和 Team 的价格。您可以在应用中申请方�
 
 | ZipRecruiter 套餐 | 价格 | 说明 | 来源页面 |
 | --- | --- | --- | --- |
-| Standard | 未公开价格 | 仅提供报价：页面写有“免费试用”，未列出金额 | <a href="https://www.ziprecruiter.com/pricing" target="_blank" rel="noopener noreferrer nofollow">ziprecruiter.com/pricing</a> |
-| Premium | 未公开价格 | 仅提供报价：方案页面未列出金额 | <a href="https://www.ziprecruiter.com/pricing" target="_blank" rel="noopener noreferrer nofollow">ziprecruiter.com/pricing</a> |
-| Pro | 未公开价格 | 仅提供报价：须通过邮件或电话联系，页面未列出金额 | <a href="https://www.ziprecruiter.com/pricing" target="_blank" rel="noopener noreferrer nofollow">ziprecruiter.com/pricing</a> |
+| Standard | 未公开价格 | 页面写有“免费试用”，未列出金额 | <a href="https://www.ziprecruiter.com/pricing" target="_blank" rel="noopener noreferrer nofollow">ziprecruiter.com/pricing</a> |
+| Premium | 未公开价格 | — | <a href="https://www.ziprecruiter.com/pricing" target="_blank" rel="noopener noreferrer nofollow">ziprecruiter.com/pricing</a> |
+| Pro | 未公开价格 | 须通过邮件或电话联系，页面未列出金额 | <a href="https://www.ziprecruiter.com/pricing" target="_blank" rel="noopener noreferrer nofollow">ziprecruiter.com/pricing</a> |
 
 ClearHire 公开列出的价格和申请步骤见[付费方案](/features/paid-plans)。并排比较见 [ClearHire 与 ZipRecruiter](https://clearhire.aoneahsan.com/compare/ziprecruiter)。
 

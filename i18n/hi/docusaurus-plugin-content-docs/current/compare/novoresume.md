@@ -1,11 +1,11 @@
 ---
 id: novoresume
 title: "Novoresume से ClearHire पर आना: चरण और दिनांक सहित तथ्य"
-description: "Novoresume से ClearHire पर आना: Basic का एक पृष्ठ वाला रिज़्यूमे ब्रांडिंग सहित PDF में आता है; उसका पाठ दर्ज करें, अलग संस्करण बनाएँ और हर पद की पुष्टि कराएँ। तथ्य 1 दिसंबर 2026 को जाँचे गए।"
+description: "Novoresume से ClearHire पर आना: Basic का एक पृष्ठ वाला रिज़्यूमे ब्रांडिंग सहित PDF में आता है; उसका पाठ दर्ज करें, अलग संस्करण बनाएँ और हर पद की पुष्टि कराएँ। तथ्य 20 दिसंबर 2026 को जाँचे गए।"
 slug: /compare/novoresume
 sidebar_label: "Novoresume"
 last_update:
-  date: 2026-12-01
+  date: 2026-12-20
   author: ClearHire team
 ---
 
@@ -26,7 +26,7 @@ Novoresume का मुफ़्त Basic प्लान समाप्त �
 
 ## Novoresume के पृष्ठों पर क्या लिखा है
 
-1 दिसंबर 2026 को पढ़ा गया। मूल्य पृष्ठ पर Word डाउनलोड, डेटा निर्यात या पद की पुष्टि का ज़िक्र नहीं था। हमारी बात जाँचने के लिए <a href="https://novoresume.com" target="_blank" rel="noopener noreferrer nofollow">Novoresume की साइट</a> खोलें।
+20 दिसंबर 2026 को पढ़ा गया। मूल्य पृष्ठ पर Word डाउनलोड, डेटा निर्यात या पद की पुष्टि का ज़िक्र नहीं था। हमारी बात जाँचने के लिए <a href="https://novoresume.com" target="_blank" rel="noopener noreferrer nofollow">Novoresume की साइट</a> खोलें।
 
 | क्या | Novoresume | ClearHire | Novoresume का पृष्ठ |
 | --- | --- | --- | --- |
@@ -38,7 +38,7 @@ Novoresume का मुफ़्त Basic प्लान समाप्त �
 | Novoresume प्लान | मूल्य | टिप्पणी | पृष्ठ |
 | --- | --- | --- | --- |
 | Basic | $0 प्रति माह | मुफ़्त प्लान समाप्त नहीं होता; PDF पर Novoresume की ब्रांडिंग | <a href="https://novoresume.com/pricing" target="_blank" rel="noopener noreferrer nofollow">novoresume.com/pricing</a> |
-| Pro | सार्वजनिक मूल्य नहीं | केवल कोटेशन: एक, तीन या छह महीने; एक भुगतान; पढ़े गए पृष्ठ पर रकम नहीं थी | <a href="https://novoresume.com/pricing" target="_blank" rel="noopener noreferrer nofollow">novoresume.com/pricing</a> |
+| Pro | सार्वजनिक मूल्य नहीं | एक, तीन या छह महीने; एक भुगतान; पढ़े गए पृष्ठ पर रकम नहीं थी | <a href="https://novoresume.com/pricing" target="_blank" rel="noopener noreferrer nofollow">novoresume.com/pricing</a> |
 
 हमारी ओर का विवरण [पेड प्लान](/features/paid-plans) पर है और पूरी तुलना [ClearHire बनाम Novoresume](https://clearhire.aoneahsan.com/compare/novoresume) में है।
 

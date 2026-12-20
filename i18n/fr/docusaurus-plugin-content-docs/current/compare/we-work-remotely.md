@@ -1,11 +1,11 @@
 ---
 id: we-work-remotely
 title: "Passer de We Work Remotely à ClearHire : étapes et faits datés"
-description: "Utiliser ClearHire à côté de We Work Remotely : publier ici sans frais par annonce et laisser les candidats filtrer les entreprises qui répondent aux demandes de confirmation. Faits vérifiés le 1er décembre 2026."
+description: "Utiliser ClearHire à côté de We Work Remotely : publier ici sans frais par annonce et laisser les candidats filtrer les entreprises qui répondent aux demandes de confirmation. Faits vérifiés le 20 décembre 2026."
 slug: /compare/we-work-remotely
 sidebar_label: "We Work Remotely"
 last_update:
-  date: 2026-12-01
+  date: 2026-12-20
   author: L’équipe ClearHire
 ---
 
@@ -30,7 +30,7 @@ Sur ClearHire, les candidats peuvent filtrer les entreprises qui répondent aux 
 
 ## Ce qu’indique la page de We Work Remotely
 
-Page des formules consultée le 1er décembre 2026. Elle ne mentionnait ni filtre des employeurs vérifiés ni confirmation de poste. Vérifiez sur <a href="https://weworkremotely.com" target="_blank" rel="noopener noreferrer nofollow">le site de We Work Remotely</a>.
+Page des formules consultée le 20 décembre 2026. Elle ne mentionnait ni filtre des employeurs vérifiés ni confirmation de poste. Vérifiez sur <a href="https://weworkremotely.com" target="_blank" rel="noopener noreferrer nofollow">le site de We Work Remotely</a>. Le 20 décembre 2026, la page présentait à certaines visites un Quarterly Hiring Plan à partir de 99 $ tous les 30 jours à la place de la formule annuelle. Les lots affichaient toujours 134,55 $ au lieu de 179,40 $.
 
 | Critère | We Work Remotely | ClearHire | Page de We Work Remotely |
 | --- | --- | --- | --- |
@@ -39,7 +39,7 @@ Page des formules consultée le 1er décembre 2026. Elle ne mentionnait ni filtr
 | Formule We Work Remotely | Prix | Précision | Page |
 | --- | --- | --- | --- |
 | Standard Job Post | 299 $ par annonce | — | <a href="https://weworkremotely.com/remote-jobs/find-your-plan" target="_blank" rel="noopener noreferrer nofollow">weworkremotely.com/…</a> |
-| Bulk Job Posts | 179,40 $ par annonce | À partir de 179,40 $ par offre, utilisables sous 12 mois ; une promotion Black Friday indiquait 134,55 $ par offre jusqu’au 4 décembre 2026 | <a href="https://weworkremotely.com/remote-jobs/find-your-plan" target="_blank" rel="noopener noreferrer nofollow">weworkremotely.com/…</a> |
+| Bulk Job Posts | 179,40 $ par annonce | À partir de 179,40 $ par offre, utilisables sous 12 mois ; le 20 décembre 2026, la page affichait 134,55 $ par offre à la place | <a href="https://weworkremotely.com/remote-jobs/find-your-plan" target="_blank" rel="noopener noreferrer nofollow">weworkremotely.com/…</a> |
 | Annual Hiring Plan | 49,99 $ pour 30 jours | Abonnement : une offre active pendant 12 mois, remplaçable tous les 30 jours | <a href="https://weworkremotely.com/remote-jobs/find-your-plan" target="_blank" rel="noopener noreferrer nofollow">weworkremotely.com/…</a> |
 
 Nos prix : [Formules payantes](/features/paid-plans). Comparaison détaillée : [ClearHire face à We Work Remotely](https://clearhire.aoneahsan.com/compare/we-work-remotely).

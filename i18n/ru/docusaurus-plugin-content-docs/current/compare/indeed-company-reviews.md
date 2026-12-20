@@ -1,11 +1,11 @@
 ---
 id: indeed-company-reviews
 title: "Отзывы о компаниях Indeed и ClearHire: различия и с чего начать"
-description: "Отзывы Indeed — анонимные рассказы о работе; в ClearHire отзывы связаны с подтверждённой должностью. Переноса нет. Факты проверены 1 декабря 2026 года."
+description: "Отзывы Indeed — анонимные рассказы о работе; в ClearHire отзывы связаны с подтверждённой должностью. Переноса нет. Факты проверены 20 декабря 2026 года."
 slug: /compare/indeed-company-reviews
 sidebar_label: "Отзывы Indeed"
 last_update:
-  date: 2026-12-01
+  date: 2026-12-20
   author: ClearHire team
 ---
 
@@ -24,7 +24,7 @@ last_update:
 
 ## Что сказано в правилах Indeed
 
-Проверено 1 декабря 2026 года. Правила не упоминали отзывы компаний о людях или подтверждение должностей. Вы можете проверить это на <a href="https://www.indeed.com/help/job-seekers/articles/360046789111-company-reviews-best-practices-policies-and-guidelines" target="_blank" rel="noopener noreferrer nofollow">сайте Indeed</a>.
+Проверено 20 декабря 2026 года. Правила не упоминали отзывы компаний о людях или подтверждение должностей. Вы можете проверить это на <a href="https://www.indeed.com/help/job-seekers/articles/360046789111-company-reviews-best-practices-policies-and-guidelines" target="_blank" rel="noopener noreferrer nofollow">сайте Indeed</a>.
 
 | Возможность | Отзывы Indeed | ClearHire | Страница Indeed |
 | --- | --- | --- | --- |

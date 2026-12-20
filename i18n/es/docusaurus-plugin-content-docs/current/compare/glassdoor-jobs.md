@@ -40,7 +40,7 @@ La consultamos el 1 de diciembre de 2026. No encontramos un filtro de empresas v
 
 | Plan de Glassdoor for Employers | Precio | Nota | Página |
 | --- | --- | --- | --- |
-| Imagen de empleador y contratación integrada | Precio no publicado | Solo presupuesto: la página no muestra ningún importe; indica «Grow your employer brand with Glassdoor. Hire with Indeed.» | <a href="https://www.glassdoor.com/employers/" target="_blank" rel="noopener noreferrer nofollow">glassdoor.com/employers</a> |
+| Imagen de empleador y contratación integrada | Precio no publicado | La página no muestra ningún importe; indica «Grow your employer brand with Glassdoor. Hire with Indeed.» | <a href="https://www.glassdoor.com/employers/" target="_blank" rel="noopener noreferrer nofollow">glassdoor.com/employers</a> |
 
 Nuestros planes: [Planes de pago](/features/paid-plans). Comparación directa: [ClearHire frente a Glassdoor for Employers](https://clearhire.aoneahsan.com/compare/glassdoor-jobs).
 

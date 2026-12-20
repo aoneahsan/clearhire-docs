@@ -1,11 +1,11 @@
 ---
 id: we-work-remotely
 title: "Moving from We Work Remotely to ClearHire: steps and dated facts"
-description: "Using ClearHire beside We Work Remotely: post a role here without the per-post fee, and let candidates filter to companies that answer claims. Facts checked 1 December 2026."
+description: "Using ClearHire beside We Work Remotely: post a role here without the per-post fee, and let candidates filter to companies that answer claims. Facts checked 20 December 2026."
 slug: /compare/we-work-remotely
 sidebar_label: "We Work Remotely"
 last_update:
-  date: 2026-12-01
+  date: 2026-12-20
   author: ClearHire team
 ---
 
@@ -30,7 +30,7 @@ On ClearHire, candidates can filter to companies that answer employment claims, 
 
 ## What We Work Remotely’s page says
 
-Read on 1 December 2026, on the plans page. It said nothing on filtering by verified employers, or on role confirmation. <a href="https://weworkremotely.com" target="_blank" rel="noopener noreferrer nofollow">We Work Remotely’s site</a> is one click away if you want to check us.
+Read on 20 December 2026, on the plans page. It said nothing on filtering by verified employers, or on role confirmation. <a href="https://weworkremotely.com" target="_blank" rel="noopener noreferrer nofollow">We Work Remotely’s site</a> is one click away if you want to check us. On 20 December 2026 the page showed some visitors a Quarterly Hiring Plan from $99 every 30 days in place of the annual plan. Bulk posts still showed $134.55 against $179.40.
 
 | What | We Work Remotely | ClearHire | We Work Remotely’s page |
 | --- | --- | --- | --- |
@@ -39,7 +39,7 @@ Read on 1 December 2026, on the plans page. It said nothing on filtering by veri
 | We Work Remotely plan | Price | Note | Page |
 | --- | --- | --- | --- |
 | Standard Job Post | $299 per post | — | <a href="https://weworkremotely.com/remote-jobs/find-your-plan" target="_blank" rel="noopener noreferrer nofollow">weworkremotely.com/…</a> |
-| Bulk Job Posts | $179.40 per post | From $179.40/job, used within 12 months; a Black Friday offer showed $134.55/job until 4 December 2026 | <a href="https://weworkremotely.com/remote-jobs/find-your-plan" target="_blank" rel="noopener noreferrer nofollow">weworkremotely.com/…</a> |
+| Bulk Job Posts | $179.40 per post | From $179.40/job, used within 12 months; on 20 December 2026 the page showed $134.55/job against it | <a href="https://weworkremotely.com/remote-jobs/find-your-plan" target="_blank" rel="noopener noreferrer nofollow">weworkremotely.com/…</a> |
 | Annual Hiring Plan | $49.99 for 30 days | Subscription: one job post live for 12 months, replaceable every 30 days | <a href="https://weworkremotely.com/remote-jobs/find-your-plan" target="_blank" rel="noopener noreferrer nofollow">weworkremotely.com/…</a> |
 
 Our prices: [Paid plans](/features/paid-plans). Side by side: [ClearHire vs We Work Remotely](https://clearhire.aoneahsan.com/compare/we-work-remotely).

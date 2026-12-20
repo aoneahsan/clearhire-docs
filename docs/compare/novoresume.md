@@ -1,11 +1,11 @@
 ---
 id: novoresume
 title: "Moving from Novoresume to ClearHire: steps and dated facts"
-description: "Leaving Novoresume for ClearHire: your one-page Basic resume comes out as a branded PDF; copy it in, split it into versions, get each role countersigned. Facts checked 1 December 2026."
+description: "Leaving Novoresume for ClearHire: your one-page Basic resume comes out as a branded PDF; copy it in, split it into versions, get each role countersigned. Facts checked 20 December 2026."
 slug: /compare/novoresume
 sidebar_label: "Novoresume"
 last_update:
-  date: 2026-12-01
+  date: 2026-12-20
   author: ClearHire team
 ---
 
@@ -26,7 +26,7 @@ If one well-made page is all you will ever need, that is a fair deal. ClearHire 
 
 ## What Novoresume’s pages say
 
-Read on 1 December 2026. Their pricing page did not mention Word downloads, data exports or anyone confirming a role. <a href="https://novoresume.com" target="_blank" rel="noopener noreferrer nofollow">Novoresume’s site</a> is one click away if you want to check us.
+Read on 20 December 2026. Their pricing page did not mention Word downloads, data exports or anyone confirming a role. <a href="https://novoresume.com" target="_blank" rel="noopener noreferrer nofollow">Novoresume’s site</a> is one click away if you want to check us.
 
 | What | Novoresume | ClearHire | Novoresume’s page |
 | --- | --- | --- | --- |
@@ -38,7 +38,7 @@ Read on 1 December 2026. Their pricing page did not mention Word downloads, data
 | Novoresume plan | Price | Note | Page |
 | --- | --- | --- | --- |
 | Basic | $0 a month | Free; the free plan does not expire; Novoresume branding on the PDF | <a href="https://novoresume.com/pricing" target="_blank" rel="noopener noreferrer nofollow">novoresume.com/pricing</a> |
-| Pro | No public price | Quote only: 1, 3 or 6 months, one payment; amount not in the page text we could read | <a href="https://novoresume.com/pricing" target="_blank" rel="noopener noreferrer nofollow">novoresume.com/pricing</a> |
+| Pro | No public price | 1, 3 or 6 months, one payment; amount not in the page text we could read | <a href="https://novoresume.com/pricing" target="_blank" rel="noopener noreferrer nofollow">novoresume.com/pricing</a> |
 
 Our side is on [Paid plans](/features/paid-plans), and [ClearHire vs Novoresume](https://clearhire.aoneahsan.com/compare/novoresume) has the full comparison.
 

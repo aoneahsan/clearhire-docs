@@ -1,11 +1,11 @@
 ---
 id: jobicy
 title: "Pasar de Jobicy a ClearHire: pasos y datos fechados"
-description: "Use ClearHire junto a Jobicy: una oferta remota de pago único por 30 días allí, una publicación aquí y un filtro de empresas que responden a declaraciones laborales. Consulta del 1 de diciembre de 2026."
+description: "Use ClearHire junto a Jobicy: una oferta remota de pago único por 30 días allí, una publicación aquí y un filtro de empresas que responden a declaraciones laborales. Consulta del 20 de diciembre de 2026."
 slug: /compare/jobicy
 sidebar_label: "Jobicy"
 last_update:
-  date: 2026-12-01
+  date: 2026-12-20
   author: El equipo de ClearHire
 ---
 
@@ -30,7 +30,7 @@ En ClearHire, publicar es gratis y los candidatos pueden filtrar por empresas qu
 
 ## Qué dice la página de Jobicy
 
-Consultamos la página de precios el 1 de diciembre de 2026. No mencionaba un filtro de empresas verificadas ni confirmación de puestos. La fuente de cada fila está en el <a href="https://jobicy.com" target="_blank" rel="noopener noreferrer nofollow">sitio de Jobicy</a>.
+Consultamos la página de precios el 20 de diciembre de 2026. No mencionaba un filtro de empresas verificadas ni confirmación de puestos. La fuente de cada fila está en el <a href="https://jobicy.com" target="_blank" rel="noopener noreferrer nofollow">sitio de Jobicy</a>.
 
 | Tema | Jobicy | ClearHire | Página de Jobicy |
 | --- | --- | --- | --- |

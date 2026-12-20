@@ -1,11 +1,11 @@
 ---
 id: myperfectresume
 title: "Moving from MyPerfectResume to ClearHire: steps and dated facts"
-description: "Leaving MyPerfectResume for ClearHire: free downloads are TXT, PDF and Word sit on a renewing plan. Bring your trade’s wording across and get roles countersigned. Facts checked 1 December 2026."
+description: "Leaving MyPerfectResume for ClearHire: free downloads are TXT, PDF and Word sit on a renewing plan. Bring your trade’s wording across and get roles countersigned. Facts checked 20 December 2026."
 slug: /compare/myperfectresume
 sidebar_label: "MyPerfectResume"
 last_update:
-  date: 2026-12-01
+  date: 2026-12-20
   author: ClearHire team
 ---
 
@@ -27,7 +27,7 @@ If wording for your trade is the help you want, it gives you that. ClearHire is 
 
 ## What MyPerfectResume’s pages say
 
-Read on 1 December 2026. The pricing page did not mention data exports, whether free downloads carry its name, or role confirmation. Check any row yourself on <a href="https://www.myperfectresume.com" target="_blank" rel="noopener noreferrer nofollow">MyPerfectResume’s site</a>.
+Read on 20 December 2026. The pricing page did not mention data exports, whether free downloads carry its name, or role confirmation. Check any row yourself on <a href="https://www.myperfectresume.com" target="_blank" rel="noopener noreferrer nofollow">MyPerfectResume’s site</a>. On 20 December 2026 the page showed our reader prices in Canadian dollars, so the US prices here are the ones read on 1 December.
 
 | What | MyPerfectResume | ClearHire | MyPerfectResume’s page |
 | --- | --- | --- | --- |
@@ -39,7 +39,7 @@ Read on 1 December 2026. The pricing page did not mention data exports, whether 
 | MyPerfectResume plan | Price | Note | Page |
 | --- | --- | --- | --- |
 | Free plan | $0 a month | Unlimited downloads in TXT format | <a href="https://www.myperfectresume.com/pricing" target="_blank" rel="noopener noreferrer nofollow">myperfectresume.com/pricing</a> |
-| 14-day trial | No public price | Quote only: after 14 days, auto-renews at $23.95 billed every 4 weeks; the trial amount was not in the page text we could read | <a href="https://www.myperfectresume.com/pricing" target="_blank" rel="noopener noreferrer nofollow">myperfectresume.com/pricing</a> |
+| 14-day trial | No public price | After 14 days, auto-renews at $23.95 billed every 4 weeks; the trial amount was not in the page text we could read | <a href="https://www.myperfectresume.com/pricing" target="_blank" rel="noopener noreferrer nofollow">myperfectresume.com/pricing</a> |
 | Annual | $95.40 a year | $7.95/month, paid up-front, renews each year | <a href="https://www.myperfectresume.com/pricing" target="_blank" rel="noopener noreferrer nofollow">myperfectresume.com/pricing</a> |
 
 What ClearHire costs is on [Paid plans](/features/paid-plans). The comparison: [ClearHire vs MyPerfectResume](https://clearhire.aoneahsan.com/compare/myperfectresume).

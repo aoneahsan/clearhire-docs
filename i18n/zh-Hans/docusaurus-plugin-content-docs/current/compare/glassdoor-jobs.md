@@ -40,7 +40,7 @@ ClearHire 公开价格。公司页面上的标记表示您会答复任职申报�
 
 | Glassdoor for Employers 方案 | 价格 | 说明 | 来源页面 |
 | --- | --- | --- | --- |
-| 雇主品牌与打包招聘 | 未公开价格 | 仅提供报价：页面没有金额；其说明是通过 Glassdoor 建立雇主品牌，并通过 Indeed 招聘 | <a href="https://www.glassdoor.com/employers/" target="_blank" rel="noopener noreferrer nofollow">glassdoor.com/employers</a> |
+| 雇主品牌与打包招聘 | 未公开价格 | 页面没有金额；其说明是通过 Glassdoor 建立雇主品牌，并通过 Indeed 招聘 | <a href="https://www.glassdoor.com/employers/" target="_blank" rel="noopener noreferrer nofollow">glassdoor.com/employers</a> |
 
 ClearHire 方面请看[付费套餐](/features/paid-plans)。并排比较见 [ClearHire 与 Glassdoor for Employers](https://clearhire.aoneahsan.com/compare/glassdoor-jobs)。
 

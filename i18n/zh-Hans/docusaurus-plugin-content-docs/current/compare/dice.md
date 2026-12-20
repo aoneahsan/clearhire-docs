@@ -1,11 +1,11 @@
 ---
 id: dice
 title: "从 Dice 转到 ClearHire：迁移步骤与已核查事实"
-description: "将 ClearHire 与 Dice 配合使用：技术招聘团队无需按月购买职位名额，也能查看由前雇主签字确认的任职经历。事实核查于 2026 年 12 月 1 日。"
+description: "将 ClearHire 与 Dice 配合使用：技术招聘团队无需按月购买职位名额，也能查看由前雇主签字确认的任职经历。事实核查于 2026 年 12 月 20 日。"
 slug: /compare/dice
 sidebar_label: "Dice"
 last_update:
-  date: 2026-12-01
+  date: 2026-12-20
   author: ClearHire team
 ---
 
@@ -31,7 +31,7 @@ ClearHire 适合偶尔发布职位，同时希望看到候选人任职经历已�
 
 ## Dice 自有页面说明了什么
 
-核查日期：2026 年 12 月 1 日，来源为招聘价格页面。页面没有提及已核实雇主筛选或任职确认。您可以直接查看 <a href="https://www.dice.com/hiring" target="_blank" rel="noopener noreferrer nofollow">Dice 网站</a>核对。
+核查日期：2026 年 12 月 20 日，来源为招聘价格页面。页面没有提及已核实雇主筛选或任职确认。您可以直接查看 <a href="https://www.dice.com/hiring" target="_blank" rel="noopener noreferrer nofollow">Dice 网站</a>核对。
 
 | 项目 | Dice | ClearHire | Dice 来源页面 |
 | --- | --- | --- | --- |

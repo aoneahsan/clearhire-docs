@@ -1,11 +1,11 @@
 ---
 id: livecareer
 title: "Pasar de LiveCareer a ClearHire: pasos y datos fechados"
-description: "LiveCareer permite descargar TXT gratis; su prueba añade PDF, Word y RTF. Traslade el texto a ClearHire y solicite la confirmación de los empleos. Datos comprobados el 1 de diciembre de 2026."
+description: "LiveCareer permite descargar TXT gratis; su prueba añade PDF, Word y RTF. Traslade el texto a ClearHire y solicite la confirmación de los empleos. Datos comprobados el 20 de diciembre de 2026."
 slug: /compare/livecareer
 sidebar_label: "LiveCareer"
 last_update:
-  date: 2026-12-01
+  date: 2026-12-20
   author: ClearHire team
 ---
 
@@ -26,7 +26,7 @@ Si ya paga LiveCareer y necesita RTF, puede tener sentido quedarse. ClearHire si
 
 ## Qué dicen las páginas de LiveCareer
 
-Las consultamos el 1 de diciembre de 2026. La página de precios no mencionaba exportaciones de datos, si los archivos gratuitos llevan la marca de LiveCareer, cartas de presentación ni confirmación de empleos. Puede verificar cada fila en <a href="https://www.livecareer.com" target="_blank" rel="noopener noreferrer nofollow">el sitio de LiveCareer</a>.
+Las consultamos el 20 de diciembre de 2026. La página de precios no mencionaba exportaciones de datos, si los archivos gratuitos llevan la marca de LiveCareer, cartas de presentación ni confirmación de empleos. Puede verificar cada fila en <a href="https://www.livecareer.com" target="_blank" rel="noopener noreferrer nofollow">el sitio de LiveCareer</a>.
 
 | Característica | LiveCareer | ClearHire | Página de LiveCareer |
 | --- | --- | --- | --- |

@@ -1,11 +1,11 @@
 ---
 id: flowcv
 title: "从 FlowCV 转到 ClearHire：迁移步骤与已核查事实"
-description: "从 FlowCV 转到 ClearHire：它的免费 PDF 不带品牌字样，我们的免费文件会带一行。了解如何迁移简历、求职信和已追踪的职位。事实核查于 2026 年 12 月 1 日。"
+description: "从 FlowCV 转到 ClearHire：它的免费 PDF 不带品牌字样，我们的免费文件会带一行。了解如何迁移简历、求职信和已追踪的职位。事实核查于 2026 年 12 月 20 日。"
 slug: /compare/flowcv
 sidebar_label: "FlowCV"
 last_update:
-  date: 2026-12-01
+  date: 2026-12-20
   author: ClearHire team
 ---
 
@@ -27,7 +27,7 @@ FlowCV 的免费套餐在一个方面尤其慷慨：可制作一份简历、一�
 
 ## FlowCV 自有页面说明了什么
 
-核查日期：2026 年 12 月 1 日。其价格页面未提及 Word 下载、数据导出或任职确认。您可以在 <a href="https://flowcv.com" target="_blank" rel="noopener noreferrer nofollow">FlowCV 网站</a>自行核对。
+核查日期：2026 年 12 月 20 日。其价格页面未提及 Word 下载、数据导出或任职确认。您可以在 <a href="https://flowcv.com" target="_blank" rel="noopener noreferrer nofollow">FlowCV 网站</a>自行核对。
 
 | 项目 | FlowCV | ClearHire | FlowCV 来源页面 |
 | --- | --- | --- | --- |

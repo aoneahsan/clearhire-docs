@@ -1,11 +1,11 @@
 ---
 id: jobicy
 title: "Passer de Jobicy à ClearHire : étapes et faits datés"
-description: "Utiliser ClearHire à côté de Jobicy : une annonce de télétravail de 30 jours payée une fois sur Jobicy, une offre ici et un filtre de candidats pour les entreprises qui confirment les postes. Faits vérifiés le 1er décembre 2026."
+description: "Utiliser ClearHire à côté de Jobicy : une annonce de télétravail de 30 jours payée une fois sur Jobicy, une offre ici et un filtre de candidats pour les entreprises qui confirment les postes. Faits vérifiés le 20 décembre 2026."
 slug: /compare/jobicy
 sidebar_label: "Jobicy"
 last_update:
-  date: 2026-12-01
+  date: 2026-12-20
   author: L’équipe ClearHire
 ---
 
@@ -30,7 +30,7 @@ Publier sur ClearHire est gratuit, et les candidats peuvent filtrer les entrepri
 
 ## Ce qu’indique la page de Jobicy
 
-Page de tarifs consultée le 1er décembre 2026. Elle ne décrivait ni filtre d’employeurs vérifiés ni confirmation de poste. La source de chaque ligne figure sur <a href="https://jobicy.com" target="_blank" rel="noopener noreferrer nofollow">le site de Jobicy</a>.
+Page de tarifs consultée le 20 décembre 2026. Elle ne décrivait ni filtre d’employeurs vérifiés ni confirmation de poste. La source de chaque ligne figure sur <a href="https://jobicy.com" target="_blank" rel="noopener noreferrer nofollow">le site de Jobicy</a>.
 
 | Critère | Jobicy | ClearHire | Page de Jobicy |
 | --- | --- | --- | --- |

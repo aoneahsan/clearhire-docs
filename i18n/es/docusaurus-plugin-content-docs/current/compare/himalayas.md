@@ -1,11 +1,11 @@
 ---
 id: himalayas
 title: "Pasar de Himalayas a ClearHire: pasos y datos fechados"
-description: "Use ClearHire junto a Himalayas: las empresas remotas también pueden publicar aquí y los candidatos filtrar por empresas que confirman empleos. Consulta del 1 de diciembre de 2026."
+description: "Use ClearHire junto a Himalayas: las empresas remotas también pueden publicar aquí y los candidatos filtrar por empresas que confirman empleos. Consulta del 20 de diciembre de 2026."
 slug: /compare/himalayas
 sidebar_label: "Himalayas"
 last_update:
-  date: 2026-12-01
+  date: 2026-12-20
   author: El equipo de ClearHire
 ---
 
@@ -30,7 +30,7 @@ Si contrata a distancia y quiere publicar gratis con una ficha de empresa, Himal
 
 ## Qué dicen las páginas de Himalayas
 
-Consultamos la página de precios el 1 de diciembre de 2026. No mencionaba un filtro de empresas verificadas ni confirmación de puestos. Compruebe los datos en el <a href="https://himalayas.app" target="_blank" rel="noopener noreferrer nofollow">sitio de Himalayas</a>.
+Consultamos la página de precios el 20 de diciembre de 2026. No mencionaba un filtro de empresas verificadas ni confirmación de puestos. Compruebe los datos en el <a href="https://himalayas.app" target="_blank" rel="noopener noreferrer nofollow">sitio de Himalayas</a>.
 
 | Tema | Himalayas | ClearHire | Página de Himalayas |
 | --- | --- | --- | --- |

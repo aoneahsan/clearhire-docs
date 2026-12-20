@@ -1,11 +1,11 @@
 ---
 id: linkedin-jobs
 title: "从 LinkedIn Jobs 转到 ClearHire：迁移步骤与已核查事实"
-description: "将 ClearHire 与 LinkedIn Jobs 配合使用：在这里按公开价格发布职位，继续使用 LinkedIn 人脉网络，并在同一列表中追踪两边的申请。事实核查于 2026 年 12 月 1 日。"
+description: "将 ClearHire 与 LinkedIn Jobs 配合使用：在这里按公开价格发布职位，继续使用 LinkedIn 人脉网络，并在同一列表中追踪两边的申请。事实核查于 2026 年 12 月 20 日。"
 slug: /compare/linkedin-jobs
 sidebar_label: "LinkedIn Jobs"
 last_update:
-  date: 2026-12-01
+  date: 2026-12-20
   author: ClearHire team
 ---
 
@@ -31,7 +31,7 @@ ClearHire 公开价格，提供愿意确认任职经历的公司筛选，并展�
 
 ## LinkedIn 自有页面说明了什么
 
-核查日期：2026 年 12 月 1 日。职位发布页面没有提及已核实雇主筛选或任职确认。LinkedIn 的工作单位核验是另一项功能，另有[专门指南](/compare/linkedin-verifications)。您可以在 <a href="https://business.linkedin.com/talent-solutions/post-jobs" target="_blank" rel="noopener noreferrer nofollow">LinkedIn Jobs 页面</a>自行核对。
+核查日期：2026 年 12 月 20 日。职位发布页面没有提及已核实雇主筛选或任职确认。LinkedIn 的工作单位核验是另一项功能，另有[专门指南](/compare/linkedin-verifications)。您可以在 <a href="https://business.linkedin.com/talent-solutions/post-jobs" target="_blank" rel="noopener noreferrer nofollow">LinkedIn Jobs 页面</a>自行核对。
 
 | 项目 | LinkedIn Jobs | ClearHire | LinkedIn 来源页面 |
 | --- | --- | --- | --- |
@@ -39,7 +39,7 @@ ClearHire 公开价格，提供愿意确认任职经历的公司筛选，并展�
 
 | LinkedIn Jobs 方案 | 价格 | 说明 | 来源页面 |
 | --- | --- | --- | --- |
-| 发布职位 | 未公开价格 | 仅提供报价：价格随招聘需求变化 | <a href="https://business.linkedin.com/talent-solutions/post-jobs" target="_blank" rel="noopener noreferrer nofollow">business.linkedin.com/…</a> |
+| 发布职位 | 未公开价格 | 价格随招聘需求变化 | <a href="https://business.linkedin.com/talent-solutions/post-jobs" target="_blank" rel="noopener noreferrer nofollow">business.linkedin.com/…</a> |
 
 并排比较见 [ClearHire 与 LinkedIn Jobs](https://clearhire.aoneahsan.com/compare/linkedin-jobs)。
 

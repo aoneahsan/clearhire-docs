@@ -1,11 +1,11 @@
 ---
 id: enhancv
 title: "Passer d’Enhancv à ClearHire : étapes et faits datés"
-description: "Quitter Enhancv pour ClearHire : l’offre gratuite dure sept jours et ne télécharge qu’un PDF. Copiez d’abord votre texte, puis faites confirmer vos postes. Informations vérifiées le 1er décembre 2026."
+description: "Quitter Enhancv pour ClearHire : l’offre gratuite dure sept jours et ne télécharge qu’un PDF. Copiez d’abord votre texte, puis faites confirmer vos postes. Informations vérifiées le 20 décembre 2026."
 slug: /compare/enhancv
 sidebar_label: "Enhancv"
 last_update:
-  date: 2026-12-01
+  date: 2026-12-20
   author: Équipe ClearHire
 ---
 
@@ -26,7 +26,7 @@ Si vous adaptez chaque candidature et souhaitez recevoir des suggestions pendant
 
 ## Ce qu’indiquent les pages d’Enhancv
 
-Consultées le 1er décembre 2026. Elles ne mentionnaient ni exportation des données ni confirmation d’un poste par un tiers. La source de chaque ligne se trouve sur <a href="https://enhancv.com" target="_blank" rel="noopener noreferrer nofollow">le site d’Enhancv</a>.
+Consultées le 20 décembre 2026. Elles ne mentionnaient ni exportation des données ni confirmation d’un poste par un tiers. La source de chaque ligne se trouve sur <a href="https://enhancv.com" target="_blank" rel="noopener noreferrer nofollow">le site d’Enhancv</a>. Le 20 décembre 2026, le montant trimestriel ne figurait pas dans le texte de la page ; 69 $ est le chiffre lu le 1er décembre.
 
 | Fonction | Enhancv | ClearHire | Page d’Enhancv |
 | --- | --- | --- | --- |

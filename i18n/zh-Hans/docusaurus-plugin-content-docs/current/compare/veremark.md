@@ -1,11 +1,11 @@
 ---
 id: veremark
 title: "Veremark 与 ClearHire：两者有何不同，从哪里开始"
-description: "Veremark 按候选人向招聘团队销售任职核查；ClearHire 将经确认的任职经历保存在当事人手中。两者没有可迁移内容。事实核查于 2026 年 12 月 1 日。"
+description: "Veremark 按候选人向招聘团队销售任职核查；ClearHire 将经确认的任职经历保存在当事人手中。两者没有可迁移内容。事实核查于 2026 年 12 月 20 日。"
 slug: /compare/veremark
 sidebar_label: "Veremark"
 last_update:
-  date: 2026-12-01
+  date: 2026-12-20
   author: ClearHire team
 ---
 
@@ -24,7 +24,7 @@ ClearHire 则免费将确认结果留在当事人手中，由他们分享给自�
 
 ## Veremark 自有页面说明了什么
 
-核查日期：2026 年 12 月 1 日，来源为价格页面。页面没有提及免费套餐或公司评价。您可以对照 <a href="https://www.veremark.com" target="_blank" rel="noopener noreferrer nofollow">Veremark 网站</a>核查。
+核查日期：2026 年 12 月 20 日，来源为价格页面。页面没有提及免费套餐或公司评价。您可以对照 <a href="https://www.veremark.com" target="_blank" rel="noopener noreferrer nofollow">Veremark 网站</a>核查。
 
 | 项目 | Veremark | ClearHire | Veremark 来源页面 |
 | --- | --- | --- | --- |

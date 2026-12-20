@@ -1,11 +1,11 @@
 ---
 id: blind
 title: "Blind et ClearHire : leurs différences et par où commencer"
-description: "Blind propose des échanges anonymes entre professionnels vérifiés ; ClearHire inscrit la réponse d’une entreprise nommée dans votre parcours. Aucun transfert n’est possible. Faits vérifiés le 1er décembre 2026."
+description: "Blind propose des échanges anonymes entre professionnels vérifiés ; ClearHire inscrit la réponse d’une entreprise nommée dans votre parcours. Aucun transfert n’est possible. Faits vérifiés le 20 décembre 2026."
 slug: /compare/blind
 sidebar_label: "Blind"
 last_update:
-  date: 2026-12-01
+  date: 2026-12-20
   author: L’équipe ClearHire
 ---
 
@@ -25,7 +25,7 @@ Blind est anonyme par conception. Vous n’avez donc pas de données personnelle
 
 ## Ce qu’indique l’accueil de Blind
 
-Consulté le 1er décembre 2026. Seule la page d’accueil était lisible ; la FAQ et les pages d’aide étaient vides. Elle ne mentionnait ni avis des entreprises sur des personnes ni confirmation de poste. Vérifiez vous-même cette ligne sur <a href="https://www.teamblind.com" target="_blank" rel="noopener noreferrer nofollow">le site de Blind</a>.
+Consulté le 20 décembre 2026. Seule la page d’accueil était lisible ; la FAQ et les pages d’aide étaient vides. Elle ne mentionnait ni avis des entreprises sur des personnes ni confirmation de poste. Vérifiez vous-même cette ligne sur <a href="https://www.teamblind.com" target="_blank" rel="noopener noreferrer nofollow">le site de Blind</a>.
 
 | Critère | Blind | ClearHire | Page de Blind |
 | --- | --- | --- | --- |

@@ -1,11 +1,11 @@
 ---
 id: rezi
 title: "Pasar de Rezi a ClearHire: pasos y datos fechados"
-description: "Use una de sus tres descargas PDF gratuitas de Rezi, conserve los puntos redactados con IA que le sirvan y solicite la confirmación de cada empleo. Datos comprobados el 1 de diciembre de 2026."
+description: "Use una de sus tres descargas PDF gratuitas de Rezi, conserve los puntos redactados con IA que le sirvan y solicite la confirmación de cada empleo. Datos comprobados el 20 de diciembre de 2026."
 slug: /compare/rezi
 sidebar_label: "Rezi"
 last_update:
-  date: 2026-12-01
+  date: 2026-12-20
   author: ClearHire team
 ---
 
@@ -26,7 +26,7 @@ Si lo principal para usted es recibir los puntos redactados y le atrae un pago �
 
 ## Qué dicen las páginas de Rezi
 
-Las consultamos el 1 de diciembre de 2026. La página de precios no mencionaba exportaciones de datos, si las descargas gratuitas llevan la marca de Rezi ni la confirmación de empleos. Puede comprobar cada fila en <a href="https://www.rezi.ai" target="_blank" rel="noopener noreferrer nofollow">el sitio de Rezi</a>.
+Las consultamos el 20 de diciembre de 2026. La página de precios no mencionaba exportaciones de datos, si las descargas gratuitas llevan la marca de Rezi ni la confirmación de empleos. Puede comprobar cada fila en <a href="https://www.rezi.ai" target="_blank" rel="noopener noreferrer nofollow">el sitio de Rezi</a>.
 
 | Característica | Rezi | ClearHire | Página de Rezi |
 | --- | --- | --- | --- |
