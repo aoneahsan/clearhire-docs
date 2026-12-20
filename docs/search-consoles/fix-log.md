@@ -3,6 +3,40 @@
 Newest entry first. One section per issue. `live-verified` is ours; `indexed` belongs to Google. This folder is
 excluded from the published site (`docusaurus.config.ts:202`).
 
+## clearhire-docs#1 and the docs-home plan: a home of its own, every page linked, rebuilt band · 2026-12-20 · commit `8c3b89e` (gh-pages `c6392ca3`)
+
+Status: live-verified, google-pending. Six live pages are byte-identical to the build. Typecheck, lint and 17 contract
+checks passed; rendered at 1440 and 390, light and dark, no errors. IndexNow accepted 85 URLs (200).
+
+| Box | SA | What was wrong (evidence) | Root fix | Contract test | Live proof |
+|---|---|---|---|---|---|
+| 1 · home not indexed | SA-P32 | the home was a hero and six feature cards | `src/pages/index.tsx`: an introduction written for the manual, "Start here" in five steps, ten popular guides, five questions with `FAQPage`, the plans and a date (`src/data/homeMeta.ts`) | "introduces ClearHire on the home page: over 500 words, its date, and links to the product, its plans and its app" | `/` 200, byte-identical, 1,757 words on the page |
+| 2 · 34 compare pages | SA-P32 | each already carried the rival's dated prices, sources and a way to move; some had one link in | each page now ends with the rivals of the same kind, by name (`docs/compare/*.md`). Facts read 2026-12-01 | "links every submitted page from the text of at least two others" | all listed pages 200, indexable, in the sitemap |
+| 3 · 3 white-label pages | SA-P32 | the audit asked for noindex | overruled (below); the licence states, the setup page and the questions now link each other in their text | no noindex; two links in | 200, no noindex |
+| 5 · 26 other pages | SA-P32 | several were reachable from the menu only | links in the text of related pages, each saying why to go there | the same two-links check | 64 listed addresses end on an indexable page in the sitemap; the shortest has 1,163 words |
+| Band and `/ecosystem/` | SA-P22 | product order was old, two products missing, his own site described as software | `src/data/ecosystem.json`, `src/data/ecosystemMeta.ts`: the owner's order, 19 in the band, his site as a `WebSite` about a person | "shows the main products in the band and all of them on /ecosystem/, and calls his own site a site" | `/ecosystem/` 200, byte-identical |
+| Publisher and offers | SA-P20 | paid prices were not in the data on every page | `docusaurus.config.ts` | "names every paid price in the offers, and links the project page from every footer" | live with the build |
+
+Also: the two links in the footer's credit line were too dark to read on the slate (`src/css/custom.css`).
+
+Overruled by owner law: box 3 → the white-label pages stay indexable and in the sitemap, and say only what ClearHire's
+licence does.
+
+### Pending
+| Box | Why not done | Who | Next action |
+|---|---|---|---|
+| Whether Google indexes the home and the listed pages | only Google can answer it | audit | inspect the URLs after the next crawl |
+
+### Retest
+```
+H=https://clearhire-docs.aoneahsan.com
+curl -s $H/ | grep -c '"@type":"FAQPage"'
+for p in / /compare/indeed/ /white-label/faq/ /ecosystem/ /about-developer/; do
+  echo "$p $(curl -s -o /dev/null -w '%{http_code}' $H$p) noindex=$(curl -s $H$p | grep -ci 'content="noindex')"; done
+curl -s $H/sitemap.xml | grep -c '<loc>'
+yarn build && yarn seo:contract
+```
+
 ## Docs release beside app Release 1d: answer-first pages, a white-label section of its own (SA-P32) · 2026-12-04 · commit `76d89a1` (gh-pages `5ca638f`)
 
 Status: live-verified, google-pending. Published 2026-12-04 (UTC) after the app's Release 1d went live. Gates: type
