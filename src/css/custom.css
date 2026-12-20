@@ -95,3 +95,9 @@
 .ch-author-card a {
   font-weight: 600;
 }
+
+/* The two links in the credit line sit on the slate footer in both themes, where the page's link blue is too dark. */
+.footer__copyright a {
+  color: var(--ifm-footer-link-color);
+  text-decoration: underline;
+}
