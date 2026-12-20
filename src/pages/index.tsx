@@ -5,6 +5,7 @@ import useDocusaurusContext from '@docusaurus/useDocusaurusContext';
 import Layout from '@theme/Layout';
 
 import {OwnLink} from '@site/src/components/ecosystem/parts';
+import { HOME_UPDATED } from '@site/src/data/homeMeta';
 import {OTHER_PLATFORMS, platformHref} from '@site/src/data/platforms';
 import styles from './index.module.css';
 
@@ -87,20 +88,109 @@ function HomepageHeader(): ReactNode {
   );
 }
 
+/** The path a new account takes, in the order the app takes it. */
+const START: readonly { to: string; label: string; rest: string }[] = [
+  { to: '/getting-started/quick-start', label: 'Sign in with Google', rest: 'and answer the first questions. There is no ClearHire password to set or lose.' },
+  { to: '/getting-started/create-your-profile', label: 'Fill in your profile', rest: 'once, across seven sections. Only a role under Experience can be countersigned.' },
+  { to: '/guides/request-employment-verification', label: 'Ask a past employer to countersign a role', rest: 'early, because the company has seven days to answer.' },
+  { to: '/getting-started/build-your-first-resume', label: 'Build a resume for one job', rest: 'from that profile, then reorder or switch off what this job does not need.' },
+  { to: '/guides/ats-resume-checker', label: 'Check it against the advert', rest: 'before you send it, and see which of the advert’s words are missing.' },
+];
+
+/** The guides people open by name, each with what it settles. */
+const GUIDES: readonly { to: string; label: string; line: string }[] = [
+  { to: '/guides/export-resume-pdf-docx', label: 'PDF or DOCX', line: 'Which file to send when the advert does not say.' },
+  { to: '/features/employment-verification', label: 'What a countersignature proves', line: 'The five states a role can be in, and both clocks.' },
+  { to: '/features/applications-tracking', label: 'Track applications', line: 'Twelve stages on one board, and what each is for.' },
+  { to: '/features/for-companies', label: 'ClearHire for companies', line: 'Listing, posting jobs, and answering somebody’s claim.' },
+  { to: '/features/company-reviews', label: 'Review a company', line: 'Who may write one, and why there is no score.' },
+  { to: '/guides/data-export-and-deletion', label: 'Export or delete your data', line: 'What the file holds, and what deletion removes.' },
+  { to: '/features/notifications', label: 'Emails and notifications', line: 'What is sent, when, and how to turn one off.' },
+  { to: '/features/paid-plans', label: 'Pro and Team', line: 'How a plan is requested, and what happens if it ends.' },
+  { to: '/developers', label: 'For developers', line: 'Access keys, webhooks, a calendar feed and an MCP server.' },
+  { to: '/compare', label: 'Moving from another product', line: 'One page each for 39 resume builders, job boards and record checks.' },
+];
+
+/** `FAQPage` markup is built from this section's own HTML (`src/plugins/faqSchema.ts`). */
+const QUESTIONS: readonly { q: string; a: ReactNode }[] = [
+  { q: 'Is a countersigned role a background check?', a: <>No. One company confirmed three things it has on file: the job title, the company and the dates. Nobody checked your identity, your references or how well you did the job.</> },
+  { q: 'What if my old company never answers?', a: <>The request expires after seven days and the role stays unconfirmed, which is how every role starts. It is not marked as declined. You can <Link to="/guides/request-employment-verification">ask again</Link>.</> },
+  { q: 'Can a company see my profile before I publish it?', a: <>No. A profile is private until you publish it. A company you ask to countersign a role sees that one request.</> },
+  { q: 'Do I need a paid plan to get a role countersigned?', a: <>No. It works the same on Free, and a role countersigned there is identical to one countersigned on Pro. Paid plans raise limits such as saved resumes and job alerts.</> },
+  { q: 'Is there an iPhone app?', a: <>No, and there is no date for one. On an iPhone or iPad, open the web app in Safari. The Android app is on Google Play, and both use one account.</> },
+];
+
+const updatedOn = new Intl.DateTimeFormat('en-GB', { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' }).format(new Date(`${HOME_UPDATED}T00:00:00Z`));
+
 function HomepageAnswer(): ReactNode {
   return (
     <section className={styles.answer} aria-labelledby="what-is-clearhire">
       <div className="container">
         <h2 id="what-is-clearhire" className={styles.sectionTitle}>What is ClearHire?</h2>
         <p>
-          A resume builder and job board built around one claim a resume cannot make about itself: that you held this
-          title, at this company, between these dates. You claim a role. A named person at that company answers from its
-          records, and their name, job title and the date stay on the record.
+          ClearHire is a resume builder and job board where a past employer can confirm a role. You say you held this
+          title, at this company, between these dates. Somebody at that company looks it up and answers, and their name,
+          their job title and the date stay beside the role, on your profile and on every resume that includes it.
         </p>
         <p>
-          A role nobody has confirmed is not false. It is unconfirmed, and it says so. The{' '}
-          <Link to="/intro">introduction</Link> covers who it is for and what it will not claim.
+          A role nobody has confirmed is not false. It is unconfirmed, and the page says so. The{' '}
+          <Link to="/intro">introduction</Link> sets out what a countersignature proves and what it does not.
         </p>
+        <p>
+          This site is the manual. It covers the resume builder and its six export formats, the job board, the board that
+          tracks your applications, reviews between people and the companies that employed them, and the side a company
+          sees. It also says where ClearHire stops: there is no importer, no iPhone app and no browser extension.
+        </p>
+        <p>
+          Read it signed out. You need an account only to do what the pages describe, on the{' '}
+          <OwnLink href={APP_URL}>web app</OwnLink> or the <OwnLink href={PLAY_URL}>Android app</OwnLink>.
+        </p>
+      </div>
+    </section>
+  );
+}
+
+function StartHere(): ReactNode {
+  return (
+    <section className={styles.answer} aria-labelledby="start-here">
+      <div className="container">
+        <h2 id="start-here" className={styles.sectionTitle}>Start here</h2>
+        <ol className={styles.steps}>
+          {START.map((step) => (
+            <li key={step.to}><Link to={step.to}>{step.label}</Link> {step.rest}</li>
+          ))}
+        </ol>
+      </div>
+    </section>
+  );
+}
+
+function PopularGuides(): ReactNode {
+  return (
+    <section className={styles.answer} aria-labelledby="popular-guides">
+      <div className="container">
+        <h2 id="popular-guides" className={styles.sectionTitle}>Popular guides</h2>
+        <ul className={styles.guides}>
+          {GUIDES.map((guide) => (
+            <li key={guide.to}><Link to={guide.to}>{guide.label}</Link><span>{guide.line}</span></li>
+          ))}
+        </ul>
+      </div>
+    </section>
+  );
+}
+
+function Questions(): ReactNode {
+  return (
+    <section className={styles.answer} aria-labelledby="questions" data-faq="">
+      <div className="container">
+        <h2 id="questions" className={styles.sectionTitle}>Questions people ask first</h2>
+        {QUESTIONS.map(({ q, a }) => (
+          <div key={q} className={styles.question}>
+            <h3>{q}</h3>
+            <p>{a}</p>
+          </div>
+        ))}
       </div>
     </section>
   );
@@ -137,29 +227,33 @@ function AuthorStrip(): ReactNode {
     <section className={styles.authorStrip}>
       <div className="container">
         <p>
-          Three plans: <OwnLink href={`${APP_URL}/pricing`}>Free, Pro and Team</OwnLink>. Free is a plan, not a trial. Get it on{' '}
+          Three plans: <OwnLink href={`${APP_URL}/pricing`}>Free, Pro and Team</OwnLink>. Free is a plan, not a trial. Pro is $9 a month or
+          $90 a year; Team is $7 a seat a month or $70 a year, from three seats. Get ClearHire on{' '}
           <OwnLink href={PLAY_URL}>Google Play</OwnLink> or open it on the{' '}
           <OwnLink href={APP_URL}>web</OwnLink>. Built and maintained by{' '}
-          <Link to="/about-the-author">the ClearHire team</Link> —{' '}
+          <Link to="/about-the-author">the ClearHire team</Link> ·{' '}
           <OwnLink href="https://aoneahsan.com">aoneahsan.com</OwnLink> ·{' '}
           <OwnLink href="https://github.com/aoneahsan">GitHub</OwnLink>
         </p>
+        <p>Last updated <time dateTime={HOME_UPDATED}>{updatedOn}</time></p>
       </div>
     </section>
   );
 }
 
 export default function Home(): ReactNode {
-  const { siteConfig } = useDocusaurusContext();
   return (
     <Layout
-      title={`${siteConfig.title} — Resumes & countersigned employment`}
+      title="ClearHire manual: resumes and countersigned roles"
       description="How ClearHire works: resumes cut from one profile, roles a named person at the company countersigns, a job board, a 12-stage tracker and reviews."
     >
       <HomepageHeader />
       <main>
         <HomepageAnswer />
+        <StartHere />
+        <PopularGuides />
         <HomepageFeatures />
+        <Questions />
         <AuthorStrip />
       </main>
     </Layout>

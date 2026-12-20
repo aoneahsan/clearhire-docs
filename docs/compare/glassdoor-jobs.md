@@ -1,6 +1,6 @@
 ---
 id: glassdoor-jobs
-title: "Moving from Glassdoor for Employers to ClearHire: steps and dated facts"
+title: "Moving from Glassdoor for Employers to ClearHire: steps and facts"
 description: "Using ClearHire beside Glassdoor for Employers: keep answering reviews where candidates read them; post here with a published price and a mark that means you answer claims. Facts checked 1 December 2026."
 slug: /compare/glassdoor-jobs
 sidebar_label: "Glassdoor for Employers"
@@ -48,5 +48,7 @@ For our side, see [Paid plans](/features/paid-plans). Side by side: [ClearHire v
 
 - **The volume of reviews.** Glassdoor has years of them.
 - **Only resumes export,** in [six formats](/guides/export-resume-pdf-docx).
+
+Looking at another job board? There is a page each for [ZipRecruiter](/compare/ziprecruiter), [Jobicy](/compare/jobicy) and [Indeed](/compare/indeed).
 
 > Built and maintained by [the ClearHire team](/about-the-author) — [aoneahsan.com](https://aoneahsan.com) · [GitHub](https://github.com/aoneahsan).

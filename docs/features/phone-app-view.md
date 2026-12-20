@@ -85,7 +85,8 @@ Behind the **Verified roles** and **Awaiting a company** tiles, which open your 
 keeps the one deadline that matters on screen and leaves the table to the page that holds it.
 
 ### Is the Android app different from the phone website?
-No. The Android app and a phone browser show the same app view, with the same words and the same data.
+No. The Android app and a phone browser show the same app view, with the same words and the same data. The few things
+the phone itself does differently are on [Get ClearHire](/apps).
 
 ### Does the app view change anything in my account?
 No. It is only a layout. Your profile, resumes and applications are the same on every device.

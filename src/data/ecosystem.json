@@ -1,12 +1,93 @@
 {
-  "source": "projects-finalization-record",
-  "sourceCommit": "f7d5427",
-  "vendored": "2026-12-01",
-  "file": "ecosystem/products.json",
+  "vendored": "2026-12-20",
   "products": [
+    {
+      "id": "rentparty",
+      "name": "Rent Party",
+      "mainOrder": 1,
+      "liveUrl": "https://rentparty.aoneahsan.com",
+      "docsUrl": "https://rentparty-docs.aoneahsan.com",
+      "platforms": {
+        "playStore": "https://play.google.com/store/apps/details?id=com.aoneahsan.rentparty"
+      }
+    },
+    {
+      "id": "lifewell",
+      "name": "LifeWell",
+      "mainOrder": 2,
+      "liveUrl": "https://lifewell.aoneahsan.com",
+      "docsUrl": "https://lifewell-docs.aoneahsan.com",
+      "platforms": {
+        "playStore": "https://play.google.com/store/apps/details?id=com.aoneahsan.lifewell"
+      }
+    },
+    {
+      "id": "native-update",
+      "name": "Native Update",
+      "mainOrder": 3,
+      "liveUrl": "https://nativeupdate.aoneahsan.com",
+      "docsUrl": "https://nativeupdate-docs.aoneahsan.com",
+      "platforms": {
+        "npm": "https://www.npmjs.com/package/native-update",
+        "pubDev": "https://pub.dev/packages/native_update",
+        "npmReactNative": "https://www.npmjs.com/package/native-update-react-native"
+      }
+    },
+    {
+      "id": "aoneahsan-portfolio",
+      "name": "Ahsan Mahmood",
+      "visitName": "aoneahsan.com",
+      "kind": "developer",
+      "mainOrder": 4,
+      "liveUrl": "https://aoneahsan.com",
+      "docsUrl": "https://docs.aoneahsan.com",
+      "platforms": {
+        "playStore": "https://play.google.com/store/apps/details?id=com.aoneahsan.app"
+      }
+    },
+    {
+      "id": "labflow",
+      "name": "LabFlow",
+      "mainOrder": 5,
+      "liveUrl": "https://labflow.aoneahsan.com",
+      "docsUrl": "https://labflow-docs.aoneahsan.com",
+      "platforms": {
+        "playStore": "https://play.google.com/store/apps/details?id=com.aoneahsan.labflow"
+      }
+    },
+    {
+      "id": "video-controls-plus",
+      "name": "Video Controls Plus",
+      "mainOrder": 6,
+      "liveUrl": "https://vcpeai.aoneahsan.com",
+      "docsUrl": "https://vcpeai-docs.aoneahsan.com",
+      "platforms": {
+        "chromeWebStore": "https://chromewebstore.google.com/detail/ihafdbecgnhendhckoknblmcminoikdb"
+      }
+    },
+    {
+      "id": "ztools",
+      "name": "ZTools",
+      "mainOrder": 7,
+      "liveUrl": "https://ztools.zaions.com",
+      "docsUrl": "https://ztools-docs.zaions.com",
+      "platforms": {
+        "playStore": "https://play.google.com/store/apps/details?id=com.zaions.ztools",
+        "chromeWebStore": "https://chromewebstore.google.com/detail/ztools-text-utility-tools/olkionpeobbpgmlfigafppbkniomelle"
+      }
+    },
+    {
+      "id": "windowsweep",
+      "name": "windowsweep",
+      "mainOrder": 8,
+      "liveUrl": "https://windowsweep.aoneahsan.com",
+      "docsUrl": null,
+      "platforms": {}
+    },
     {
       "id": "achat",
       "name": "AchatAI",
+      "mainOrder": 9,
       "liveUrl": "https://achat.aoneahsan.com",
       "docsUrl": "https://achat-docs.aoneahsan.com",
       "platforms": {
@@ -14,10 +95,98 @@
       }
     },
     {
+      "id": "netcage",
+      "name": "NetCage",
+      "mainOrder": 11,
+      "liveUrl": "https://netcage.aoneahsan.com",
+      "docsUrl": "https://netcage-docs.aoneahsan.com",
+      "platforms": {}
+    },
+    {
+      "id": "habitforge",
+      "name": "HabitForge",
+      "mainOrder": 12,
+      "liveUrl": "https://habitforge.aoneahsan.com",
+      "docsUrl": "https://habitforge-docs.aoneahsan.com",
+      "platforms": {
+        "playStore": "https://play.google.com/store/apps/details?id=com.aoneahsan.habitforge"
+      }
+    },
+    {
+      "id": "empora",
+      "name": "Empora",
+      "mainOrder": 13,
+      "liveUrl": "https://empora.aoneahsan.com",
+      "docsUrl": "https://empora-docs.aoneahsan.com",
+      "platforms": {}
+    },
+    {
+      "id": "trizlink",
+      "name": "Trizlink",
+      "mainOrder": 14,
+      "liveUrl": "https://trizlink.com",
+      "docsUrl": "https://docs.trizlink.com",
+      "platforms": {
+        "playStore": "https://play.google.com/store/apps/details?id=com.trizlink.app"
+      }
+    },
+    {
       "id": "callvault",
       "name": "CallVault",
+      "mainOrder": 15,
       "liveUrl": "https://callvault.aoneahsan.com",
       "docsUrl": "https://callvault-docs.aoneahsan.com",
+      "platforms": {}
+    },
+    {
+      "id": "pregnancypal",
+      "name": "PregnancyPal",
+      "mainOrder": 16,
+      "liveUrl": "https://pregnancypal.aoneahsan.com",
+      "docsUrl": "https://pregnancypal-docs.aoneahsan.com",
+      "platforms": {
+        "playStore": "https://play.google.com/store/apps/details?id=com.aoneahsan.pregnancypal"
+      }
+    },
+    {
+      "id": "tilawah",
+      "name": "Tilawah",
+      "mainOrder": 17,
+      "liveUrl": "https://tilawah.aoneahsan.com",
+      "docsUrl": null,
+      "platforms": {}
+    },
+    {
+      "id": "macleanup",
+      "name": "macleanup",
+      "mainOrder": 18,
+      "liveUrl": "https://macleanup.aoneahsan.com",
+      "docsUrl": null,
+      "platforms": {
+        "npm": "https://www.npmjs.com/package/macleanup",
+        "github": "https://github.com/aoneahsan/macleanup"
+      }
+    },
+    {
+      "id": "linux-cleanup",
+      "name": "linux-cleanup",
+      "mainOrder": 19,
+      "liveUrl": "https://linux-cleanup.aoneahsan.com/",
+      "docsUrl": "https://linux-cleanup-docs.aoneahsan.com/",
+      "platforms": {
+        "web": "https://linux-cleanup.aoneahsan.com/",
+        "desktop": "https://github.com/aoneahsan/linux-cleanup/releases/latest",
+        "npm": "https://www.npmjs.com/package/linux-cleanup",
+        "docs": "https://linux-cleanup-docs.aoneahsan.com/",
+        "github": "https://github.com/aoneahsan/linux-cleanup"
+      }
+    },
+    {
+      "id": "waylock",
+      "name": "Waylock",
+      "mainOrder": 20,
+      "liveUrl": "https://waylock.aoneahsan.com",
+      "docsUrl": "https://waylock-docs.aoneahsan.com",
       "platforms": {}
     },
     {
@@ -37,92 +206,12 @@
       "platforms": {}
     },
     {
-      "id": "empora",
-      "name": "Empora",
-      "liveUrl": "https://empora.aoneahsan.com",
-      "docsUrl": "https://empora-docs.aoneahsan.com",
+      "id": "slackvault",
+      "name": "SlackVault",
+      "kind": "browser-extension",
+      "liveUrl": "https://slackvault.aoneahsan.com",
+      "docsUrl": "https://slackvault-docs.aoneahsan.com",
       "platforms": {}
-    },
-    {
-      "id": "habitforge",
-      "name": "HabitForge",
-      "liveUrl": "https://habitforge.aoneahsan.com",
-      "docsUrl": "https://habitforge-docs.aoneahsan.com",
-      "platforms": {
-        "playStore": "https://play.google.com/store/apps/details?id=com.aoneahsan.habitforge"
-      }
-    },
-    {
-      "id": "labflow",
-      "name": "LabFlow",
-      "liveUrl": "https://labflow.aoneahsan.com",
-      "docsUrl": "https://labflow-docs.aoneahsan.com",
-      "platforms": {
-        "playStore": "https://play.google.com/store/apps/details?id=com.aoneahsan.labflow"
-      }
-    },
-    {
-      "id": "lifewell",
-      "name": "LifeWell",
-      "liveUrl": "https://lifewell.aoneahsan.com",
-      "docsUrl": "https://lifewell-docs.aoneahsan.com",
-      "platforms": {
-        "playStore": "https://play.google.com/store/apps/details?id=com.aoneahsan.lifewell"
-      }
-    },
-    {
-      "id": "linux-cleanup",
-      "name": "linux-cleanup",
-      "liveUrl": "https://linux-cleanup.aoneahsan.com/",
-      "docsUrl": "https://linux-cleanup-docs.aoneahsan.com/",
-      "platforms": {
-        "web": "https://linux-cleanup.aoneahsan.com/",
-        "desktop": "https://github.com/aoneahsan/linux-cleanup/releases/latest",
-        "npm": "https://www.npmjs.com/package/linux-cleanup",
-        "docs": "https://linux-cleanup-docs.aoneahsan.com/",
-        "github": "https://github.com/aoneahsan/linux-cleanup"
-      }
-    },
-    {
-      "id": "macleanup",
-      "name": "macleanup",
-      "liveUrl": "https://github.com/aoneahsan/macleanup",
-      "docsUrl": null,
-      "platforms": {}
-    },
-    {
-      "id": "native-update",
-      "name": "Native Update",
-      "liveUrl": "https://nativeupdate.aoneahsan.com",
-      "docsUrl": "https://nativeupdate-docs.aoneahsan.com",
-      "platforms": {
-        "npm": "https://www.npmjs.com/package/native-update"
-      }
-    },
-    {
-      "id": "netcage",
-      "name": "NetCage",
-      "liveUrl": "https://netcage.aoneahsan.com",
-      "docsUrl": "https://netcage-docs.aoneahsan.com",
-      "platforms": {}
-    },
-    {
-      "id": "pregnancypal",
-      "name": "PregnancyPal",
-      "liveUrl": "https://pregnancypal.aoneahsan.com",
-      "docsUrl": "https://pregnancypal-docs.aoneahsan.com",
-      "platforms": {
-        "playStore": "https://play.google.com/store/apps/details?id=com.aoneahsan.pregnancypal"
-      }
-    },
-    {
-      "id": "rentparty",
-      "name": "RentParty",
-      "liveUrl": "https://rentparty.aoneahsan.com",
-      "docsUrl": "https://rentparty-docs.aoneahsan.com",
-      "platforms": {
-        "playStore": "https://play.google.com/store/apps/details?id=com.aoneahsan.rentparty"
-      }
     },
     {
       "id": "smsapp",
@@ -136,61 +225,12 @@
     {
       "id": "strata-storage",
       "name": "Strata Storage",
-      "liveUrl": "https://www.npmjs.com/package/strata-storage",
+      "liveUrl": "https://stratastorage.aoneahsan.com",
       "docsUrl": "https://stratastorage-docs.aoneahsan.com",
       "platforms": {
         "npm": "https://www.npmjs.com/package/strata-storage"
       }
-    },
-    {
-      "id": "tilawah",
-      "name": "Tilawah",
-      "liveUrl": "https://tilawah.aoneahsan.com",
-      "docsUrl": null,
-      "platforms": {}
-    },
-    {
-      "id": "trizlink",
-      "name": "Trizlink",
-      "liveUrl": "https://trizlink.com",
-      "docsUrl": "https://docs.trizlink.com",
-      "platforms": {
-        "playStore": "https://play.google.com/store/apps/details?id=com.trizlink.app"
-      }
-    },
-    {
-      "id": "video-controls-plus",
-      "name": "Video Controls Plus",
-      "liveUrl": "https://vcpeai.aoneahsan.com",
-      "docsUrl": "https://vcpeai-docs.aoneahsan.com",
-      "platforms": {
-        "chromeWebStore": "https://chromewebstore.google.com/detail/ihafdbecgnhendhckoknblmcminoikdb"
-      }
-    },
-    {
-      "id": "waylock",
-      "name": "Waylock",
-      "liveUrl": "https://waylock.aoneahsan.com",
-      "docsUrl": "https://waylock-docs.aoneahsan.com",
-      "platforms": {}
-    },
-    {
-      "id": "windowsweep",
-      "name": "windowsweep",
-      "liveUrl": "https://windowsweep.aoneahsan.com",
-      "docsUrl": null,
-      "platforms": {}
-    },
-    {
-      "id": "ztools",
-      "name": "ZTools",
-      "liveUrl": "https://ztools.zaions.com",
-      "docsUrl": "https://ztools-docs.zaions.com",
-      "platforms": {
-        "playStore": "https://play.google.com/store/apps/details?id=com.zaions.ztools",
-        "chromeWebStore": "https://chromewebstore.google.com/detail/ztools-text-utility-tools/olkionpeobbpgmlfigafppbkniomelle"
-      }
     }
   ],
-  "fields": "id, name, liveUrl, docsUrl, platforms: what the app reads. Facts, palettes and categories stay in the record; the app renders its own catalogue lines."
+  "fields": "id, name, visitName, kind, mainOrder, liveUrl, docsUrl, platforms: what the app reads. A row with a mainOrder is in the band; every row is on /ecosystem. Facts, palettes and categories stay in the record; the app renders its own catalogue lines."
 }

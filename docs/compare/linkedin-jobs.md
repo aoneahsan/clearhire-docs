@@ -48,4 +48,6 @@ The side-by-side: [ClearHire vs LinkedIn Jobs](https://clearhire.aoneahsan.com/c
 - **No network.** LinkedIn’s value is who is already there.
 - **Only resumes export.** [Six formats](/guides/export-resume-pdf-docx) for resumes; letters as plain text.
 
+Looking at another job board? There is a page each for [Wellfound](/compare/wellfound), [Monster](/compare/monster) and [Dice](/compare/dice).
+
 > Built and maintained by [the ClearHire team](/about-the-author) — [aoneahsan.com](https://aoneahsan.com) · [GitHub](https://github.com/aoneahsan).

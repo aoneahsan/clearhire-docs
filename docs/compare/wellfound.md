@@ -51,4 +51,6 @@ What ClearHire costs is on [Paid plans](/features/paid-plans). Side by side: [Cl
 - **No sourcing seats** like Wellfound’s Reach.
 - **Resume-only exports.** [Six formats](/guides/export-resume-pdf-docx), not for letters.
 
+Looking at another job board? There is a page each for [Monster](/compare/monster), [Dice](/compare/dice) and [FlexJobs](/compare/flexjobs).
+
 > Built and maintained by [the ClearHire team](/about-the-author) — [aoneahsan.com](https://aoneahsan.com) · [GitHub](https://github.com/aoneahsan).

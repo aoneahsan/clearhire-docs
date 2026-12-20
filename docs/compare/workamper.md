@@ -46,4 +46,6 @@ For our side, see [Paid plans](/features/paid-plans). The comparison: [ClearHire
 - **Seasonal employers are not searching us** the way they search Workamper.
 - **Each season needs someone to answer.** A request nobody answers lapses; send it again.
 
+Looking at another service for checking work history or reading about employers? There is a page each for [Blind](/compare/blind), [LinkedIn workplace verification](/compare/linkedin-verifications) and [SEEK Pass, Career History](/compare/seek-pass).
+
 > Built and maintained by [the ClearHire team](/about-the-author) — [aoneahsan.com](https://aoneahsan.com) · [GitHub](https://github.com/aoneahsan).

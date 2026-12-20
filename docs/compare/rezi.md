@@ -49,4 +49,6 @@ Our plans: [Paid plans](/features/paid-plans). The full case: [ClearHire vs Rezi
 - **Resignation letters, and letters as files.** Our letters copy out as plain text.
 - **Free files name us**, once, at the foot. [Paid plans](/features/paid-plans).
 
+Looking at another resume builder? There is a page each for [Teal](/compare/teal), [Reactive Resume](/compare/reactive-resume) and [LiveCareer](/compare/livecareer).
+
 > Built and maintained by [the ClearHire team](/about-the-author) — [aoneahsan.com](https://aoneahsan.com) · [GitHub](https://github.com/aoneahsan).

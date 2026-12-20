@@ -1,12 +1,12 @@
 /**
- * More from Zaions on the docs site (AMENDMENT 54, `aoneahsan-cccs-ecosystem-showcase`): the roster and the words,
- * both vendored from the ClearHire app, so these pages say exactly what the approved dummy and the app say.
+ * More from Zaions on the docs site: the product roster, and the words for it.
  *
  * 🔴 TWO LAYERS KEEP CLEARHIRE OUT OF ITS OWN SHOWCASE: the vendored roster (`src/data/ecosystem.json`) has no ClearHire
  *    row, and `showcase()` drops the current product again here, whatever rows arrive.
- * 🔴 THE WORDS ARE THE APP'S (`src/data/ecosystem-copy.en.json`). A docs page that re-worded them would be a second,
- *    unapproved copy of approved words; change them in the app (dummy first), then re-vendor. A missing key throws, so a
- *    re-vendor that drops one fails the build instead of shipping an empty card.
+ * 🔴 THE CARD LINES ARE THIS SITE'S OWN (`src/data/ecosystem-copy.en.json`, 2026-12-20): what each product's reader would
+ *    look up first. The app says something else about the same product, so neither repeats the other. The product pages
+ *    under `/ecosystem/<id>/` carry the app's words and name the app's page as canonical. A missing key throws, so a card
+ *    without words fails the build.
  */
 import roster from '@site/src/data/ecosystem.json';
 import copy from '@site/src/data/ecosystem-copy.en.json';
@@ -23,6 +23,11 @@ export type PlatformKey = 'web' | 'android' | 'chrome' | 'npm' | 'desktop';
 interface RosterRow {
   readonly id: string;
   readonly name: string;
+  /** What the button calls it, when that is not the name. */
+  readonly visitName?: string;
+  readonly kind?: string;
+  /** Its place among the main products; absent on the rest. */
+  readonly mainOrder?: number;
   readonly liveUrl: string;
   readonly platforms?: Readonly<Record<string, string | undefined>>;
 }
@@ -30,6 +35,10 @@ interface RosterRow {
 export interface ShowcaseProduct {
   readonly id: string;
   readonly name: string;
+  readonly visitName: string;
+  /** The developer's own site: a site about a person, never software. */
+  readonly isPerson: boolean;
+  readonly mainOrder: number | undefined;
   readonly liveUrl: string;
   /** Served from `static/ecosystem/<id>.svg`, the same files the app serves. */
   readonly logo: string;
@@ -53,14 +62,38 @@ function platformsOf(row: RosterRow): PlatformKey[] {
   return keys;
 }
 
-/** The render layer of the self-drop. */
+/** The render layer of the self-drop, main products first in their order, then the rest by id. */
 export function showcase(rows: readonly RosterRow[], current: string = CURRENT_PRODUCT_ID): readonly ShowcaseProduct[] {
   return rows
     .filter((row) => row.id !== current)
-    .map((row) => ({ id: row.id, name: row.name, liveUrl: row.liveUrl, logo: `/ecosystem/${row.id}.svg`, platforms: platformsOf(row) }));
+    .map((row) => ({
+      id: row.id,
+      name: row.name,
+      visitName: row.visitName ?? row.name,
+      isPerson: row.kind === 'developer',
+      mainOrder: row.mainOrder,
+      liveUrl: row.liveUrl,
+      logo: `/ecosystem/${row.id}.svg`,
+      platforms: platformsOf(row),
+    }))
+    .sort((a, b) => (a.mainOrder ?? Infinity) - (b.mainOrder ?? Infinity) || a.id.localeCompare(b.id));
 }
 
 export const SHOWCASE: readonly ShowcaseProduct[] = showcase(roster.products);
+
+/** The band above the footer: the main products only. `/ecosystem/` lists them all. */
+export const BAND: readonly ShowcaseProduct[] = SHOWCASE.filter((product) => product.mainOrder !== undefined);
+
+/** "24 products" counts software; the developer's own site is listed beside them and is not one. */
+export const productCount = (products: readonly ShowcaseProduct[]): number => products.filter((product) => !product.isPerson).length;
+
+/** A product's JSON-LD node: software he made, or his own site, which is about him. */
+export function productNode(product: ShowcaseProduct): Record<string, unknown> {
+  const person = { '@id': `${ownerProfile.person.url}/#person` };
+  return product.isPerson
+    ? { '@type': 'WebSite', name: product.name, url: product.liveUrl, about: person }
+    : { '@type': 'SoftwareApplication', name: product.name, url: product.liveUrl, creator: person };
+}
 
 export const showcaseById = (id: string): ShowcaseProduct | undefined => SHOWCASE.find((product) => product.id === id);
 

@@ -1,6 +1,6 @@
 /**
  * `/ecosystem/` — Products from Zaions on the docs site (AMENDMENT 54): every other showcase product as a grid, a list or
- * a table chosen in `?view=`, with the app's own words (vendored, never re-worded here).
+ * a table chosen in `?view=`, each with this site's own line about it.
  *
  * 🔴 THE VIEW IS URL STATE, READ AFTER MOUNT. The prerendered page is the grid; reading `?view=` during the first render
  *    would make the client's first tree differ from the server's (a hydration error on every cold `?view=table`).
@@ -8,7 +8,7 @@
 import Head from '@docusaurus/Head';
 import Link from '@docusaurus/Link';
 import { useHistory, useLocation } from '@docusaurus/router';
-import { ownerProfile, SHOWCASE, type ShowcaseProduct, t } from '@site/src/components/ecosystem/data';
+import { productCount, productNode, SHOWCASE, type ShowcaseProduct, t } from '@site/src/components/ecosystem/data';
 import styles from '@site/src/components/ecosystem/ecosystem.module.css';
 import { OwnLink, PageHead } from '@site/src/components/ecosystem/parts';
 import Layout from '@theme/Layout';
@@ -47,7 +47,7 @@ function Pills({ product }: { readonly product: ShowcaseProduct }): ReactNode {
 function Visit({ product, asLink = false }: { readonly product: ShowcaseProduct; readonly asLink?: boolean }): ReactNode {
   return (
     <OwnLink href={product.liveUrl} className={asLink ? undefined : 'button button--secondary button--sm'}>
-      {t('common:ecosystem.visit', { name: product.name })}
+      {t('common:ecosystem.visit', { name: product.visitName })}
     </OwnLink>
   );
 }
@@ -80,7 +80,7 @@ export default function Ecosystem(): ReactNode {
         itemListElement: SHOWCASE.map((product, i) => ({
           '@type': 'ListItem',
           position: i + 1,
-          item: { '@type': 'SoftwareApplication', name: product.name, url: product.liveUrl, creator: { '@id': `${ownerProfile.person.url}/#person` } },
+          item: productNode(product),
         })),
       },
     ],
@@ -97,13 +97,13 @@ export default function Ecosystem(): ReactNode {
             crumbs={[{ label: t('page.crumbHome'), to: '/' }, { label: t('page.crumb') }]}
             clause={t('page.eyebrow')}
             title={t('page.title')}
-            lead={t('page.lead', { count: SHOWCASE.length })}
+            lead={t('page.lead', { count: productCount(SHOWCASE) })}
           />
         </div>
         <section className={`${styles.section} ${styles.sunk}`} aria-labelledby="list-h">
           <div className="container">
             <div className={styles.listHead}>
-              <h2 id="list-h" className="margin--none">{t('page.count', { count: SHOWCASE.length })}</h2>
+              <h2 id="list-h" className="margin--none">{t('page.count', { count: productCount(SHOWCASE) })}</h2>
               <fieldset className={styles.views}>
                 <legend className={styles.srOnly}>{t('page.viewsLabel')}</legend>
                 {VIEWS.map((value) => (

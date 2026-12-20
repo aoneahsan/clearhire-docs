@@ -49,4 +49,6 @@ Ours: [Paid plans](/features/paid-plans). Side by side: [ClearHire vs Himalayas]
 - **Remote is a filter here, not the whole board.**
 - **Resume-only exports** in [six formats](/guides/export-resume-pdf-docx).
 
+Looking at another job board? There is a page each for [Remote OK](/compare/remote-ok), [We Work Remotely](/compare/we-work-remotely) and [SEEK](/compare/seek).
+
 > Built and maintained by [the ClearHire team](/about-the-author) — [aoneahsan.com](https://aoneahsan.com) · [GitHub](https://github.com/aoneahsan).

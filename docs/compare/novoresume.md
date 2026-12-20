@@ -47,4 +47,6 @@ Our side is on [Paid plans](/features/paid-plans), and [ClearHire vs Novoresume]
 - **Our free file is not clean either.** A free ClearHire export prints one “built with” line, the same kind of thing Novoresume puts on its free PDF. [Paid plans](/features/paid-plans) drop it.
 - **A Pro you pay for once.** Novoresume’s single payment has no direct match; ours are plans.
 
+Looking at another resume builder? There is a page each for [Zety](/compare/zety), [Kickresume](/compare/kickresume) and [Enhancv](/compare/enhancv).
+
 > Built and maintained by [the ClearHire team](/about-the-author) — [aoneahsan.com](https://aoneahsan.com) · [GitHub](https://github.com/aoneahsan).

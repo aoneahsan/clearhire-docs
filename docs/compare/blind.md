@@ -38,4 +38,6 @@ Ours: [Paid plans](/features/paid-plans). Side by side: [ClearHire vs Blind](htt
 - **Nothing here is anonymous.**
 - **A company’s answer about a person is private** to them and the company’s admins.
 
+Looking at another service for checking work history or reading about employers? There is a page each for [LinkedIn workplace verification](/compare/linkedin-verifications), [SEEK Pass, Career History](/compare/seek-pass) and [Truework](/compare/truework).
+
 > Built and maintained by [the ClearHire team](/about-the-author) — [aoneahsan.com](https://aoneahsan.com) · [GitHub](https://github.com/aoneahsan).

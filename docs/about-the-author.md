@@ -27,7 +27,7 @@ An independent developer, working as the ClearHire team. The other apps, the ope
 
 ## What the team builds
 
-Cross-platform web and mobile apps, full stack and end to end: the web frontend, the mobile app and the backend both of them talk to, built with React and Capacitor and backed by Supabase and Firebase. ClearHire is one example, a [resume builder](/features/resume-builder) and [employment verification](/features/employment-verification) platform that runs as a web PWA and an Android app from a single React + Capacitor codebase.
+Cross-platform web and mobile apps, full stack and end to end: the web frontend, the mobile app and the backend both of them talk to, built with React and Capacitor and backed by Supabase and Firebase. The [other products](/ecosystem) are listed on this site, and so is [how ClearHire got here](/about-developer), with dates. ClearHire is one example, a [resume builder](/features/resume-builder) and [employment verification](/features/employment-verification) platform that runs as a web PWA and an Android app from a single React + Capacitor codebase.
 
 The same standards run through all of it. Work happens in the browser wherever it can. Product copy states its limits beside its claims. And the only promotion is first-party, cards for the other apps, never a third-party ad network.
 

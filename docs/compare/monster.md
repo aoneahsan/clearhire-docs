@@ -48,4 +48,6 @@ Our prices: [Paid plans](/features/paid-plans). The comparison: [ClearHire vs Mo
 - **Database size.** We make no claim about how many people are in ours.
 - **Exports are resume-only.** [Six formats](/guides/export-resume-pdf-docx).
 
+Looking at another job board? There is a page each for [Dice](/compare/dice), [FlexJobs](/compare/flexjobs) and [Himalayas](/compare/himalayas).
+
 > Built and maintained by [the ClearHire team](/about-the-author) — [aoneahsan.com](https://aoneahsan.com) · [GitHub](https://github.com/aoneahsan).

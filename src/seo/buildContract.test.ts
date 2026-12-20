@@ -12,6 +12,7 @@ import { describe, expect, it } from 'vitest';
 import config from '../../docusaurus.config';
 import roster from '../data/ecosystem.json';
 import { CURRENT_PRODUCT_ID } from '../data/ecosystemMeta';
+import { HOME_UPDATED, TITLE_LIMIT } from '../data/homeMeta';
 import { faqPairs } from '../plugins/faqSchema';
 import { isOwnUrl } from './linkPolicy';
 
@@ -35,7 +36,13 @@ const attrOf = (tag: string, name: string): string | undefined => {
   return m === null ? undefined : (m[1] ?? m[2] ?? m[3]);
 };
 const ldBlocks = (html: string): string[] =>
-  [...html.matchAll(/<script type="application\/ld\+json"[^>]*>([\s\S]*?)<\/script>/g)].map((m) => m[1] ?? '');
+  [...html.matchAll(/<script\b[^>]*\btype="?application\/ld\+json"?[^>]*>([\s\S]*?)<\/script>/g)].map((m) => m[1] ?? '');
+
+type LdNode = { '@type'?: string; url?: string; offers?: { name: string; price: string }[]; '@graph'?: LdNode[] };
+/** Every node on a page, graphs opened. Read as data: the minifier sorts the keys. */
+const isLdNode = (value: unknown): value is LdNode => typeof value === 'object' && value !== null;
+const ldNodes = (html: string): LdNode[] =>
+  ldBlocks(html).map((block): unknown => JSON.parse(block)).filter(isLdNode).flatMap((node) => node['@graph'] ?? [node]);
 
 type FaqPage = { '@type': 'FAQPage'; mainEntity: { name: string; acceptedAnswer: { text: string } }[] };
 
@@ -86,7 +93,9 @@ describe('the built docs site, as a crawler reads it', () => {
   it('parses every JSON-LD block and declares no SearchAction', () => {
     const wrong: string[] = [];
     for (const url of submitted) {
-      for (const block of ldBlocks(read(fileFor(url)))) {
+      const blocks = ldBlocks(read(fileFor(url)));
+      if (blocks.length === 0) wrong.push(`${url}: no JSON-LD found`);
+      for (const block of blocks) {
         try {
           if (/SearchAction/.test(JSON.stringify(JSON.parse(block)))) wrong.push(`${url}: SearchAction`);
         } catch {
@@ -97,13 +106,76 @@ describe('the built docs site, as a crawler reads it', () => {
     expect(wrong).toStrictEqual([]);
   });
 
-  it('marks up the FAQ page with exactly the questions and answers it shows (SA-P30)', () => {
-    const html = read('faq/index.html');
+  it('keeps every title unique and within what a search result shows', () => {
+    const titles = new Map<string, string>();
+    const wrong: string[] = [];
+    for (const url of submitted) {
+      const title = (/<title[^>]*>([^<]*)<\/title>/.exec(read(fileFor(url)))?.[1] ?? '').replace(/&(?:amp|quot|#x27|#39|lt|gt);/g, '.');
+      if (title.length > TITLE_LIMIT) wrong.push(`${url}: ${String(title.length)} characters`);
+      if (titles.has(title)) wrong.push(`${url}: same title as ${titles.get(title) ?? ''}`);
+      titles.set(title, url);
+    }
+    expect(wrong).toStrictEqual([]);
+  });
+
+  /* clearhire-docs#1 box 5. The navbar, sidebar, pagination, band and footer link everything, so
+   * they prove nothing, and neither do the two pages that list every page. */
+  const LISTS = new Set([`${ORIGIN}/sitemap/`, `${ORIGIN}/feed/`]);
+
+  it('links every submitted page from the text of at least two others', () => {
+    const inbound = new Map<string, Set<string>>();
+    for (const url of submitted.filter((page) => !LISTS.has(page))) {
+      const html = read(fileFor(url));
+      const from = html.indexOf('theme-doc-markdown');
+      const body = from === -1 ? (/<main[\s>][\s\S]*<\/main>/.exec(html)?.[0] ?? '') : html.slice(from, html.indexOf('</article>', from));
+      for (const [tag] of body.matchAll(/<a\b[^>]*>/g)) {
+        const href = attrOf(tag, 'href');
+        if (href === undefined || !href.startsWith('/')) continue;
+        const target = `${ORIGIN}${href.replace(/[?#].*$/, '')}`;
+        if (target !== url) inbound.set(target, (inbound.get(target) ?? new Set()).add(url));
+      }
+    }
+    const lonely = submitted.filter((url) => !LISTS.has(url) && url !== `${ORIGIN}/` && (inbound.get(url)?.size ?? 0) < 2).map((url) => `${url} from ${[...(inbound.get(url) ?? [])].join(' ') || 'nothing'}`);
+    expect(lonely).toStrictEqual([]);
+  });
+
+  it('introduces ClearHire on the home page: over 500 words, its date, and links to the product, its plans and its app', () => {
+    const html = read('index.html');
+    const main = /<main[\s>][\s\S]*<\/main>/.exec(html)?.[0] ?? '';
+    const words = main.replace(/<[^>]+>/g, ' ').split(/\s+/).filter(Boolean).length;
+    expect(words).toBeGreaterThan(500);
+    expect(html).toContain(HOME_UPDATED);
+    const links = [...main.matchAll(/<a\b[^>]*>/g)].map(([tag]) => attrOf(tag, 'href'));
+    expect(links).toEqual(expect.arrayContaining(['https://clearhire.aoneahsan.com', 'https://clearhire.aoneahsan.com/pricing', 'https://play.google.com/store/apps/details?id=com.aoneahsan.clearhire']));
+    expect(new RegExp(`<loc>${ORIGIN}/</loc><lastmod>${HOME_UPDATED}`).test(sitemap)).toBe(true);
+  });
+
+  it('shows the main products in the band and all of them on /ecosystem/, and calls his own site a site', () => {
+    const rows = roster.products as readonly { id: string; mainOrder?: number; liveUrl: string }[];
+    const sites = (html: string): string[] => [...html.matchAll(/<a\b[^>]*>/g)].map(([tag]) => attrOf(tag, 'href') ?? '').filter((href) => rows.some((row) => row.liveUrl === href));
+    const main = rows.filter((row) => row.mainOrder !== undefined).sort((a, b) => (a.mainOrder ?? 0) - (b.mainOrder ?? 0));
+    const home = read('index.html');
+    expect(sites(home.slice(home.indexOf('data-zaions-band'), home.indexOf('<footer')))).toStrictEqual(main.map((row) => row.liveUrl));
+    expect(new Set(sites(/<main[\s>][\s\S]*<\/main>/.exec(read('ecosystem/index.html'))?.[0] ?? '')).size).toBe(rows.length);
+    const his = ldNodes(read('ecosystem/aoneahsan-portfolio/index.html')).filter((node) => node.url === 'https://aoneahsan.com');
+    expect(his.map((node) => node['@type'])).toContain('WebSite');
+    expect(his.map((node) => node['@type'])).not.toContain('SoftwareApplication');
+  });
+
+  it('names every paid price in the offers, and links the project page from every footer', () => {
+    const software = ldNodes(read('index.html')).find((node) => node['@type'] === 'SoftwareApplication');
+    const offers = (software?.offers ?? []).map((offer) => `${offer.name} ${offer.price}`);
+    expect(offers).toStrictEqual(['Free 0', 'Pro 9', 'Pro 90', 'Team 7', 'Team 70']);
+    expect(submitted.filter((url) => !read(fileFor(url)).includes('https://aoneahsan.com/projects/com.aoneahsan.clearhire'))).toStrictEqual([]);
+  });
+
+  it.each(['faq/index.html', 'index.html'])('marks up %s with exactly the questions and answers it shows (SA-P30)', (page) => {
+    const html = read(page);
     const faq = ldBlocks(html)
       .map((block): unknown => JSON.parse(block))
       .find(isFaqPage);
     const shown = faqPairs(html);
-    expect(shown.length).toBeGreaterThanOrEqual(10);
+    expect(shown.length).toBeGreaterThanOrEqual(page === 'index.html' ? 4 : 10);
     expect(faq?.mainEntity?.map((q) => ({ name: q.name, text: q.acceptedAnswer.text }))).toStrictEqual(shown);
   });
 

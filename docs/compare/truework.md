@@ -42,4 +42,6 @@ ClearHire’s plans: [Paid plans](/features/paid-plans). The comparison: [ClearH
 - **No income.** A countersignature covers the role and dates. Nothing about pay.
 - **A company’s answer about a person** is private to them and the company’s admins.
 
+Looking at another service for checking work history or reading about employers? There is a page each for [Checkr](/compare/checkr), [Veremark](/compare/veremark) and [Xref](/compare/xref).
+
 > Built and maintained by [the ClearHire team](/about-the-author) — [aoneahsan.com](https://aoneahsan.com) · [GitHub](https://github.com/aoneahsan).

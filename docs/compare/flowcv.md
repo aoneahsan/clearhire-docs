@@ -49,4 +49,6 @@ Our plans: [Paid plans](/features/paid-plans). The comparison: [ClearHire vs Flo
 - **A clean free PDF.** Said above, said again: FlowCV’s free file has no branding and ours does.
 - **Letters as files.** FlowCV keeps a letter beside the resume; ours copy out as plain text.
 
+Looking at another resume builder? There is a page each for [Resume Genius](/compare/resume-genius), [Rezi](/compare/rezi) and [Teal](/compare/teal).
+
 > Built and maintained by [the ClearHire team](/about-the-author) — [aoneahsan.com](https://aoneahsan.com) · [GitHub](https://github.com/aoneahsan).

@@ -50,4 +50,6 @@ Ours: [Paid plans](/features/paid-plans). The side-by-side: [ClearHire vs Resume
 - **Example text to start from.** We do not ship a library of filled-in resumes.
 - **A “built with” line on free exports**, removed on [Paid plans](/features/paid-plans).
 
+Looking at another resume builder? There is a page each for [Rezi](/compare/rezi), [Teal](/compare/teal) and [Reactive Resume](/compare/reactive-resume).
+
 > Built and maintained by [the ClearHire team](/about-the-author) — [aoneahsan.com](https://aoneahsan.com) · [GitHub](https://github.com/aoneahsan).

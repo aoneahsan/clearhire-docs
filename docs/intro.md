@@ -26,19 +26,20 @@ It is not a background check. Nobody ran one. It is not an identity check and it
 
 ## Where it runs
 
-On the web at [clearhire.aoneahsan.com](https://clearhire.aoneahsan.com), and on Android. There is no iOS app, no browser extension (dropped in 2.0, see [browser extensions](/features/browser-extension)) and no desktop app, because the web app already is one. Sign-in is Google only. There is no ClearHire password, so there is none to reset and none to lose. One account serves both, so a resume started on the web can be finished on the phone.
+On the web at [clearhire.aoneahsan.com](https://clearhire.aoneahsan.com), and on Android; [which app to use](/apps) says how the two differ. There is no iOS app, no browser extension (dropped in 2.0, see [browser extensions](/features/browser-extension)) and no desktop app, because the web app already is one. Sign-in is Google only. There is no ClearHire password, so there is none to reset and none to lose. One account serves both, so a resume started on the web can be finished on the phone.
 
 ## What it costs
 
 Three plans: Free, Pro and Team. Every feature is in Free, employment verification included, except talent search, the one a company needs a paid plan for. Free is a plan, not a trial. It does not run out. A paid plan raises a ceiling, never credibility: a record countersigned on Free is identical to one countersigned on a paid plan. Every ceiling is a count. How many saved resumes, how many job alerts, that kind of limit. The current table is on the app’s [pricing page](https://clearhire.aoneahsan.com/pricing). Pro and Team are available by arrangement: you [request one](/features/paid-plans) on the web, and the ClearHire team sets it up on your account. The Android app shows which plan you are on and never sells one.
 
-Today the only promotions in the product are cards for the developer’s other apps. An organisation that wants to run its own copy of the platform can license it; every figure for that is on the app’s [licensing page](https://clearhire.aoneahsan.com/white-label), and none of it touches the public app. If ClearHire is useful to you and you want to support it, there is a tip jar at [aoneahsan.com/payment](https://aoneahsan.com/payment?project-id=clearhire&project-identifier=com.aoneahsan.clearhire).
+Today the only promotions in the product are cards for the developer’s other apps. An organisation that wants to run its own copy of the platform [can license it](/white-label); every figure for that is on the app’s [licensing page](https://clearhire.aoneahsan.com/white-label), and none of it touches the public app. If ClearHire is useful to you and you want to support it, there is a tip jar at [aoneahsan.com/payment](https://aoneahsan.com/payment?project-id=clearhire&project-identifier=com.aoneahsan.clearhire).
 
 ## Where to go next
 
 - New here: the [quick start](/getting-started/quick-start), then [create your profile](/getting-started/create-your-profile) and [build your first resume](/getting-started/build-your-first-resume).
 - The part nothing else here does: [employment verification](/features/employment-verification), and the app’s public explainer of [how employment verification works](https://clearhire.aoneahsan.com/help/verification).
 - Hiring: [ClearHire for companies](/features/for-companies).
+- Coming from another resume builder or job board: [what carries over](/compare), product by product.
 - Your job search in your own code, an AI assistant or your calendar: [ClearHire for developers](/developers).
 - Data, deletion and what is kept: the [privacy summary](/privacy), [data export and deletion](/guides/data-export-and-deletion) and the [FAQ](/faq).
 

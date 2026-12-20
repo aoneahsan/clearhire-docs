@@ -7,8 +7,9 @@ import type { LoadedContent } from '@docusaurus/plugin-content-docs';
 import type { AllContent, LoadContext, Plugin } from '@docusaurus/types';
 
 import ecosystemCopy from '../data/ecosystem-copy.en.json';
-import { ECOSYSTEM_LASTMOD } from '../data/ecosystemMeta';
-import { APPS_LASTMOD, APPS_PAGE } from '../data/platforms';
+import { DEVELOPER_LASTMOD, ECOSYSTEM_LASTMOD } from '../data/ecosystemMeta';
+import { APPS_UPDATED } from '../data/homeMeta';
+import { APPS_PAGE } from '../data/platforms';
 
 /**
  * Docusaurus writes every route module's path into the client bundle, so the absolute path createData returns
@@ -53,7 +54,7 @@ export type DiscoveryPageData = {
 
 /** The standalone pages `/sitemap` lists, each with the date its words last changed. */
 const AROUND: DiscoveryPageData['pages'] = [
-  { title: APPS_PAGE.title, description: APPS_PAGE.description, permalink: '/apps/', updatedAt: APPS_LASTMOD, group: 'around', tags: [] },
+  { title: APPS_PAGE.title, description: APPS_PAGE.description, permalink: '/apps/', updatedAt: APPS_UPDATED, group: 'around', tags: [] },
   {
     title: ecosystemCopy.ecosystem.page.title,
     description: ecosystemCopy.ecosystem.page.metaDescription,
@@ -66,7 +67,7 @@ const AROUND: DiscoveryPageData['pages'] = [
     title: ecosystemCopy.common.footer.aboutDeveloper,
     description: ecosystemCopy.ecosystem.developer.metaDescription,
     permalink: '/about-developer/',
-    updatedAt: ECOSYSTEM_LASTMOD,
+    updatedAt: DEVELOPER_LASTMOD,
     group: 'around',
     tags: [],
   },

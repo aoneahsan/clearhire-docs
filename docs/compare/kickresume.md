@@ -50,4 +50,6 @@ For our side, see [Paid plans](/features/paid-plans). The full case: [ClearHire 
 - **Letters leave as plain text.** Only resumes have the six formats.
 - **A “built with” line on free files**, gone on [Paid plans](/features/paid-plans).
 
+Looking at another resume builder? There is a page each for [Enhancv](/compare/enhancv), [FlowCV](/compare/flowcv) and [Resume Genius](/compare/resume-genius).
+
 > Built and maintained by [the ClearHire team](/about-the-author) — [aoneahsan.com](https://aoneahsan.com) · [GitHub](https://github.com/aoneahsan).

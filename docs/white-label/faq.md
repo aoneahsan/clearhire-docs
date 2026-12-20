@@ -32,7 +32,8 @@ resale. The [licence terms](https://clearhire.aoneahsan.com/white-label/license-
 
 ### How do we pay?
 By bank transfer to our Wise account. The payment page shows the details and asks for the transfer reference. Once we
-confirm the transfer, the licence key arrives by email.
+confirm the transfer, the licence key arrives by email. [Setup and updates](/white-label/setup-and-updates) covers
+what happens next, and [anyone can check the key](/white-label/verify-a-licence).
 
 ## Exclusivity
 

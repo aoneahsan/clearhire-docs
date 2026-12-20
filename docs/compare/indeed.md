@@ -49,4 +49,6 @@ Our plans are on [Paid plans](/features/paid-plans), and [ClearHire vs Indeed](h
 - **Audience.** Indeed’s reach is the reason people post there. We make no claim to match it.
 - **Exports are for resumes.** A ClearHire resume leaves in six formats ([export guide](/guides/export-resume-pdf-docx)); cover letters copy out as text.
 
+Looking at another job board? There is a page each for [LinkedIn Jobs](/compare/linkedin-jobs), [Wellfound](/compare/wellfound) and [Monster](/compare/monster).
+
 > Built and maintained by [the ClearHire team](/about-the-author) — [aoneahsan.com](https://aoneahsan.com) · [GitHub](https://github.com/aoneahsan).

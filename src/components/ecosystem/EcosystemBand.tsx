@@ -14,7 +14,7 @@
 import Link from '@docusaurus/Link';
 import { type ReactNode, useCallback, useEffect, useRef, useState } from 'react';
 
-import { SHOWCASE, t } from './data';
+import { BAND, productCount, t } from './data';
 import styles from './ecosystem.module.css';
 
 const SLIDE_MS = 10_000;
@@ -49,7 +49,7 @@ export default function EcosystemBand(): ReactNode {
   const [hovered, setHovered] = useState(false);
   const [focused, setFocused] = useState(false);
   const [hidden, setHidden] = useState(false);
-  const total = SHOWCASE.length;
+  const total = BAND.length;
   const paused = held || hovered || focused || reduced || hidden;
 
   useEffect(() => {
@@ -135,7 +135,7 @@ export default function EcosystemBand(): ReactNode {
           <div>
             <span className={styles.clause}>{t('common:ecosystem.band.eyebrow')}</span>
             <h2 id="zaions-h" className={styles.title}>{t('common:ecosystem.band.title')}</h2>
-            <p className={styles.lead}>{t('common:ecosystem.band.lead', { count: total })}</p>
+            <p className={styles.lead}>{t('common:ecosystem.band.lead', { count: productCount(BAND) })}</p>
           </div>
           <div className={styles.controls}>
             <button type="button" className={styles.icon} aria-label={t('common:ecosystem.band.previous')} onClick={() => show(index - 1)}>
@@ -161,7 +161,7 @@ export default function EcosystemBand(): ReactNode {
           </div>
         </div>
         <ul ref={track} className={styles.track} aria-live={paused ? 'polite' : 'off'} data-band-track="">
-          {SHOWCASE.map((product, i) => (
+          {BAND.map((product, i) => (
             <li key={product.id} className={styles.slide} aria-roledescription="slide" aria-label={t('common:ecosystem.band.position', { current: i + 1, total })}>
               <article className={styles.card}>
                 <div className={styles.cardHead}>
@@ -174,7 +174,7 @@ export default function EcosystemBand(): ReactNode {
                 <p className={styles.line}>{t(`common:ecosystem.products.${product.id}.card`)}</p>
                 <div className={styles.actions}>
                   <a href={product.liveUrl} target="_blank" rel="noopener" className={styles.visit}>
-                    {t('common:ecosystem.visit', { name: product.name })}
+                    {t('common:ecosystem.visit', { name: product.visitName })}
                     <span className={styles.srOnly}> {t('common:link.newTab')}</span>
                   </a>
                   <Link to={`/ecosystem/${product.id}/`} className={styles.details}>

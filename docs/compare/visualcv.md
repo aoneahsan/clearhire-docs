@@ -48,4 +48,6 @@ Our own plans are on [Paid plans](/features/paid-plans). The marketing-site vers
 - **A line at the foot of free exports.** A free ClearHire file prints one “built with” line; [Paid plans](/features/paid-plans) take it off.
 - **Cover letters only leave as plain text.** Six formats are for resumes. Letters copy out as text.
 
+Looking at another resume builder? There is a page each for [resume.io](/compare/resume-io), [Novoresume](/compare/novoresume) and [Zety](/compare/zety).
+
 > Built and maintained by [the ClearHire team](/about-the-author) — [aoneahsan.com](https://aoneahsan.com) · [GitHub](https://github.com/aoneahsan).

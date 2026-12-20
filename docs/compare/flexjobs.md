@@ -51,4 +51,6 @@ What ClearHire costs is on [Paid plans](/features/paid-plans). The comparison: [
 - **No one screens our listings the way FlexJobs says it does.** Our mark is about employment claims.
 - **Exports are resume-only.** [Six formats](/guides/export-resume-pdf-docx).
 
+Looking at another job board? There is a page each for [Himalayas](/compare/himalayas), [Remote OK](/compare/remote-ok) and [We Work Remotely](/compare/we-work-remotely).
+
 > Built and maintained by [the ClearHire team](/about-the-author) — [aoneahsan.com](https://aoneahsan.com) · [GitHub](https://github.com/aoneahsan).

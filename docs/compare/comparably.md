@@ -41,4 +41,6 @@ ClearHire’s plans: [Paid plans](/features/paid-plans). The comparison: [ClearH
 - **No culture scores by demographic.**
 - **The company’s side is private.** What a company writes about a person reaches only that person and its admins.
 
+Looking at another service for checking work history or reading about employers? There is a page each for [Glassdoor reviews](/compare/glassdoor-reviews), [Workamper News](/compare/workamper) and [Blind](/compare/blind).
+
 > Built and maintained by [the ClearHire team](/about-the-author) — [aoneahsan.com](https://aoneahsan.com) · [GitHub](https://github.com/aoneahsan).

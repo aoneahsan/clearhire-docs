@@ -1,5 +1,6 @@
 import type {ReactNode} from 'react';
 import Head from '@docusaurus/Head';
+import Link from '@docusaurus/Link';
 import Layout from '@theme/Layout';
 import Heading from '@theme/Heading';
 import {OwnLink} from '@site/src/components/ecosystem/parts';
@@ -55,6 +56,29 @@ export default function Apps(): ReactNode {
             );
           })}
         </div>
+        <Heading as="h2" className="margin-top--xl">Which one should you use?</Heading>
+        <p>
+          Either, with the same Google account: a resume started on the web can be finished on the phone. The web app is
+          the easier place to write a long profile and to lay out a resume. The phone is quicker when the{' '}
+          <Link to="/guides/request-employment-verification">seven days on a request</Link> are running and you want to
+          know if the company has answered.
+        </p>
+        <p>
+          On a phone, in the browser or from Google Play, ClearHire uses the{' '}
+          <Link to="/features/phone-app-view">app view</Link>: a bar at the top, tabs at the bottom, and one main action
+          in reach of your thumb.
+        </p>
+        <Heading as="h2">What differs on Android</Heading>
+        <ul>
+          <li>Google sign-in opens the phone’s own account picker instead of a web page.</li>
+          <li>The app shows your plan and follows its limits. A <Link to="/features/paid-plans">paid plan</Link> is requested on the web.</li>
+          <li><Link to="/features/notifications">Notifications</Link> reach the phone once you allow them.</li>
+        </ul>
+        <Heading as="h2">What there is no app for</Heading>
+        <p>
+          There is no iPhone or iPad app; Safari runs the web app. There is no desktop app, for the same reason. A{' '}
+          <Link to="/features/browser-extension">browser extension</Link> was tried in the 1.x line and never published.
+        </p>
       </main>
     </Layout>
   );

@@ -50,4 +50,6 @@ What ClearHire costs is on [Paid plans](/features/paid-plans). The comparison: [
 - **Cover letters as PDF or Word.** Ours copy out as plain text.
 - **A clean free file.** One “built with” line on Free; [Paid plans](/features/paid-plans).
 
+Looking at another resume builder? There is a page each for [Canva](/compare/canva), [VisualCV](/compare/visualcv) and [resume.io](/compare/resume-io).
+
 > Built and maintained by [the ClearHire team](/about-the-author) — [aoneahsan.com](https://aoneahsan.com) · [GitHub](https://github.com/aoneahsan).

@@ -51,4 +51,6 @@ For our side, see [Paid plans](/features/paid-plans). The comparison: [ClearHire
 - **Free with nothing on the file.** A free ClearHire export prints one “built with” line; [Paid plans](/features/paid-plans) remove it. Reactive Resume has no paid tier at all.
 - **Letters as files.** Ours copy out as plain text.
 
+Looking at another resume builder? There is a page each for [LiveCareer](/compare/livecareer), [MyPerfectResume](/compare/myperfectresume) and [Canva](/compare/canva).
+
 > Built and maintained by [the ClearHire team](/about-the-author) — [aoneahsan.com](https://aoneahsan.com) · [GitHub](https://github.com/aoneahsan).

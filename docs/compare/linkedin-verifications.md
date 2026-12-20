@@ -1,6 +1,6 @@
 ---
 id: linkedin-verifications
-title: "Moving from LinkedIn workplace verification to ClearHire: steps and dated facts"
+title: "From LinkedIn workplace verification to ClearHire: what carries over"
 description: "A LinkedIn workplace badge does not transfer. Ask the company again on ClearHire, starting with roles you have left, and print the answer on your resume. Facts checked 1 December 2026."
 slug: /compare/linkedin-verifications
 sidebar_label: "LinkedIn workplace verification"
@@ -45,5 +45,7 @@ ClearHire’s plans: [Paid plans](/features/paid-plans). The comparison: [ClearH
 
 - **A company has to answer.** A badge from a work email needs nobody’s time. Ours needs a person, and a request nobody answers lapses.
 - **What a company writes about a person stays private** to that person and the company’s admins.
+
+Looking at another service for checking work history or reading about employers? There is a page each for [SEEK Pass, Career History](/compare/seek-pass), [Truework](/compare/truework) and [Checkr](/compare/checkr).
 
 > Built and maintained by [the ClearHire team](/about-the-author) — [aoneahsan.com](https://aoneahsan.com) · [GitHub](https://github.com/aoneahsan).

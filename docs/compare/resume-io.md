@@ -47,4 +47,6 @@ See [Paid plans](/features/paid-plans) for ours, and [ClearHire vs resume.io](ht
 - **resume.io keeps a cover letter in the same tool as the resume, with the same download.** Our letters copy out as plain text only.
 - **Free files name us.** One “built with” line, removed on [Paid plans](/features/paid-plans).
 
+Looking at another resume builder? There is a page each for [Novoresume](/compare/novoresume), [Zety](/compare/zety) and [Kickresume](/compare/kickresume).
+
 > Built and maintained by [the ClearHire team](/about-the-author) — [aoneahsan.com](https://aoneahsan.com) · [GitHub](https://github.com/aoneahsan).

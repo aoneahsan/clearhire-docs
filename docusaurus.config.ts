@@ -7,10 +7,11 @@ import discoveryFeed from './src/plugins/discoveryFeed';
 import ecosystemPages from './src/plugins/ecosystemPages';
 import faqSchema from './src/plugins/faqSchema';
 import { BLOG_DESCRIPTION, BLOG_PATH, BLOG_TITLE } from './src/data/blog';
-import {APPS_LASTMOD, OTHER_PLATFORMS, platformHref} from './src/data/platforms';
+import {OTHER_PLATFORMS, platformHref} from './src/data/platforms';
 import ownerProfile from './src/data/owner-profile.json';
 import ecosystemCopy from './src/data/ecosystem-copy.en.json';
-import { ECOSYSTEM_LASTMOD } from './src/data/ecosystemMeta';
+import { DEVELOPER_LASTMOD, ECOSYSTEM_LASTMOD } from './src/data/ecosystemMeta';
+import { APPS_UPDATED, HOME_UPDATED } from './src/data/homeMeta';
 import { relFor } from './src/seo/linkPolicy';
 
 // ---------------------------------------------------------------------------
@@ -28,10 +29,26 @@ const ORG_ID = `${APP_URL}/#organization`;
 const PERSON_ID = `${ownerProfile.person.url}/#person`;
 const ZAIONS_ID = `${ownerProfile.organization.url}/#organization`;
 const PLAY_URL = platformHref('android');
-/* /ecosystem/ and /about-developer/ are pages of their own (AMENDMENT 54): dated by the day their words were written. The
-   22 /ecosystem/<id>/ pages name the app's page as canonical and stay out of this sitemap (ignorePatterns). */
-const STANDALONE = new Set([`${SITE_URL}/ecosystem/`, `${SITE_URL}/about-developer/`]);
-/* The credit every product's footer carries (fleet law 2026-11-25, AMENDMENT 54), in the app's vendored words. */
+/* Pages written as components, each dated by the day its own words last changed. The /ecosystem/<id>/ pages name the app's
+   page as canonical and stay out of this sitemap (ignorePatterns). */
+const STANDALONE: ReadonlyMap<string, string> = new Map([
+  [`${SITE_URL}/`, HOME_UPDATED],
+  [`${SITE_URL}/apps/`, APPS_UPDATED],
+  [`${SITE_URL}/ecosystem/`, ECOSYSTEM_LASTMOD],
+  [`${SITE_URL}/about-developer/`, DEVELOPER_LASTMOD],
+]);
+const PROJECT_PAGE = 'https://aoneahsan.com/projects/com.aoneahsan.clearhire';
+/** One priced plan, as the app's pricing page prints it. */
+const offer = (name: string, price: string, billingDuration: 'P1M' | 'P1Y', seats = 1): Record<string, unknown> => ({
+  '@type': 'Offer',
+  name,
+  price,
+  priceCurrency: 'USD',
+  url: `${APP_URL}/pricing`,
+  priceSpecification: { '@type': 'UnitPriceSpecification', price, priceCurrency: 'USD', billingDuration, ...(seats > 1 ? { unitText: 'seat' } : {}) },
+  ...(seats > 1 ? { eligibleQuantity: { '@type': 'QuantitativeValue', minValue: seats, unitText: 'seat' } } : {}),
+});
+/* The credit every product's footer carries (fleet law 2026-11-25, AMENDMENT 54), in the app's words. */
 const FOOTER_CREDIT = [
   `<span>${ecosystemCopy.common.footer.credit.replace('{{year}}', String(new Date().getFullYear()))}</span>`,
   `<a href="/about-developer/">${ecosystemCopy.common.footer.aboutDeveloper}</a>`,
@@ -137,7 +154,13 @@ const config: Config = {
         name: 'ClearHire',
         applicationCategory: 'BusinessApplication',
         operatingSystem: 'Android, Web',
-        offers: { '@type': 'Offer', price: '0', priceCurrency: 'USD' },
+        offers: [
+          { '@type': 'Offer', name: 'Free', price: '0', priceCurrency: 'USD', url: `${APP_URL}/pricing` },
+          offer('Pro', '9', 'P1M'),
+          offer('Pro', '90', 'P1Y'),
+          offer('Team', '7', 'P1M', 3),
+          offer('Team', '70', 'P1Y', 3),
+        ],
         url: APP_URL,
         downloadUrl: PLAY_URL,
         sameAs: [APP_URL, PLAY_URL],
@@ -305,7 +328,7 @@ const config: Config = {
           // list pages only repeat its posts; each post is listed once, by its own URL.
           ignorePatterns: ['/search', '/blog/tags/**', '/blog/authors/**', '/blog/archive', '/blog/page/**', '/ecosystem/*/'],
           /* A lastmod on EVERY URL. The doc pages and blog posts carry their git date; the pages that list them
-             (/, /sitemap, /feed) take the newest date of what they list, and /blog the newest of its posts. An
+             (/sitemap, /feed) take the newest date of what they list, and /blog the newest of its posts. An
              undated URL fails the build, so commit a page or a post before building. */
           createSitemapItems: async ({ defaultCreateSitemapItems, ...params }) => {
             const items = await defaultCreateSitemapItems(params);
@@ -319,19 +342,18 @@ const config: Config = {
               }
             }
             if (newest === null) throw new Error('sitemap: no dated page');
-            const listing = new Set([`${SITE_URL}/`, `${SITE_URL}/sitemap/`, `${SITE_URL}/feed/`]);
+            const listing = new Set([`${SITE_URL}/sitemap/`, `${SITE_URL}/feed/`]);
             const undated = items.filter(
               (item) =>
                 !item.lastmod &&
                 !listing.has(item.url) &&
-                item.url !== `${SITE_URL}/apps/` &&
                 !STANDALONE.has(item.url) &&
                 !(item.url === blogUrl && newestPost !== null),
             );
             if (undated.length > 0) throw new Error(`sitemap: undated ${undated.map((i) => i.url).join(', ')}`);
             const lastmod: string = newest;
             const listedDate = (url: string): string =>
-              url === `${SITE_URL}/apps/` ? APPS_LASTMOD : STANDALONE.has(url) ? ECOSYSTEM_LASTMOD : url === blogUrl && newestPost !== null ? newestPost : lastmod;
+              STANDALONE.get(url) ?? (url === blogUrl && newestPost !== null ? newestPost : lastmod);
             return items.map((item) => (item.lastmod ? item : { ...item, lastmod: listedDate(item.url) }));
           },
         },
@@ -449,6 +471,7 @@ const config: Config = {
             ...(HAS_POSTS ? [{ label: 'Blog', to: BLOG_PATH }] : []),
             { label: 'Sitemap', to: '/sitemap' },
             { label: 'Updates', to: '/feed' },
+            outbound('The ClearHire project page', PROJECT_PAGE),
           ],
         },
         {

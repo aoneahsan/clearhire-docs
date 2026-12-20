@@ -110,6 +110,6 @@ Android version published today.
 
 ### Who built ClearHire?
 ClearHire is built and maintained by an independent developer, the ClearHire team. See
-[about the team](/about-the-author).
+[about the team](/about-the-author), or [the developer page](/about-developer) for the dates it was built and rebuilt.
 
 > Built and maintained by [the ClearHire team](/about-the-author) — [aoneahsan.com](https://aoneahsan.com) · [GitHub](https://github.com/aoneahsan).

@@ -14,7 +14,7 @@ import type { Plugin } from '@docusaurus/types';
  */
 
 /** The pages that ARE a list of questions; each must yield at least one, or the build fails. */
-const FAQ_PAGES = ['faq/index.html'] as const;
+const FAQ_PAGES = ['index.html', 'faq/index.html'] as const;
 
 const ENTITIES: Readonly<Record<string, string>> = { amp: '&', lt: '<', gt: '>', quot: '"', apos: "'", nbsp: ' ' };
 
@@ -35,14 +35,16 @@ function textOf(html: string): string {
 }
 
 /**
- * Every `<h3>` in the page's markdown body is a question; its answer is everything up to the next `<h2>` or `<h3>`.
+ * Every `<h3>` in the page's question section is a question; its answer is everything up to the next `<h2>` or `<h3>`.
+ * The section is the one marked `data-faq` (the home page), or the whole markdown body of a page that is only questions.
  *
  * @param html - the built page
  * @returns the question and answer pairs, in page order
  */
 export function faqPairs(html: string): { name: string; text: string }[] {
-  const start = html.indexOf('theme-doc-markdown');
-  const end = html.indexOf('<footer', start);
+  const marked = html.indexOf('data-faq');
+  const start = marked === -1 ? html.indexOf('theme-doc-markdown') : marked;
+  const end = html.indexOf(marked === -1 ? '<footer' : '</section>', start);
   if (start === -1 || end === -1) return [];
   const body = html.slice(start, end);
   const parts = body.split(/(?=<h[23][\s>])/);

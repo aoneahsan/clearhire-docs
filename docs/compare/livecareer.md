@@ -47,4 +47,6 @@ Ours: [Paid plans](/features/paid-plans). Side by side: [ClearHire vs LiveCareer
 - **RTF and ready-made content.** Neither is here.
 - **A clean free file.** Ours carries one “built with” line on Free; [Paid plans](/features/paid-plans).
 
+Looking at another resume builder? There is a page each for [MyPerfectResume](/compare/myperfectresume), [Canva](/compare/canva) and [VisualCV](/compare/visualcv).
+
 > Built and maintained by [the ClearHire team](/about-the-author) — [aoneahsan.com](https://aoneahsan.com) · [GitHub](https://github.com/aoneahsan).

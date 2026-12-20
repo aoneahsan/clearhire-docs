@@ -47,4 +47,6 @@ For our side, see [Paid plans](/features/paid-plans). Side by side: [ClearHire v
 - **Keyword matching against each posting.** Teal does this; we do not.
 - **A “built with” line on free exports**, removed on [Paid plans](/features/paid-plans).
 
+Looking at another resume builder? There is a page each for [Reactive Resume](/compare/reactive-resume), [LiveCareer](/compare/livecareer) and [MyPerfectResume](/compare/myperfectresume).
+
 > Built and maintained by [the ClearHire team](/about-the-author) — [aoneahsan.com](https://aoneahsan.com) · [GitHub](https://github.com/aoneahsan).

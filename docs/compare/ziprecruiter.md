@@ -40,4 +40,6 @@ Our published prices and request steps: [Paid plans](/features/paid-plans). The 
 - **We post to one board, ours.** ZipRecruiter’s distribution has no match here.
 - **Resume-only exports** in [six formats](/guides/export-resume-pdf-docx).
 
+Looking at another job board? There is a page each for [Jobicy](/compare/jobicy), [Indeed](/compare/indeed) and [LinkedIn Jobs](/compare/linkedin-jobs).
+
 > Built and maintained by [the ClearHire team](/about-the-author) — [aoneahsan.com](https://aoneahsan.com) · [GitHub](https://github.com/aoneahsan).

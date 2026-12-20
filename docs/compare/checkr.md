@@ -45,4 +45,6 @@ For our side, see [Paid plans](/features/paid-plans). Side by side: [ClearHire v
 - **No criminal or identity checks.** Only roles.
 - **The company may say no.** A declined claim stays private, but the role stays unconfirmed.
 
+Looking at another service for checking work history or reading about employers? There is a page each for [Veremark](/compare/veremark), [Xref](/compare/xref) and [Certn](/compare/certn).
+
 > Built and maintained by [the ClearHire team](/about-the-author) — [aoneahsan.com](https://aoneahsan.com) · [GitHub](https://github.com/aoneahsan).

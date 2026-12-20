@@ -22,7 +22,7 @@ Paste the key, which starts with `CLEARHIRE-WL-`. The answer is one of:
 | Answer | What it means |
 | --- | --- |
 | Valid | The key is active and covers the domains listed under it |
-| Pending setup | The licence was bought and the copy is not deployed yet |
+| Pending setup | The licence was bought and the copy is [not deployed yet](/white-label/setup-and-updates) |
 | Revoked | The licence was withdrawn; a copy running on it is not licensed |
 | Not found | No licence has this key |
 | Not a licence key | The text is not the shape of a ClearHire key |
@@ -55,5 +55,7 @@ lets the copy keep working, and it asks again the next time.
 ### Does ClearHire's own site run this check?
 No. The check is switched off in ClearHire's own build and makes no request at all. It is armed only in a licensed
 copy's build, which carries that copy's key.
+
+Other questions buyers ask are in the [white-label FAQ](/white-label/faq).
 
 > Built and maintained by [the ClearHire team](/about-the-author) — [aoneahsan.com](https://aoneahsan.com) · [GitHub](https://github.com/aoneahsan).

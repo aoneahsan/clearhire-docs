@@ -38,4 +38,6 @@ Our prices: [Paid plans](/features/paid-plans). Side by side: [ClearHire vs Inde
 - **A company’s review of a person is not public.** Only the person and the company’s admins read it.
 - **Reviews wait for a moderator** before anyone sees them.
 
+Looking at another service for checking work history or reading about employers? There is a page each for [Comparably](/compare/comparably), [Glassdoor reviews](/compare/glassdoor-reviews) and [Workamper News](/compare/workamper).
+
 > Built and maintained by [the ClearHire team](/about-the-author) — [aoneahsan.com](https://aoneahsan.com) · [GitHub](https://github.com/aoneahsan).

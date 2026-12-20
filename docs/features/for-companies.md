@@ -89,4 +89,7 @@ Yes, read only. With an access key or a connected AI assistant, an admin or memb
 the applications sent to them. Posting a job or moving an applicant happens in ClearHire, by a person. See
 [ClearHire for developers](/developers).
 
+### Can we run ClearHire under our own name?
+Yes. [White-label ClearHire](/white-label) covers what a licensed copy carries, who hosts it and how it is updated.
+
 > Built and maintained by [the ClearHire team](/about-the-author) — [aoneahsan.com](https://aoneahsan.com) · [GitHub](https://github.com/aoneahsan).

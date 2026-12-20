@@ -114,3 +114,18 @@
 .also { display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: .4rem 1rem; margin: 1.25rem 0 0; }
 .also a { color: inherit; text-decoration: underline; min-height: 2.75rem; display: inline-flex; align-items: center; }
 .also span { opacity: .85; }
+
+.steps { margin: 0; padding-inline-start: 1.4rem; }
+.steps li { font-size: 1.05rem; line-height: 1.65; margin: 0 0 0.6rem; }
+
+.guides { list-style: none; margin: 0; padding: 0; }
+.guides li { display: grid; grid-template-columns: minmax(0, 15rem) minmax(0, 1fr); gap: 0.15rem 1.25rem; padding: 0.7rem 0; border-bottom: 1px solid var(--ifm-color-emphasis-300); }
+.guides li a { font-weight: 600; }
+
+@media (max-width: 600px) {
+  .guides li { grid-template-columns: minmax(0, 1fr); }
+}
+
+.question { margin: 0 0 1.5rem; }
+.question h3 { font-size: 1.1rem; margin: 0 0 0.35rem; }
+.question p { margin: 0; }

@@ -52,4 +52,6 @@ Ours: [Paid plans](/features/paid-plans). Side by side: [ClearHire vs Dice](http
 - **We are not a tech-only board,** and we have no figure for how many engineers use us.
 - **Only resumes export,** in [six formats](/guides/export-resume-pdf-docx).
 
+Looking at another job board? There is a page each for [FlexJobs](/compare/flexjobs), [Himalayas](/compare/himalayas) and [Remote OK](/compare/remote-ok).
+
 > Built and maintained by [the ClearHire team](/about-the-author) — [aoneahsan.com](https://aoneahsan.com) · [GitHub](https://github.com/aoneahsan).

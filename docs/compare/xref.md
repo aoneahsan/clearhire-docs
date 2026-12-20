@@ -43,4 +43,6 @@ ClearHire’s plans: [Paid plans](/features/paid-plans). Side by side: [ClearHir
 - **A countersignature is not a reference.** It confirms the role. It does not say how well you did it.
 - **Any company answer about a person** is private to that person and the company’s admins.
 
+Looking at another service for checking work history or reading about employers? There is a page each for [Certn](/compare/certn), [Indeed Company Reviews](/compare/indeed-company-reviews) and [Comparably](/compare/comparably).
+
 > Built and maintained by [the ClearHire team](/about-the-author) — [aoneahsan.com](https://aoneahsan.com) · [GitHub](https://github.com/aoneahsan).

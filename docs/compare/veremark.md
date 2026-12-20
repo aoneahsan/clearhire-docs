@@ -43,4 +43,6 @@ Ours: [Paid plans](/features/paid-plans). The comparison: [ClearHire vs Veremark
 - **No references, no sanctions checks.**
 - **What a company writes about a person stays private** to them and the company’s admins.
 
+Looking at another service for checking work history or reading about employers? There is a page each for [Xref](/compare/xref), [Certn](/compare/certn) and [Indeed Company Reviews](/compare/indeed-company-reviews).
+
 > Built and maintained by [the ClearHire team](/about-the-author) — [aoneahsan.com](https://aoneahsan.com) · [GitHub](https://github.com/aoneahsan).

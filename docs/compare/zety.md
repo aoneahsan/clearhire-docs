@@ -47,4 +47,6 @@ Ours: [Paid plans](/features/paid-plans). Side by side: [ClearHire vs Zety](http
 - **Suggestions as you type.** Zety’s section-by-section wording is its main help. We do not write your bullets for you.
 - **One “built with” line on free files.** [Paid plans](/features/paid-plans) remove it.
 
+Looking at another resume builder? There is a page each for [Kickresume](/compare/kickresume), [Enhancv](/compare/enhancv) and [FlowCV](/compare/flowcv).
+
 > Built and maintained by [the ClearHire team](/about-the-author) — [aoneahsan.com](https://aoneahsan.com) · [GitHub](https://github.com/aoneahsan).

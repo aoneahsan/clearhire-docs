@@ -47,4 +47,6 @@ ClearHire’s plans: [Paid plans](/features/paid-plans). The comparison: [ClearH
 - **No one-form speed.** A company profile comes first.
 - **Exports are resume-only,** in [six formats](/guides/export-resume-pdf-docx).
 
+Looking at another job board? There is a page each for [We Work Remotely](/compare/we-work-remotely), [SEEK](/compare/seek) and [Glassdoor for Employers](/compare/glassdoor-jobs).
+
 > Built and maintained by [the ClearHire team](/about-the-author) — [aoneahsan.com](https://aoneahsan.com) · [GitHub](https://github.com/aoneahsan).

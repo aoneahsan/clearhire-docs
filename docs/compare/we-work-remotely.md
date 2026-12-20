@@ -49,4 +49,6 @@ Our prices: [Paid plans](/features/paid-plans). Side by side: [ClearHire vs We W
 - **A shorter history** with remote workers.
 - **Only resumes export,** in [six formats](/guides/export-resume-pdf-docx).
 
+Looking at another job board? There is a page each for [SEEK](/compare/seek), [Glassdoor for Employers](/compare/glassdoor-jobs) and [ZipRecruiter](/compare/ziprecruiter).
+
 > Built and maintained by [the ClearHire team](/about-the-author) — [aoneahsan.com](https://aoneahsan.com) · [GitHub](https://github.com/aoneahsan).

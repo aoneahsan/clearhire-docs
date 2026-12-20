@@ -8,7 +8,7 @@
  */
 import Head from '@docusaurus/Head';
 import Link from '@docusaurus/Link';
-import { APP_ORIGIN, ownerProfile, productPage, showcaseById, t } from '@site/src/components/ecosystem/data';
+import { APP_ORIGIN, productNode, productPage, showcaseById, t } from '@site/src/components/ecosystem/data';
 import styles from '@site/src/components/ecosystem/ecosystem.module.css';
 import { OwnLink, PageHead } from '@site/src/components/ecosystem/parts';
 import Layout from '@theme/Layout';
@@ -30,7 +30,7 @@ export default function EcosystemDetail({ product: { id } }: { readonly product:
           { '@type': 'ListItem', position: 3, name: product.name, item: canonical },
         ],
       },
-      { '@type': 'SoftwareApplication', name: product.name, url: product.liveUrl, creator: { '@id': `${ownerProfile.person.url}/#person` } },
+      productNode(product),
     ],
   };
 
@@ -50,7 +50,7 @@ export default function EcosystemDetail({ product: { id } }: { readonly product:
             media={<img src={product.logo} width={72} height={72} alt="" className={styles.mark} />}
           >
             <div className={styles.buttons}>
-              <OwnLink href={product.liveUrl} className="button button--primary">{t('common:ecosystem.visit', { name: product.name })}</OwnLink>
+              <OwnLink href={product.liveUrl} className="button button--primary">{t('common:ecosystem.visit', { name: product.visitName })}</OwnLink>
               <Link to="/ecosystem/" className="button button--secondary">{t('detail.all')}</Link>
             </div>
           </PageHead>

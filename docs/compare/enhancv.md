@@ -50,4 +50,6 @@ Our prices: [Paid plans](/features/paid-plans). Side by side: [ClearHire vs Enha
 - **Content suggestions and job-by-job tailoring.** We have neither.
 - **Free files still carry a line.** Enhancv’s free plan has its branding; ours has one “built with” line. [Paid plans](/features/paid-plans) remove it.
 
+Looking at another resume builder? There is a page each for [FlowCV](/compare/flowcv), [Resume Genius](/compare/resume-genius) and [Rezi](/compare/rezi).
+
 > Built and maintained by [the ClearHire team](/about-the-author) — [aoneahsan.com](https://aoneahsan.com) · [GitHub](https://github.com/aoneahsan).

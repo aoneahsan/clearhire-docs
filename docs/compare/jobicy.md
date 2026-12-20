@@ -48,4 +48,6 @@ What ClearHire costs is on [Paid plans](/features/paid-plans). Side by side: [Cl
 - **Remote is a filter here,** not the whole board.
 - **Exports are resume-only,** in [six formats](/guides/export-resume-pdf-docx).
 
+Looking at another job board? There is a page each for [Indeed](/compare/indeed), [LinkedIn Jobs](/compare/linkedin-jobs) and [Wellfound](/compare/wellfound).
+
 > Built and maintained by [the ClearHire team](/about-the-author) — [aoneahsan.com](https://aoneahsan.com) · [GitHub](https://github.com/aoneahsan).

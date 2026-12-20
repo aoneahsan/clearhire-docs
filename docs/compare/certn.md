@@ -42,4 +42,6 @@ What ClearHire costs is on [Paid plans](/features/paid-plans). The comparison: [
 - **Roles only.** No criminal record or identity check.
 - **The company can change its answer later.** Once a role is countersigned, you cannot edit it, but the company that answered can change its own answer.
 
+Looking at another service for checking work history or reading about employers? There is a page each for [Indeed Company Reviews](/compare/indeed-company-reviews), [Comparably](/compare/comparably) and [Glassdoor reviews](/compare/glassdoor-reviews).
+
 > Built and maintained by [the ClearHire team](/about-the-author) — [aoneahsan.com](https://aoneahsan.com) · [GitHub](https://github.com/aoneahsan).

@@ -1,6 +1,6 @@
 ---
 id: seek-pass
-title: "Moving from SEEK Pass, Career History to ClearHire: steps and dated facts"
+title: "From SEEK Pass, Career History to ClearHire: what carries over"
 description: "A SEEK Pass Career History tick does not transfer. Ask the company again on ClearHire, including for roles you have left, and the answer travels with your file. Facts checked 1 December 2026."
 slug: /compare/seek-pass
 sidebar_label: "SEEK Pass, Career History"
@@ -44,5 +44,7 @@ Our prices: [Paid plans](/features/paid-plans). Side by side: [ClearHire vs SEEK
 
 - **It is slower than a code.** A person has to answer, and a request with no answer lapses.
 - **What a company writes about a person stays private** to that person and the company’s admins.
+
+Looking at another service for checking work history or reading about employers? There is a page each for [Truework](/compare/truework), [Checkr](/compare/checkr) and [Veremark](/compare/veremark).
 
 > Built and maintained by [the ClearHire team](/about-the-author) — [aoneahsan.com](https://aoneahsan.com) · [GitHub](https://github.com/aoneahsan).

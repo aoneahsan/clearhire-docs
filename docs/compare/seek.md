@@ -47,4 +47,6 @@ What ClearHire costs is on [Paid plans](/features/paid-plans). The comparison: [
 - **In Australia and New Zealand, by a long way.**
 - **Exports are resume-only,** in [six formats](/guides/export-resume-pdf-docx).
 
+Looking at another job board? There is a page each for [Glassdoor for Employers](/compare/glassdoor-jobs), [ZipRecruiter](/compare/ziprecruiter) and [Jobicy](/compare/jobicy).
+
 > Built and maintained by [the ClearHire team](/about-the-author) — [aoneahsan.com](https://aoneahsan.com) · [GitHub](https://github.com/aoneahsan).
