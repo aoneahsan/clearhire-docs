@@ -7,6 +7,8 @@ import Layout from '@theme/Layout';
 import {OwnLink} from '@site/src/components/ecosystem/parts';
 import { HOME_UPDATED } from '@site/src/data/homeMeta';
 import {OTHER_PLATFORMS, platformHref} from '@site/src/data/platforms';
+import { BeforeSignIn, FirstClaim, HowItFits } from '@site/src/components/home/ManualBasics';
+import { Glossary, PlansLanguagesData, WhenItLooksWrong } from '@site/src/components/home/ManualReference';
 import styles from './index.module.css';
 
 const APP_URL = platformHref('web');
@@ -252,7 +254,13 @@ export default function Home(): ReactNode {
         <HomepageAnswer />
         <StartHere />
         <PopularGuides />
+        <BeforeSignIn />
+        <FirstClaim />
+        <HowItFits />
         <HomepageFeatures />
+        <Glossary />
+        <WhenItLooksWrong />
+        <PlansLanguagesData />
         <Questions />
         <AuthorStrip />
       </main>

@@ -129,3 +129,12 @@
 .question { margin: 0 0 1.5rem; }
 .question h3 { font-size: 1.1rem; margin: 0 0 0.35rem; }
 .question p { margin: 0; }
+
+/* The long home (2026-12-21): the glossary and the troubleshooting map, in the manual's own column. */
+.glossary { margin: 0 0 1rem; }
+.glossary > div { padding: 0.6rem 0; border-bottom: 1px solid var(--ifm-color-emphasis-300); }
+.glossary dt { font-weight: 700; }
+.glossary dd { margin: 0.15rem 0 0; line-height: 1.6; }
+.tableWrap { overflow-x: auto; margin: 0 0 1rem; }
+.tableWrap table { display: table; width: 100%; }
+.tableWrap td:first-child { font-weight: 600; min-width: 12rem; }
