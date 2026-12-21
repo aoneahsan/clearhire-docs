@@ -166,3 +166,10 @@ yarn build && yarn seo:contract                                     # all passed
 - Google sitemap: sc-domain:aoneahsan.com, 204
 - Bing API: not sent, no key (IndexNow covers Bing)
 - Yandex API: not sent, no token (IndexNow covers Yandex)
+
+### 2026-12-21 · seo-submit · docs
+
+- IndexNow: 85 addresses, 200
+- Google sitemap: sc-domain:clearhire-docs.aoneahsan.com, 204
+- Bing API: not sent, no key (IndexNow covers Bing)
+- Yandex API: not sent, no token (IndexNow covers Yandex)
