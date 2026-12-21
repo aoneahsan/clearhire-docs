@@ -1,7 +1,7 @@
 ---
 id: myperfectresume
-title: "Moving from MyPerfectResume to ClearHire: steps and dated facts"
-description: "Leaving MyPerfectResume for ClearHire: free downloads are TXT, PDF and Word sit on a renewing plan. Bring your trade’s wording across and get roles countersigned. Facts checked 20 December 2026."
+title: "Moving from MyPerfectResume to ClearHire: the steps"
+description: "Leaving MyPerfectResume for ClearHire: free downloads are TXT; PDF and Word sit on a renewing plan. Bring your wording across and get roles countersigned."
 slug: /compare/myperfectresume
 sidebar_label: "MyPerfectResume"
 last_update:

@@ -1,7 +1,7 @@
 ---
 id: glassdoor-reviews
-title: "Glassdoor reviews and ClearHire: how they differ, where to start"
-description: "Glassdoor reviews and interview accounts, answered by employers; ClearHire reviews are tied to a countersigned role. Nothing moves across. Facts checked 1 December 2026."
+title: "Glassdoor reviews and ClearHire: how they differ"
+description: "Glassdoor reviews and interview accounts, answered by employers; ClearHire reviews are tied to a countersigned role. Nothing moves across. Checked 1 Dec 2026."
 slug: /compare/glassdoor-reviews
 sidebar_label: "Glassdoor reviews"
 last_update:

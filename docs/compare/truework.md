@@ -1,7 +1,7 @@
 ---
 id: truework
 title: "Truework and ClearHire: how they differ, where to start"
-description: "Truework sells employment and income checks to lenders; ClearHire keeps a record for the person. Nothing moves across. Where to start instead. Facts checked 20 December 2026."
+description: "Truework sells employment and income checks to lenders; ClearHire keeps a record for the person. Nothing moves across. Where to start on ClearHire instead."
 slug: /compare/truework
 sidebar_label: "Truework"
 last_update:

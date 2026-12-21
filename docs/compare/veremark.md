@@ -1,7 +1,7 @@
 ---
 id: veremark
 title: "Veremark and ClearHire: how they differ, where to start"
-description: "Veremark sells employment checks to hiring teams per candidate; ClearHire keeps confirmed roles with the person. Nothing moves across. Where to start. Facts checked 20 December 2026."
+description: "Veremark sells employment checks to hiring teams per candidate; ClearHire keeps confirmed roles with the person. Nothing moves across. Where to start."
 slug: /compare/veremark
 sidebar_label: "Veremark"
 last_update:

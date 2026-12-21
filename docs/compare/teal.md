@@ -1,7 +1,7 @@
 ---
 id: teal
 title: "Moving from Teal to ClearHire: steps and dated facts"
-description: "Leaving Teal for ClearHire: the tracker is the part to move with care. Bring active applications, pick one master resume, then get roles countersigned. Facts checked 20 December 2026."
+description: "Leaving Teal for ClearHire: the tracker is the part to move with care. Bring active applications, pick one master resume, then get roles countersigned."
 slug: /compare/teal
 sidebar_label: "Teal"
 last_update:

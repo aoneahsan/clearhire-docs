@@ -1,7 +1,7 @@
 ---
 id: glassdoor-jobs
-title: "Moving from Glassdoor for Employers to ClearHire: steps and facts"
-description: "Using ClearHire beside Glassdoor for Employers: keep answering reviews where candidates read them; post here with a published price and a mark that means you answer claims. Facts checked 1 December 2026."
+title: "From Glassdoor for Employers to ClearHire: the steps"
+description: "Using ClearHire beside Glassdoor for Employers: keep answering reviews there; post here at a published price, with a mark that says you answer claims."
 slug: /compare/glassdoor-jobs
 sidebar_label: "Glassdoor for Employers"
 last_update:

@@ -1,7 +1,7 @@
 ---
 id: indeed-company-reviews
-title: "Indeed Company Reviews and ClearHire: how they differ, where to start"
-description: "Indeed Company Reviews are anonymous accounts of workplaces; ClearHire reviews sit beside a countersigned role. Nothing moves across. Facts checked 20 December 2026."
+title: "Indeed Company Reviews and ClearHire compared"
+description: "Indeed Company Reviews are anonymous accounts of workplaces; ClearHire reviews sit beside a countersigned role. Nothing moves across. Checked 20 Dec 2026."
 slug: /compare/indeed-company-reviews
 sidebar_label: "Indeed Company Reviews"
 last_update:

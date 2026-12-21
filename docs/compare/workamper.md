@@ -1,6 +1,6 @@
 ---
 id: workamper
-title: "Moving from Workamper News to ClearHire: steps and dated facts"
+title: "Moving from Workamper News to ClearHire: the steps"
 description: "Moving your Workamper News history to ClearHire: ask each seasonal employer to countersign the role, any trade, any year. Facts checked 20 December 2026."
 slug: /compare/workamper
 sidebar_label: "Workamper News"

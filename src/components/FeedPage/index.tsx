@@ -12,7 +12,10 @@ export default function FeedPage({ data }: { data: DiscoveryPageData }): ReactNo
   // Once the blog has posts they share this list, each dated by the day it was published.
   const what = data.posts > 0 ? 'documentation pages and blog posts' : 'documentation pages';
   return (
-    <Layout title="Updates" description={`ClearHire ${what}, newest change first, the same list as feed.xml.`}>
+    <Layout
+      title="Docs updates, newest first"
+      description={`ClearHire ${what}, newest change first, each dated by the day its words last changed. The same list as feed.xml, for any RSS reader.`}
+    >
       <main className="container margin-vert--lg">
         <h1>Updates</h1>
         <p>

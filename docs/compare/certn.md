@@ -1,7 +1,7 @@
 ---
 id: certn
 title: "Certn and ClearHire: how they differ, where to start"
-description: "Certn screens candidates for employers, contacting past employers for titles and dates; ClearHire keeps that answer on the person’s own record. Nothing moves across. Facts checked 20 December 2026."
+description: "Certn screens candidates for employers, contacting past employers for titles and dates; ClearHire keeps that answer on the person’s own record instead."
 slug: /compare/certn
 sidebar_label: "Certn"
 last_update:

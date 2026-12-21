@@ -1,7 +1,7 @@
 ---
 id: himalayas
 title: "Moving from Himalayas to ClearHire: steps and dated facts"
-description: "Using ClearHire beside Himalayas: remote employers post here too, and remote candidates can filter to companies that confirm employment. Facts checked 20 December 2026."
+description: "Using ClearHire beside Himalayas: remote employers post here too, and remote candidates can filter to companies that confirm employment. Checked 20 Dec 2026."
 slug: /compare/himalayas
 sidebar_label: "Himalayas"
 last_update:

@@ -1,7 +1,7 @@
 ---
 id: ziprecruiter
 title: "Moving from ZipRecruiter to ClearHire: steps and dated facts"
-description: "Using ClearHire beside ZipRecruiter: its plans page names three plans and prints no prices, so this guide covers what changes on our side. Facts checked 1 December 2026."
+description: "Using ClearHire beside ZipRecruiter: its plans page names three plans and prints no prices, so this guide covers what changes on our side. Checked 1 Dec 2026."
 slug: /compare/ziprecruiter
 sidebar_label: "ZipRecruiter"
 last_update:

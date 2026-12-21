@@ -1,7 +1,7 @@
 ---
 id: we-work-remotely
-title: "Moving from We Work Remotely to ClearHire: steps and dated facts"
-description: "Using ClearHire beside We Work Remotely: post a role here without the per-post fee, and let candidates filter to companies that answer claims. Facts checked 20 December 2026."
+title: "Moving from We Work Remotely to ClearHire: the steps"
+description: "Using ClearHire beside We Work Remotely: post a role here without the per-post fee, and let candidates filter to companies that answer employment claims."
 slug: /compare/we-work-remotely
 sidebar_label: "We Work Remotely"
 last_update:

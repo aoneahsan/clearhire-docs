@@ -1,7 +1,7 @@
 ---
 id: rezi
 title: "Moving from Rezi to ClearHire: steps and dated facts"
-description: "Leaving Rezi for ClearHire: spend one of the three free PDF downloads, keep the AI-written bullets you liked, then get each role countersigned. Facts checked 20 December 2026."
+description: "Leaving Rezi for ClearHire: spend one of the three free PDF downloads, keep the AI-written bullets you liked, then get each role countersigned by the company."
 slug: /compare/rezi
 sidebar_label: "Rezi"
 last_update:

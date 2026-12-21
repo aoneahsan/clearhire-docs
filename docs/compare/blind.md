@@ -1,7 +1,7 @@
 ---
 id: blind
 title: "Blind and ClearHire: how they differ, where to start"
-description: "Blind is anonymous talk among verified professionals; ClearHire puts a named company’s answer on your own record. Nothing moves across. Facts checked 20 December 2026."
+description: "Blind is anonymous talk among verified professionals; ClearHire puts a named company’s answer on your own record. Nothing moves across. Checked 20 Dec 2026."
 slug: /compare/blind
 sidebar_label: "Blind"
 last_update:

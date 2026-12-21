@@ -1,7 +1,7 @@
 ---
 id: indeed
 title: "Moving from Indeed to ClearHire: steps and dated facts"
-description: "Using ClearHire beside Indeed: employers post the role again here, job seekers bring their applications into one tracker and filter for companies that answer claims. Facts checked 20 December 2026."
+description: "Using ClearHire beside Indeed: employers post the role here too, job seekers bring applications into one tracker and filter for companies that answer claims."
 slug: /compare/indeed
 sidebar_label: "Indeed"
 last_update:

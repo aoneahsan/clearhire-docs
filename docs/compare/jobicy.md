@@ -1,7 +1,7 @@
 ---
 id: jobicy
 title: "Moving from Jobicy to ClearHire: steps and dated facts"
-description: "Using ClearHire beside Jobicy: a one-time 30-day remote listing there, a post here, and a candidate filter for companies that answer claims. Facts checked 20 December 2026."
+description: "Using ClearHire beside Jobicy: a one-time 30-day remote listing there, a post here, and a candidate filter for companies that answer employment claims."
 slug: /compare/jobicy
 sidebar_label: "Jobicy"
 last_update:

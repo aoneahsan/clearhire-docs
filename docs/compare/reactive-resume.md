@@ -1,7 +1,7 @@
 ---
 id: reactive-resume
-title: "Moving from Reactive Resume to ClearHire: steps and dated facts"
-description: "Leaving Reactive Resume for ClearHire: its JSON export will not load here, so copy from the Word file. Keep your self-hosted copy if you run one. Facts checked 20 December 2026."
+title: "Moving from Reactive Resume to ClearHire: the steps"
+description: "Leaving Reactive Resume for ClearHire: its JSON export will not load here, so copy from the Word file. Keep your self-hosted copy if you run one."
 slug: /compare/reactive-resume
 sidebar_label: "Reactive Resume"
 last_update:

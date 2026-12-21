@@ -1,7 +1,7 @@
 ---
 id: seek
 title: "Moving from SEEK to ClearHire: steps and dated facts"
-description: "Using ClearHire beside SEEK: hire in Australia or New Zealand on SEEK, and post here too at a published price with a verified filter for candidates. Facts checked 20 December 2026."
+description: "Using ClearHire beside SEEK: hire in Australia or New Zealand on SEEK, and post here too at a published price, with a verified filter for candidates."
 slug: /compare/seek
 sidebar_label: "SEEK"
 last_update:

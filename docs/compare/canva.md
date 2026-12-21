@@ -1,7 +1,7 @@
 ---
 id: canva
 title: "Moving from Canva to ClearHire: steps and dated facts"
-description: "Leaving Canva for ClearHire with a resume: get the words out of the design’s text boxes, enter them once as a record, keep Canva for everything else you make. Facts checked 20 December 2026."
+description: "Leaving Canva for ClearHire with a resume: get the words out of the design’s text boxes, enter them once as a record, and keep Canva for everything else."
 slug: /compare/canva
 sidebar_label: "Canva"
 last_update:

@@ -1,7 +1,7 @@
 ---
 id: flowcv
 title: "Moving from FlowCV to ClearHire: steps and dated facts"
-description: "Leaving FlowCV for ClearHire: your free PDF comes out clean; ours carries one line on Free. How to bring the resume, letter and tracked jobs across. Facts checked 20 December 2026."
+description: "Leaving FlowCV for ClearHire: your free PDF comes out clean; ours carries one line on Free. How to bring the resume, letter and tracked jobs across."
 slug: /compare/flowcv
 sidebar_label: "FlowCV"
 last_update:

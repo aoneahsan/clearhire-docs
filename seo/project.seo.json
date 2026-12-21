@@ -1,0 +1,377 @@
+{
+  "id": "clearhire",
+  "name": "ClearHire",
+  "alternateNames": [],
+  "kind": "product",
+  "tagline": "Build it. Prove it. Get hired.",
+  "definition": "Career tools, a resume builder, and verified employment history, in one place.",
+  "description": "Career tools, a resume builder, and employment history a named company can confirm — in one place, and most of it with no account.",
+  "primaryKeyword": "resume builder",
+  "secondaryKeywords": [
+    "verified employment history",
+    "employment verification",
+    "free career tools",
+    "ats resume checker",
+    "job application tracker"
+  ],
+  "audience": "Job seekers who want one profile behind every resume and past roles a former employer can confirm, and the companies asked to confirm them.",
+  "category": "BusinessApplication",
+  "platforms": [
+    "Web browser",
+    "Android"
+  ],
+  "pages": {
+    "pricing": "/pricing",
+    "features": "/how-clearhire-works",
+    "download": "/apps",
+    "about": "/about",
+    "aboutDeveloper": "/about-developer",
+    "ecosystem": "/ecosystem",
+    "changelog": "/feed",
+    "compare": "/compare",
+    "faq": "/faq"
+  },
+  "pricing": [
+    {
+      "name": "Free",
+      "price": 0,
+      "currency": "USD",
+      "unit": null,
+      "includes": "every career tool, the resume builder and countersigned employment history, at lower volume limits"
+    },
+    {
+      "name": "Pro, monthly",
+      "price": 9,
+      "currency": "USD",
+      "unit": "month",
+      "includes": "higher volume limits for one person"
+    },
+    {
+      "name": "Pro, yearly",
+      "price": 90,
+      "currency": "USD",
+      "unit": "year",
+      "includes": "the Pro limits, billed once a year"
+    },
+    {
+      "name": "Team, monthly",
+      "price": 7,
+      "currency": "USD",
+      "unit": "seat per month",
+      "includes": "a shared workspace, three seats at least"
+    },
+    {
+      "name": "Team, yearly",
+      "price": 70,
+      "currency": "USD",
+      "unit": "seat per year",
+      "includes": "a shared workspace, three seats at least, billed once a year"
+    }
+  ],
+  "releaseDate": "2026-09-02",
+  "version": "2.19.1",
+  "themeColor": "#fbf9f6",
+  "author": {
+    "name": "Ahsan Mahmood",
+    "url": "https://aoneahsan.com",
+    "sameAs": [
+      "https://github.com/aoneahsan",
+      "https://www.linkedin.com/in/aoneahsan",
+      "https://zaions.com"
+    ]
+  },
+  "publisher": {
+    "name": "Zaions",
+    "url": "https://zaions.com",
+    "logo": "https://zaions.com/assets/logos/zaions-mark.png"
+  },
+  "images": {
+    "logo": "/icons/icon-512x512.png",
+    "og": "/og/png/og-default.png",
+    "screenshots": [
+      "/walkthrough/01-profile-1440.webp",
+      "/walkthrough/02-resumes-1440.webp",
+      "/walkthrough/05-tools-1440.webp"
+    ]
+  },
+  "alternatives": [
+    {
+      "name": "VisualCV",
+      "comparePath": "/compare/visualcv",
+      "factsCheckedOn": "2026-12-20"
+    },
+    {
+      "name": "resume.io",
+      "comparePath": "/compare/resume-io",
+      "factsCheckedOn": "2026-12-20"
+    },
+    {
+      "name": "Novoresume",
+      "comparePath": "/compare/novoresume",
+      "factsCheckedOn": "2026-12-20"
+    },
+    {
+      "name": "Zety",
+      "comparePath": "/compare/zety",
+      "factsCheckedOn": "2026-12-20"
+    },
+    {
+      "name": "Kickresume",
+      "comparePath": "/compare/kickresume",
+      "factsCheckedOn": "2026-12-20"
+    },
+    {
+      "name": "Enhancv",
+      "comparePath": "/compare/enhancv",
+      "factsCheckedOn": "2026-12-20"
+    },
+    {
+      "name": "FlowCV",
+      "comparePath": "/compare/flowcv",
+      "factsCheckedOn": "2026-12-20"
+    },
+    {
+      "name": "Resume Genius",
+      "comparePath": "/compare/resume-genius",
+      "factsCheckedOn": "2026-12-20"
+    },
+    {
+      "name": "Rezi",
+      "comparePath": "/compare/rezi",
+      "factsCheckedOn": "2026-12-20"
+    },
+    {
+      "name": "Teal",
+      "comparePath": "/compare/teal",
+      "factsCheckedOn": "2026-12-20"
+    },
+    {
+      "name": "Reactive Resume",
+      "comparePath": "/compare/reactive-resume",
+      "factsCheckedOn": "2026-12-20"
+    },
+    {
+      "name": "LiveCareer",
+      "comparePath": "/compare/livecareer",
+      "factsCheckedOn": "2026-12-20"
+    },
+    {
+      "name": "MyPerfectResume",
+      "comparePath": "/compare/myperfectresume",
+      "factsCheckedOn": "2026-12-20"
+    },
+    {
+      "name": "Canva",
+      "comparePath": "/compare/canva",
+      "factsCheckedOn": "2026-12-20"
+    },
+    {
+      "name": "Indeed",
+      "comparePath": "/compare/indeed",
+      "factsCheckedOn": "2026-12-20"
+    },
+    {
+      "name": "LinkedIn Jobs",
+      "comparePath": "/compare/linkedin-jobs",
+      "factsCheckedOn": "2026-12-20"
+    },
+    {
+      "name": "Wellfound",
+      "comparePath": "/compare/wellfound",
+      "factsCheckedOn": "2026-12-20"
+    },
+    {
+      "name": "Monster",
+      "comparePath": "/compare/monster",
+      "factsCheckedOn": "2026-12-20"
+    },
+    {
+      "name": "Dice",
+      "comparePath": "/compare/dice",
+      "factsCheckedOn": "2026-12-20"
+    },
+    {
+      "name": "FlexJobs",
+      "comparePath": "/compare/flexjobs",
+      "factsCheckedOn": "2026-12-20"
+    },
+    {
+      "name": "Himalayas",
+      "comparePath": "/compare/himalayas",
+      "factsCheckedOn": "2026-12-20"
+    },
+    {
+      "name": "Remote OK",
+      "comparePath": "/compare/remote-ok",
+      "factsCheckedOn": "2026-12-20"
+    },
+    {
+      "name": "We Work Remotely",
+      "comparePath": "/compare/we-work-remotely",
+      "factsCheckedOn": "2026-12-20"
+    },
+    {
+      "name": "SEEK",
+      "comparePath": "/compare/seek",
+      "factsCheckedOn": "2026-12-20"
+    },
+    {
+      "name": "Glassdoor for Employers",
+      "comparePath": "/compare/glassdoor-jobs",
+      "factsCheckedOn": "2026-12-01"
+    },
+    {
+      "name": "ZipRecruiter",
+      "comparePath": "/compare/ziprecruiter",
+      "factsCheckedOn": "2026-12-01"
+    },
+    {
+      "name": "Jobicy",
+      "comparePath": "/compare/jobicy",
+      "factsCheckedOn": "2026-12-20"
+    },
+    {
+      "name": "LinkedIn workplace verification",
+      "comparePath": "/compare/linkedin-verifications",
+      "factsCheckedOn": "2026-12-20"
+    },
+    {
+      "name": "SEEK Pass, Career History",
+      "comparePath": "/compare/seek-pass",
+      "factsCheckedOn": "2026-12-20"
+    },
+    {
+      "name": "Truework",
+      "comparePath": "/compare/truework",
+      "factsCheckedOn": "2026-12-20"
+    },
+    {
+      "name": "Checkr",
+      "comparePath": "/compare/checkr",
+      "factsCheckedOn": "2026-12-20"
+    },
+    {
+      "name": "Veremark",
+      "comparePath": "/compare/veremark",
+      "factsCheckedOn": "2026-12-20"
+    },
+    {
+      "name": "Xref",
+      "comparePath": "/compare/xref",
+      "factsCheckedOn": "2026-12-20"
+    },
+    {
+      "name": "Certn",
+      "comparePath": "/compare/certn",
+      "factsCheckedOn": "2026-12-20"
+    },
+    {
+      "name": "Indeed Company Reviews",
+      "comparePath": "/compare/indeed-company-reviews",
+      "factsCheckedOn": "2026-12-20"
+    },
+    {
+      "name": "Comparably",
+      "comparePath": "/compare/comparably",
+      "factsCheckedOn": "2026-12-20"
+    },
+    {
+      "name": "Glassdoor reviews",
+      "comparePath": "/compare/glassdoor-reviews",
+      "factsCheckedOn": "2026-12-01"
+    },
+    {
+      "name": "Workamper News",
+      "comparePath": "/compare/workamper",
+      "factsCheckedOn": "2026-12-20"
+    },
+    {
+      "name": "Blind",
+      "comparePath": "/compare/blind",
+      "factsCheckedOn": "2026-12-20"
+    }
+  ],
+  "facts": [
+    {
+      "label": "clearhire-1",
+      "value": "Career tools, a resume builder, and employment history a named company can confirm, in one place.",
+      "source": "clearhire.aoneahsan.com (home, llms.txt)",
+      "checkedOn": "2026-12-16"
+    },
+    {
+      "label": "clearhire-2",
+      "value": "ATS-friendly resume builder with structured profiles",
+      "source": "rules/ecosystem-products.json (2026-11-10)",
+      "checkedOn": "2026-11-10"
+    },
+    {
+      "label": "clearhire-3",
+      "value": "50+ career tools — from bullet writing to ATS checks",
+      "source": "clearhire.aoneahsan.com/tools (54 tools: Bullet point generator, ATS check)",
+      "checkedOn": "2026-12-18"
+    },
+    {
+      "label": "clearhire-4",
+      "value": "A past employer can confirm the company, the job title and the dates, and the answer shows beside that line",
+      "source": "clearhire.aoneahsan.com (home)",
+      "checkedOn": "2026-12-16"
+    },
+    {
+      "label": "clearhire-5",
+      "value": "A resume builder that exports real PDF and DOCX files",
+      "source": "clearhire.aoneahsan.com (home)",
+      "checkedOn": "2026-12-18"
+    },
+    {
+      "label": "clearhire-6",
+      "value": "The career tools are free, the salary calculator among them",
+      "source": "clearhire.aoneahsan.com/tools (\"Fifty-four free career tools\"; Salary calculator)",
+      "checkedOn": "2026-12-18"
+    },
+    {
+      "label": "clearhire-7",
+      "value": "A private tracker for job applications",
+      "source": "clearhire.aoneahsan.com (home: the plans table's Application tracker; Applications: Private)",
+      "checkedOn": "2026-12-18"
+    },
+    {
+      "label": "clearhire-8",
+      "value": "Nothing about your employment history appears anywhere until you publish a profile or a resume link",
+      "source": "clearhire.aoneahsan.com (home)",
+      "checkedOn": "2026-12-18"
+    }
+  ],
+  "related": [
+    "labflow"
+  ],
+  "retired": [],
+  "privatePaths": [
+    "/app",
+    "/settings",
+    "/progress",
+    "/login",
+    "/signup",
+    "/forgot-password",
+    "/id-lookup"
+  ],
+  "locales": [
+    "en"
+  ],
+  "socials": [],
+  "sites": {
+    "product": {
+      "origin": "https://clearhire.aoneahsan.com",
+      "indexNowKey": "efe17c07c90ce8c9fb9c82ef38b1d078",
+      "touchIcon": "/icons/icon-192x192.png",
+      "touchIconSize": "192x192"
+    },
+    "docs": {
+      "origin": "https://clearhire-docs.aoneahsan.com",
+      "indexNowKey": "cbe322c24864479a8c3836f42edfb608",
+      "touchIcon": "/img/apple-touch-icon.png",
+      "ecosystem": "/ecosystem/",
+      "touchIconSize": "192x192"
+    }
+  },
+  "lastReviewed": "2026-12-21"
+}

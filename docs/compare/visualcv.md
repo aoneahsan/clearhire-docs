@@ -1,7 +1,7 @@
 ---
 id: visualcv
 title: "Moving from VisualCV to ClearHire: steps and dated facts"
-description: "Leaving VisualCV for ClearHire: take the Word file from the builder, keep your live link up while it is still out there, then have each role countersigned. Facts checked 20 December 2026."
+description: "Leaving VisualCV for ClearHire: take the Word file from the builder, keep your live link up while it is still out there, then have each role countersigned."
 slug: /compare/visualcv
 sidebar_label: "VisualCV"
 last_update:

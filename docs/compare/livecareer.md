@@ -1,7 +1,7 @@
 ---
 id: livecareer
 title: "Moving from LiveCareer to ClearHire: steps and dated facts"
-description: "Leaving LiveCareer for ClearHire: the free version downloads TXT, the trial adds PDF, Word and RTF. Bring the text across and get roles countersigned. Facts checked 20 December 2026."
+description: "Leaving LiveCareer for ClearHire: the free version downloads TXT and the trial adds PDF, Word and RTF. Bring the text across and get roles countersigned."
 slug: /compare/livecareer
 sidebar_label: "LiveCareer"
 last_update:

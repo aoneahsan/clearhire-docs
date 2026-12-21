@@ -1,7 +1,7 @@
 ---
 id: checkr
 title: "Checkr and ClearHire: how they differ, where to start"
-description: "Checkr runs background checks for employers after the offer; ClearHire keeps confirmed roles for the person before it. Nothing moves across. Where to start. Facts checked 20 December 2026."
+description: "Checkr runs background checks for employers after the offer; ClearHire keeps confirmed roles for the person before it. Nothing moves across; where to start."
 slug: /compare/checkr
 sidebar_label: "Checkr"
 last_update:

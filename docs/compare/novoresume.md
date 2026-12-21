@@ -1,7 +1,7 @@
 ---
 id: novoresume
 title: "Moving from Novoresume to ClearHire: steps and dated facts"
-description: "Leaving Novoresume for ClearHire: your one-page Basic resume comes out as a branded PDF; copy it in, split it into versions, get each role countersigned. Facts checked 20 December 2026."
+description: "Leaving Novoresume for ClearHire: the one-page Basic resume comes out as a branded PDF; copy it in, split it into versions, get each role countersigned."
 slug: /compare/novoresume
 sidebar_label: "Novoresume"
 last_update:

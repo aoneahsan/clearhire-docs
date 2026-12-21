@@ -1,7 +1,7 @@
 ---
 id: kickresume
 title: "Moving from Kickresume to ClearHire: steps and dated facts"
-description: "Leaving Kickresume for ClearHire: bring the resume text and cover letters, rebuild the website’s links as a portfolio, and get each role countersigned. Facts checked 20 December 2026."
+description: "Leaving Kickresume for ClearHire: bring the resume text and cover letters, rebuild the website’s links as a portfolio, and get each role countersigned."
 slug: /compare/kickresume
 sidebar_label: "Kickresume"
 last_update:

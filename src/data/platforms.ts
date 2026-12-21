@@ -26,7 +26,7 @@ export const PLATFORMS: readonly Platform[] = [
 
 export const APPS_PAGE = {
   title: 'Get ClearHire',
-  description: 'Every place ClearHire is released: the web app, the Android app on Google Play, and these docs.',
+  description: 'Every place ClearHire is released: the web app, the Android app on Google Play, and these docs. There is no iOS app, and no browser extension either.',
   lead: 'One account on the web and on your phone, with these guides a tab away.',
 } as const;
 

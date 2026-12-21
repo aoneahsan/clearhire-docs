@@ -1,7 +1,7 @@
 ---
 id: flexjobs
 title: "Moving from FlexJobs to ClearHire: steps and dated facts"
-description: "Leaving FlexJobs for ClearHire as a job seeker: a free board where the employer mark means a company answers claims, not that a listing passed a screen. Facts checked 20 December 2026."
+description: "Leaving FlexJobs for ClearHire as a job seeker: a free board where the employer mark means a company answers claims, not that a listing passed a screen."
 slug: /compare/flexjobs
 sidebar_label: "FlexJobs"
 last_update:

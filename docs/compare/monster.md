@@ -1,7 +1,7 @@
 ---
 id: monster
 title: "Moving from Monster to ClearHire: steps and dated facts"
-description: "Using ClearHire beside Monster: post here without a daily budget, search talent by skill, and let candidates filter to companies that answer claims. Facts checked 20 December 2026."
+description: "Using ClearHire beside Monster: post here without a daily budget, search talent by skill, and let candidates filter to companies that answer claims."
 slug: /compare/monster
 sidebar_label: "Monster"
 last_update:

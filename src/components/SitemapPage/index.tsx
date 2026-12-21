@@ -96,7 +96,10 @@ export default function SitemapPage({ data }: { data: DiscoveryPageData }): Reac
   );
 
   return (
-    <Layout title="Sitemap" description="Every page of the ClearHire documentation, grouped and searchable.">
+    <Layout
+      title="Sitemap of every docs page"
+      description="Every page of the ClearHire documentation on one page, grouped by section and searchable, from the first steps to the developer guides and comparisons."
+    >
       <main className="container margin-vert--lg">
         <h1>Sitemap</h1>
         <p>Every page of the ClearHire documentation, grouped as the sidebar groups them.</p>

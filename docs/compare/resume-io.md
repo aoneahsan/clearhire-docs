@@ -1,7 +1,7 @@
 ---
 id: resume-io
 title: "Moving from resume.io to ClearHire: steps and dated facts"
-description: "Leaving resume.io for ClearHire: save the TXT or trial PDF, mind the four-week renewal, paste your roles in once and get them countersigned. Facts checked 20 December 2026."
+description: "Leaving resume.io for ClearHire: save the TXT or trial PDF, mind the four-week renewal, then paste your roles in once and ask each company to countersign them."
 slug: /compare/resume-io
 sidebar_label: "resume.io"
 last_update:

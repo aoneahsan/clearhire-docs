@@ -1,7 +1,7 @@
 ---
 id: linkedin-jobs
-title: "Moving from LinkedIn Jobs to ClearHire: steps and dated facts"
-description: "Using ClearHire beside LinkedIn Jobs: post the role here at a published price, keep LinkedIn for the network, and track applications from both in one list. Facts checked 20 December 2026."
+title: "Moving from LinkedIn Jobs to ClearHire: the steps"
+description: "Using ClearHire beside LinkedIn Jobs: post the role here at a published price, keep LinkedIn for the network, and track applications from both in one list."
 slug: /compare/linkedin-jobs
 sidebar_label: "LinkedIn Jobs"
 last_update:

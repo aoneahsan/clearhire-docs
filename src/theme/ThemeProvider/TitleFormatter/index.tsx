@@ -1,5 +1,5 @@
 /**
- * The page title, swizzled to keep it within what a search result shows: "<page> | ClearHire Docs" when that fits in 70
+ * The page title, swizzled to keep it within what a search result shows: "<page> | ClearHire Docs" when that fits in 60
  * characters, the page's own title when it does not (clearhire-docs#1, 2026-12-20). The suffix alone took 17 of them.
  */
 import { TitleFormatterProvider } from '@docusaurus/theme-common/internal';

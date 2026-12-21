@@ -73,7 +73,7 @@ const config: Config = {
 
   title: 'ClearHire Docs',
   tagline:
-    'The manual for ClearHire: resumes built from one profile, and roles a named person at the company has countersigned. What each part does, and what it will not claim.',
+    'Career tools, a resume builder, and verified employment history, in one place. This manual says what each part does, and what it will not claim.',
   favicon: 'img/favicon.svg',
 
   url: SITE_URL,

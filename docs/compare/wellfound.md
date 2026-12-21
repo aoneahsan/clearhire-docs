@@ -1,7 +1,7 @@
 ---
 id: wellfound
 title: "Moving from Wellfound to ClearHire: steps and dated facts"
-description: "Using ClearHire beside Wellfound: a startup can post here as well as there, and candidates can filter to companies that confirm employment. Facts checked 20 December 2026."
+description: "Using ClearHire beside Wellfound: a startup can post a role here as well as there, and candidates can filter to companies that confirm past employment."
 slug: /compare/wellfound
 sidebar_label: "Wellfound"
 last_update:

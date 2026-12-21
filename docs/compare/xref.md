@@ -1,7 +1,7 @@
 ---
 id: xref
 title: "Xref and ClearHire: how they differ, where to start"
-description: "Xref automates reference checks for employers; a ClearHire record is the person’s, confirmed once and readable by every later employer. Nothing moves across. Facts checked 20 December 2026."
+description: "Xref automates reference checks for employers; a ClearHire record is the person’s, confirmed once and readable by every later employer. Nothing moves across."
 slug: /compare/xref
 sidebar_label: "Xref"
 last_update:

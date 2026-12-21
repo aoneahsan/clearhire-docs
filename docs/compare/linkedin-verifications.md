@@ -1,7 +1,7 @@
 ---
 id: linkedin-verifications
-title: "From LinkedIn workplace verification to ClearHire: what carries over"
-description: "A LinkedIn workplace badge does not transfer. Ask the company again on ClearHire, starting with roles you have left, and print the answer on your resume. Facts checked 20 December 2026."
+title: "LinkedIn workplace verification and ClearHire"
+description: "A LinkedIn workplace badge does not transfer. Ask the company again on ClearHire, starting with roles you have left, and print the answer on your resume."
 slug: /compare/linkedin-verifications
 sidebar_label: "LinkedIn workplace verification"
 last_update:

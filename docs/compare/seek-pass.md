@@ -1,7 +1,7 @@
 ---
 id: seek-pass
-title: "From SEEK Pass, Career History to ClearHire: what carries over"
-description: "A SEEK Pass Career History tick does not transfer. Ask the company again on ClearHire, including for roles you have left, and the answer travels with your file. Facts checked 20 December 2026."
+title: "From SEEK Pass, Career History to ClearHire"
+description: "A SEEK Pass Career History tick does not transfer. Ask the company again on ClearHire, including for roles you have left; the answer travels with you."
 slug: /compare/seek-pass
 sidebar_label: "SEEK Pass, Career History"
 last_update:

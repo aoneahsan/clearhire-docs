@@ -1,7 +1,7 @@
 ---
 id: enhancv
 title: "Moving from Enhancv to ClearHire: steps and dated facts"
-description: "Leaving Enhancv for ClearHire: the free plan lasts seven days and downloads PDF only, so copy the text first, then paste it in and get each role countersigned. Facts checked 20 December 2026."
+description: "Leaving Enhancv for ClearHire: the free plan lasts seven days and downloads PDF only, so copy the text first, then paste it in and get roles countersigned."
 slug: /compare/enhancv
 sidebar_label: "Enhancv"
 last_update:
