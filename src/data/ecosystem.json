@@ -1,5 +1,6 @@
 {
-  "vendored": "2026-12-20",
+  "sourceCommit": "bde090b",
+  "vendored": "2026-12-22",
   "products": [
     {
       "id": "rentparty",
@@ -81,7 +82,7 @@
       "name": "windowsweep",
       "mainOrder": 8,
       "liveUrl": "https://windowsweep.aoneahsan.com",
-      "docsUrl": null,
+      "docsUrl": "https://windowsweep-docs.aoneahsan.com",
       "platforms": {}
     },
     {
@@ -161,7 +162,7 @@
       "name": "macleanup",
       "mainOrder": 18,
       "liveUrl": "https://macleanup.aoneahsan.com",
-      "docsUrl": null,
+      "docsUrl": "https://macleanup-docs.aoneahsan.com",
       "platforms": {
         "npm": "https://www.npmjs.com/package/macleanup",
         "github": "https://github.com/aoneahsan/macleanup"
