@@ -7,7 +7,8 @@
  */
 import Head from '@docusaurus/Head';
 import Link from '@docusaurus/Link';
-import { APP_ORIGIN, DEVELOPER, journeyDay, MORE_HREF, ownerProfile, t } from '@site/src/components/ecosystem/data';
+import { APP_ORIGIN } from '@site/src/components/ecosystem/data';
+import { DEVELOPER, journeyDay, MORE_HREF, ownerProfile, t } from '@site/src/components/ecosystem/pageData';
 import styles from '@site/src/components/ecosystem/ecosystem.module.css';
 import { OwnLink, PageHead } from '@site/src/components/ecosystem/parts';
 import Layout from '@theme/Layout';

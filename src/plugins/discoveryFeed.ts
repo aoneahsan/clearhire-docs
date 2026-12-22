@@ -6,7 +6,8 @@ import type { BlogContent } from '@docusaurus/plugin-content-blog';
 import type { LoadedContent } from '@docusaurus/plugin-content-docs';
 import type { AllContent, LoadContext, Plugin } from '@docusaurus/types';
 
-import ecosystemCopy from '../data/ecosystem-copy.en.json';
+import ecosystemCommon from '../data/ecosystem-common.en.json';
+import ecosystemPages from '../data/ecosystem-pages.en.json';
 import { DEVELOPER_LASTMOD, ECOSYSTEM_LASTMOD } from '../data/ecosystemMeta';
 import { APPS_UPDATED } from '../data/homeMeta';
 import { APPS_PAGE } from '../data/platforms';
@@ -56,16 +57,16 @@ export type DiscoveryPageData = {
 const AROUND: DiscoveryPageData['pages'] = [
   { title: APPS_PAGE.title, description: APPS_PAGE.description, permalink: '/apps/', updatedAt: APPS_UPDATED, group: 'around', tags: [] },
   {
-    title: ecosystemCopy.ecosystem.page.title,
-    description: ecosystemCopy.ecosystem.page.metaDescription,
+    title: ecosystemPages.page.title,
+    description: ecosystemPages.page.metaDescription,
     permalink: '/ecosystem/',
     updatedAt: ECOSYSTEM_LASTMOD,
     group: 'around',
     tags: [],
   },
   {
-    title: ecosystemCopy.common.footer.aboutDeveloper,
-    description: ecosystemCopy.ecosystem.developer.metaDescription,
+    title: ecosystemCommon.footer.aboutDeveloper,
+    description: ecosystemPages.developer.metaDescription,
     permalink: '/about-developer/',
     updatedAt: DEVELOPER_LASTMOD,
     group: 'around',

@@ -11,6 +11,7 @@ import { describe, expect, it } from 'vitest';
 
 import config from '../../docusaurus.config';
 import roster from '../data/ecosystem.json';
+import pages from '../data/ecosystem-pages.en.json';
 import { CURRENT_PRODUCT_ID } from '../data/ecosystemMeta';
 import { HOME_UPDATED, TITLE_LIMIT } from '../data/homeMeta';
 import { faqPairs } from '../plugins/faqSchema';
@@ -148,6 +149,19 @@ describe('the built docs site, as a crawler reads it', () => {
     const links = [...main.matchAll(/<a\b[^>]*>/g)].map(([tag]) => attrOf(tag, 'href'));
     expect(links).toEqual(expect.arrayContaining(['https://clearhire.aoneahsan.com', 'https://clearhire.aoneahsan.com/pricing', 'https://play.google.com/store/apps/details?id=com.aoneahsan.clearhire']));
     expect(new RegExp(`<loc>${ORIGIN}/</loc><lastmod>${HOME_UPDATED}`).test(sitemap)).toBe(true);
+  });
+
+  it('keeps Prism and the ecosystem pages\u2019 words out of the first script, and still highlights bash and PHP (SEO-34, F07)', () => {
+    const main = readdirSync(join(BUILD, 'assets', 'js')).find((name) => /^main\.[0-9a-f]+\.js$/.test(name));
+    expect(main, 'the first script every page loads').toBeDefined();
+    const first = read(join('assets', 'js', main ?? ''));
+    // Prism's core defines both; nothing else in the first script does (src/plugins/prismWithCodeBlocks.ts)
+    expect(first).not.toMatch(/\bobjId\b|\btokenize\b/);
+    // the developer page's own heading, from src/data/ecosystem-pages.en.json
+    expect(first).not.toContain(pages.developer.title);
+    const block = (page: string, language: string): string => new RegExp(`class="prism-code language-${language}[\\s\\S]*?</pre>`).exec(read(page))?.[0] ?? '';
+    expect(block('developers/api/index.html', 'bash')).toMatch(/class="token (?:function|parameter)"/);
+    expect(block('developers/webhooks/index.html', 'php')).toMatch(/class="token variable"/);
   });
 
   it('shows the main products in the band and all of them on /ecosystem/, and calls his own site a site', () => {

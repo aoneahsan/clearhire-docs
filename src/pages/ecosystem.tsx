@@ -8,7 +8,8 @@
 import Head from '@docusaurus/Head';
 import Link from '@docusaurus/Link';
 import { useHistory, useLocation } from '@docusaurus/router';
-import { productCount, productNode, SHOWCASE, type ShowcaseProduct, t } from '@site/src/components/ecosystem/data';
+import { productCount, SHOWCASE, type ShowcaseProduct } from '@site/src/components/ecosystem/data';
+import { productNode, t } from '@site/src/components/ecosystem/pageData';
 import styles from '@site/src/components/ecosystem/ecosystem.module.css';
 import { OwnLink, PageHead } from '@site/src/components/ecosystem/parts';
 import Layout from '@theme/Layout';

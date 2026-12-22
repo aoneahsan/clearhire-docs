@@ -1,0 +1,131 @@
+{
+  "_source": "The ClearHire app’s words (src/core/i18n/locales/en/common.json): change them there first, then re-vendor. The card lines and the band lead are this site’s own, written for someone reading the guides, so the two sites never print the same line for a product. Every page carries this file, in its footer band; the words only the ecosystem pages show are in ecosystem-pages.en.json.",
+  "ecosystem": {
+    "band": {
+      "eyebrow": "Zaions",
+      "title": "More from Zaions",
+      "lead": "What else the team behind these guides makes: {{count}} products, and the site of the developer who builds them.",
+      "previous": "Previous product",
+      "next": "Next product",
+      "pause": "Pause the slides",
+      "play": "Play the slides",
+      "position": "{{current}} of {{total}}",
+      "seeAll": "See all products from Zaions"
+    },
+    "visit": "Visit {{name}}",
+    "details": "Details",
+    "platforms": {
+      "web": "Web",
+      "android": "Android",
+      "chrome": "Chrome",
+      "npm": "npm",
+      "desktop": "Desktop"
+    },
+    "products": {
+      "achat": {
+        "category": "Messaging",
+        "card": "Asks for no phone number. A username, an invite link or a QR code is how someone finds you."
+      },
+      "aoneahsan-portfolio": {
+        "category": "Developer",
+        "card": "Who writes these docs’ product, and what hiring him covers: the repository with its full history, a README and thirty days of bug fixes."
+      },
+      "callvault": {
+        "category": "Call recording",
+        "card": "What it can record depends on the audio source your Android phone allows. Recordings stay on that phone until you turn cloud backup on."
+      },
+      "capacitor-auth-manager": {
+        "category": "npm package",
+        "card": "Google is the only provider switched on in version 4. One call signs people in on the web, Android and iOS."
+      },
+      "eatthis": {
+        "category": "Food and nutrients",
+        "card": "Gives the amount of a nutrient in one serving, names a cheap pick, and says when the question is one for a doctor."
+      },
+      "empora": {
+        "category": "WooCommerce plugin",
+        "card": "A WooCommerce plugin that runs only the modules a merchant switches on. Licences are handled in its web dashboard."
+      },
+      "habitforge": {
+        "category": "Habits",
+        "card": "The gaps show as plainly as the good weeks: the rope thickens on a check-in and frays where you stopped."
+      },
+      "labflow": {
+        "category": "Lab management",
+        "card": "Keeps a draft lab result apart from a released one, with a validation step between them. Orders, samples and billing sit in the same system."
+      },
+      "lifewell": {
+        "category": "People and moments",
+        "card": "Holds what people told you, a family tree and the photos that belong with both. The health and mood pages stay out of the way unless you want them."
+      },
+      "linux-cleanup": {
+        "category": "Linux cleanup",
+        "card": "Scan and dry run never delete anything. A real run comes after them, and the desktop app leaves a receipt."
+      },
+      "macleanup": {
+        "category": "macOS cleanup",
+        "card": "Read it as 28 numbered parts before you run any of them. Parts that delete ask first by default, and the dry run only reports."
+      },
+      "native-update": {
+        "category": "App updates",
+        "card": "Sends a bundle fix to a Capacitor app over the air, from the hosted service or a server of your own, and prompts for a store update when one is needed."
+      },
+      "netcage": {
+        "category": "Android network rules",
+        "card": "Blocks Wi-Fi, mobile data or both for the one Android app you pick. Every other app stays connected."
+      },
+      "pregnancypal": {
+        "category": "Pregnancy",
+        "card": "Blood pressure, symptoms, kicks and visits, week by week. The PDF record comes with the Plus and Family plans."
+      },
+      "rentparty": {
+        "category": "Board game",
+        "card": "It stops when you do: the property game pauses, the deeds stay where they were, and the game keeps the bank."
+      },
+      "slackvault": {
+        "category": "Slack archive",
+        "card": "Every Slack permission it asks for is read-only, so it can copy your history to a Firebase project you own and change none of it."
+      },
+      "smsapp": {
+        "category": "Bulk SMS",
+        "card": "One phone, one text, a long list of Pakistani mobile numbers. You release the job yourself and can pause it, resume it or cancel it."
+      },
+      "strata-storage": {
+        "category": "npm package",
+        "card": "One API over localStorage, IndexedDB, cookies and native storage, with no dependencies of its own. Secure values go to the Keychain or Android’s encrypted preferences."
+      },
+      "tilawah": {
+        "category": "Quran lessons",
+        "card": "Recorded Tajweed and Tafseer lessons you take at your own speed, and live one-on-one recitation only when you book it."
+      },
+      "trizlink": {
+        "category": "Short links",
+        "card": "You can move a short link’s destination later and the link stays the same. Read its click count as a best effort."
+      },
+      "video-controls-plus": {
+        "category": "Browser extension",
+        "card": "Any HTML5 video, in Chrome: speed from 0.1× to 16×, an A–B loop, frame-step, and notes that keep their place in the video."
+      },
+      "waylock": {
+        "category": "Route planning",
+        "card": "Not open to the public yet. It is an Android route planner in internal testing: it orders your stops and opens them in Google Maps."
+      },
+      "windowsweep": {
+        "category": "Windows cleanup",
+        "card": "Personal files are never taken as a group. You pick them row by row, and every path is named before anything is removed."
+      },
+      "ztools": {
+        "category": "Online tools",
+        "card": "Check the label before you paste: some tools work in your browser, others send the file to a server, and each one says which."
+      }
+    }
+  },
+  "footer": {
+    "credit": "ClearHire — developed with love by the Zaions team · © {{year}} ClearHire",
+    "aboutDeveloper": "About the developer",
+    "moreFromZaions": "More from Zaions"
+  },
+  "link": {
+    "newTab": "(opens in a new tab)"
+  }
+}

@@ -4,12 +4,13 @@ import { themes as prismThemes } from 'prism-react-renderer';
 import type { Config } from '@docusaurus/types';
 import type * as Preset from '@docusaurus/preset-classic';
 import discoveryFeed from './src/plugins/discoveryFeed';
+import prismWithCodeBlocks from './src/plugins/prismWithCodeBlocks';
 import ecosystemPages from './src/plugins/ecosystemPages';
 import faqSchema from './src/plugins/faqSchema';
 import { BLOG_DESCRIPTION, BLOG_PATH, BLOG_TITLE } from './src/data/blog';
 import {OTHER_PLATFORMS, platformHref} from './src/data/platforms';
 import ownerProfile from './src/data/owner-profile.json';
-import ecosystemCopy from './src/data/ecosystem-copy.en.json';
+import ecosystemCommon from './src/data/ecosystem-common.en.json';
 import { DEVELOPER_LASTMOD, ECOSYSTEM_LASTMOD } from './src/data/ecosystemMeta';
 import { APPS_UPDATED, HOME_UPDATED } from './src/data/homeMeta';
 import { relFor } from './src/seo/linkPolicy';
@@ -50,9 +51,9 @@ const offer = (name: string, price: string, billingDuration: 'P1M' | 'P1Y', seat
 });
 /* The credit every product's footer carries (fleet law 2026-11-25, AMENDMENT 54), in the app's words. */
 const FOOTER_CREDIT = [
-  `<span>${ecosystemCopy.common.footer.credit.replace('{{year}}', String(new Date().getFullYear()))}</span>`,
-  `<a href="/about-developer/">${ecosystemCopy.common.footer.aboutDeveloper}</a>`,
-  `<a href="/ecosystem/">${ecosystemCopy.common.footer.moreFromZaions}</a>`,
+  `<span>${ecosystemCommon.footer.credit.replace('{{year}}', String(new Date().getFullYear()))}</span>`,
+  `<a href="/about-developer/">${ecosystemCommon.footer.aboutDeveloper}</a>`,
+  `<a href="/ecosystem/">${ecosystemCommon.footer.moreFromZaions}</a>`,
 ].join(' · ');
 /** A navbar or footer item that leaves the site, with the link law's `rel` (`src/seo/linkPolicy.ts`), never the theme's. */
 const outbound = (label: string, href: string): { label: string; href: string; rel: string } => ({ label, href, rel: relFor(href) });
@@ -361,7 +362,7 @@ const config: Config = {
     ],
   ],
 
-  plugins: [discoveryFeed, faqSchema, ecosystemPages],
+  plugins: [discoveryFeed, faqSchema, ecosystemPages, prismWithCodeBlocks],
 
   themeConfig: {
     image: 'img/social-card.png',
@@ -489,7 +490,9 @@ const config: Config = {
     prism: {
       theme: prismThemes.github,
       darkTheme: prismThemes.dracula,
-      additionalLanguages: ['bash', 'json', 'typescript', 'diff'],
+      // The guides show bash and PHP; prism-react-renderer already carries JSON, JavaScript, TypeScript and Python. These
+      // register with the code blocks (src/theme/CodeBlock), not on every page load (src/plugins/prismWithCodeBlocks.ts).
+      additionalLanguages: ['bash', 'php'],
     },
   } satisfies Preset.ThemeConfig,
 };

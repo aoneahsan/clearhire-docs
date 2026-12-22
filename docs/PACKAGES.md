@@ -20,6 +20,13 @@ Fixed-path fleet record (moved here from the repo root on 2026-11-16). It is exc
 - `build` runs with `NODE_OPTIONS=--no-experimental-webstorage`: Docusaurus' SSG touches Node 26's disabled
   `localStorage` and prints an ExperimentalWarning. Upstream has no option; re-check on each Docusaurus minor and
   remove the flag when a build without it prints nothing.
+- Prism: `@docusaurus/theme-classic` loads Prism's languages from a client module, so prism-react-renderer ran on every
+  page's first script (43% of the home's startup script on a throttled phone, 2026-12-22). `src/plugins/prismWithCodeBlocks.ts`
+  swaps that module (`lib/prism-include-languages.js`) for an empty one through `configureWebpack`, and the
+  `src/theme/CodeBlock` wrapper calls the theme's own `prism-include-languages` instead, so `additionalLanguages`
+  (bash, PHP) still decides what registers. Neither 3.10.2 nor the 4.0 canary has an option for it. Re-check on each
+  Docusaurus upgrade: the plugin stops the build if the file moves, and `yarn seo:contract` fails if Prism is back in
+  `main.js` or a bash or PHP block ships plain. Remove both when the theme registers languages with the code block.
 
 Use `yarn deps:outdated` to check the supported baseline. The required local gate is `yarn gates`.
 
@@ -29,6 +36,8 @@ are recorded in `../VERSION-BLOCKERS.md`; the published Pages output is static H
 
 ## History
 
+- 2026-12-22 — no package added or removed: Prism moved out of every page's first script (above). `prismjs` stays
+  the theme's own dependency; no site file imports it.
 - 2026-12-22 — TypeScript `~7.0.2` → `~7.1.2`, Oxlint 1.96.0 → 1.99.0, `oxlint-tsgolint` 7.0.2009 → 7.1.2000,
   Vite 8.4.1 → 8.4.5, `@types/react` 19.3.3 → 19.3.4. No code change; typecheck, lint, build (85 pages) and the
   SEO contract pass.

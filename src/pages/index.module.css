@@ -138,3 +138,20 @@
 .tableWrap { overflow-x: auto; margin: 0 0 1rem; }
 .tableWrap table { display: table; width: 100%; }
 .tableWrap td:first-child { font-weight: 600; min-width: 12rem; }
+
+/*
+ * The manual below "Start here" is laid out only as it comes near the screen (2026-12-22, F07). The home is about
+ * 4,000 words, and laying all of it out at once was the longest task of the first load (670 ms in Lighthouse's
+ * mobile run). The estimates are the measured section heights; `auto` keeps each section's real height once it has
+ * been drawn, so scrolling back up never jumps. Find in page, anchors and screen readers still reach every section.
+ */
+.manual > section:nth-child(n + 3) {
+  content-visibility: auto;
+  contain-intrinsic-size: auto 800px;
+}
+
+@media (max-width: 996px) {
+  .manual > section:nth-child(n + 3) {
+    contain-intrinsic-size: auto 1400px;
+  }
+}

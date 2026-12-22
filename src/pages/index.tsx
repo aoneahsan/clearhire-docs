@@ -250,7 +250,7 @@ export default function Home(): ReactNode {
       description="How ClearHire works: resumes cut from one profile, roles a named person at the company countersigns, a job board, a 12-stage tracker and reviews."
     >
       <HomepageHeader />
-      <main>
+      <main className={styles.manual}>
         <HomepageAnswer />
         <StartHere />
         <PopularGuides />

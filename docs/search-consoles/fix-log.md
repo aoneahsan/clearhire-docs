@@ -3,19 +3,41 @@
 Newest entry first. One section per issue. `live-verified` is ours; `indexed` belongs to Google. This folder is
 excluded from the published site (`docusaurus.config.ts:202`).
 
+## Docs home speed: the first script carries only what every page needs, and the home lays out as it scrolls (SEO-33, SEO-34) · 2026-12-22
+
+Status: pending deploy. The live gate on 22 December failed the home: performance 75, TBT 1,278 ms (median of three
+mobile Lighthouse runs). New contract "keeps Prism and the ecosystem pages' words out of the first script, and still
+highlights bash and PHP" (runs in `yarn seo:contract`), seen failing on four planted defects: Prism's core put back in
+`main.js`, the developer page's heading in `main.js`, the bash block and the PHP block left plain.
+
+| What was slow (evidence) | Root fix | Proof (local build, median of three mobile Lighthouse runs) | Live proof |
+|---|---|---|---|
+| The home's first layout took in all ~4,000 words: Layout 136 ms of a 180 ms task, unthrottled | `content-visibility: auto` with measured height estimates on the manual below "Start here" (`src/pages/index.module.css`), the band and the footer | after this alone: performance 96, TBT 202 ms | pending deploy |
+| The theme's Prism client module ran prism-react-renderer on every page: 43% of the 509 ms startup script on a 4× throttled phone | `src/plugins/prismWithCodeBlocks.ts` takes it out through `configureWebpack`; the `src/theme/CodeBlock` wrapper calls the theme's `prism-include-languages` with the code; `additionalLanguages` is bash and PHP (PHP blocks were plain text) | `main.js` 599 → 458 KB; Prism is a 133 KB chunk that only Markdown pages load | pending deploy |
+| The ecosystem pages' 42 KB of words loaded with the footer band on every page: 24% of the startup script | the vendored copy split along the app's namespaces: `src/data/ecosystem-common.en.json` (every page) and `src/data/ecosystem-pages.en.json`, read through `src/components/ecosystem/pageData.ts` by `/ecosystem/`, `/ecosystem/<id>/` and `/about-developer/`; the date formatter and the developer links moved with them; the band sorts ids without starting the locale collator | home: performance 100, TBT 29 ms, LCP 1.5 s, CLS 0; accessibility 97, best practices 100, SEO 100 | pending deploy |
+
+Rendered at 1440 and 390 with no errors: `/`, `/developers/webhooks/`, `/developers/api/`, `/ecosystem/`, `/about-developer/`,
+`/compare/`. A click from `/developers/` to `/developers/api/` renders the bash block highlighted.
+
+### Pending
+| Item | Why not done | Who | Next action |
+|---|---|---|---|
+| Markdown pages: TBT 219 ms on `/features/career-tools/` (no code), 338 ms on `/developers/api/` (performance 96 and 92) | The gate measures the home. Prism still loads with every Markdown page, because MDX's component map imports the code block; the rest is Docusaurus hydrating the page | agent | profile a doc page's hydration, then load the code block only on pages with code |
+
 ## Comparison guides: the last six read again, and the index's dates · 2026-12-22
 
-Status: pending deploy. New contract `src/seo/compareIndex.test.ts` (runs in `yarn seo:contract`): every "Checked" cell on
+Status: live 2026-12-22 (main `728e866`, gh-pages `77f2169`): `/compare/` and `/compare/enhancv/` served byte for byte as
+built, and with `/compare/glassdoor-reviews/` rendered at 1440 and 390 with no errors. New contract `src/seo/compareIndex.test.ts` (runs in `yarn seo:contract`): every "Checked" cell on
 `/compare/` equals its guide's `last_update`, in the index's language, and every guide has one row. Seen failing on
 the live defect (all five indexes) and on a planted missing row (French index without Blind).
 
 | Guide | What was wrong | Root fix | Live proof |
 |---|---|---|---|
-| `/compare/` in en, es, fr, hi and zh-Hans | Every "Checked" cell said 1 December 2026; 36 guides had been read on 20 December | Each cell now carries its guide's own date; the index is dated 22 December | pending deploy |
-| `/compare/enhancv` | Pro Monthly and Pro Semiannual: "No public price" | $39 a month and $99 per 6 months, from the US price list in Enhancv's page, in five languages | pending deploy |
-| `/compare/myperfectresume` | The trial price unread; US prices carried from 1 December | $2.95 for 14 days; every price read on 22 December, in five languages | pending deploy |
-| `/compare/visualcv` | The builder page had refused our reader on 20 December | Read on 22 December: PDF, Word or plain text, in five languages | pending deploy |
-| `/compare/ziprecruiter`, `/compare/glassdoor-jobs`, `/compare/glassdoor-reviews` | Still dated 1 December 2026 | Read again on 22 December; ZipRecruiter's links now cite `/plans` (`/pricing` redirects there); the reviews guide says the guidelines page opened without its text | pending deploy |
+| `/compare/` in en, es, fr, hi and zh-Hans | Every "Checked" cell said 1 December 2026; 36 guides had been read on 20 December | Each cell now carries its guide's own date; the index is dated 22 December | live 2026-12-22 |
+| `/compare/enhancv` | Pro Monthly and Pro Semiannual: "No public price" | $39 a month and $99 per 6 months, from the US price list in Enhancv's page, in five languages | live 2026-12-22 |
+| `/compare/myperfectresume` | The trial price unread; US prices carried from 1 December | $2.95 for 14 days; every price read on 22 December, in five languages | live 2026-12-22 |
+| `/compare/visualcv` | The builder page had refused our reader on 20 December | Read on 22 December: PDF, Word or plain text, in five languages | live 2026-12-22 |
+| `/compare/ziprecruiter`, `/compare/glassdoor-jobs`, `/compare/glassdoor-reviews` | Still dated 1 December 2026 | Read again on 22 December; ZipRecruiter's links now cite `/plans` (`/pricing` redirects there); the reviews guide says the guidelines page opened without its text | live 2026-12-22 |
 
 ## Comparison guides: rival sources read again · 2026-12-20
 

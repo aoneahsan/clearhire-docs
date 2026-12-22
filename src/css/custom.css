@@ -101,3 +101,16 @@
   color: var(--ifm-footer-link-color);
   text-decoration: underline;
 }
+
+/* The footer sits below every page's own content, so it is drawn only as it comes near the screen (2026-12-22, F07).
+   The estimate is the measured height: 302 px on a wide screen, 1,219 px on a phone, where its columns stack. */
+.footer {
+  content-visibility: auto;
+  contain-intrinsic-size: auto 300px;
+}
+
+@media (max-width: 996px) {
+  .footer {
+    contain-intrinsic-size: auto 1220px;
+  }
+}

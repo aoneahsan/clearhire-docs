@@ -6,6 +6,15 @@
   background: var(--ch-band-bg);
   color: var(--ch-band-fg);
   padding: 4rem 0;
+  /* Below every page's own content, so it is drawn only as it comes near the screen (2026-12-22, F07).
+     The estimate is the measured height: 611 px on a wide screen, 721 px on a phone. */
+  content-visibility: auto;
+  contain-intrinsic-size: auto 620px;
+}
+@media (max-width: 996px) {
+  .band {
+    contain-intrinsic-size: auto 720px;
+  }
 }
 .head {
   display: flex;

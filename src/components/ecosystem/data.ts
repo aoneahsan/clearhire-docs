@@ -3,15 +3,17 @@
  *
  * 🔴 TWO LAYERS KEEP CLEARHIRE OUT OF ITS OWN SHOWCASE: the vendored roster (`src/data/ecosystem.json`) has no ClearHire
  *    row, and `showcase()` drops the current product again here, whatever rows arrive.
- * 🔴 THE CARD LINES ARE THIS SITE'S OWN (`src/data/ecosystem-copy.en.json`, 2026-12-20): what each product's reader would
+ * 🔴 THE CARD LINES ARE THIS SITE'S OWN (`src/data/ecosystem-common.en.json`, 2026-12-20): what each product's reader would
  *    look up first. The app says something else about the same product, so neither repeats the other. The product pages
  *    under `/ecosystem/<id>/` carry the app's words and name the app's page as canonical. A missing key throws, so a card
  *    without words fails the build.
+ * 🔴 EVERY PAGE LOADS THIS MODULE, through the footer band, so it carries only what the band shows (2026-12-22, F07).
+ *    The words and facts only `/ecosystem/`, `/ecosystem/<id>/` and `/about-developer/` show are in `pageData.ts`, which
+ *    loads with those pages.
  */
 import roster from '@site/src/data/ecosystem.json';
-import copy from '@site/src/data/ecosystem-copy.en.json';
+import common from '@site/src/data/ecosystem-common.en.json';
 import { CURRENT_PRODUCT_ID } from '@site/src/data/ecosystemMeta';
-import ownerProfile from '@site/src/data/owner-profile.json';
 
 export { CURRENT_PRODUCT_ID, ECOSYSTEM_LASTMOD } from '@site/src/data/ecosystemMeta';
 
@@ -76,7 +78,17 @@ export function showcase(rows: readonly RosterRow[], current: string = CURRENT_P
       logo: `/ecosystem/${row.id}.svg`,
       platforms: platformsOf(row),
     }))
-    .sort((a, b) => (a.mainOrder ?? Infinity) - (b.mainOrder ?? Infinity) || a.id.localeCompare(b.id));
+    .sort((a, b) => (a.mainOrder ?? Infinity) - (b.mainOrder ?? Infinity) || byId(a.id, b.id));
+}
+
+/**
+ * Ids are lowercase ASCII slugs, so code-point order is their order. `localeCompare` sorted them the same way but
+ * started the locale collator on every page load, from the footer band (2026-12-22, F07: about 50 ms of the first
+ * load on a throttled phone).
+ */
+function byId(a: string, b: string): number {
+  if (a === b) return 0;
+  return a < b ? -1 : 1;
 }
 
 export const SHOWCASE: readonly ShowcaseProduct[] = showcase(roster.products);
@@ -87,53 +99,27 @@ export const BAND: readonly ShowcaseProduct[] = SHOWCASE.filter((product) => pro
 /** "24 products" counts software; the developer's own site is listed beside them and is not one. */
 export const productCount = (products: readonly ShowcaseProduct[]): number => products.filter((product) => !product.isPerson).length;
 
-/** A product's JSON-LD node: software he made, or his own site, which is about him. */
-export function productNode(product: ShowcaseProduct): Record<string, unknown> {
-  const person = { '@id': `${ownerProfile.person.url}/#person` };
-  return product.isPerson
-    ? { '@type': 'WebSite', name: product.name, url: product.liveUrl, about: person }
-    : { '@type': 'SoftwareApplication', name: product.name, url: product.liveUrl, creator: person };
-}
+/** Values for a word's `{{name}}` placeholders. */
+export type WordValues = Readonly<Record<string, string | number>>;
 
-export const showcaseById = (id: string): ShowcaseProduct | undefined => SHOWCASE.find((product) => product.id === id);
+/** A key in the `common` words, written as the app writes it: `common:ecosystem.visit`. */
+export type CommonKey = `common:${string}`;
+
+export const isCommonKey = (key: string): key is CommonKey => key.startsWith('common:');
+
+const isRecord = (value: unknown): value is Readonly<Record<string, unknown>> => typeof value === 'object' && value !== null;
 
 /**
- * A word from the vendored catalogue, as the app's `t()` reads it: `common:ecosystem.visit`, or a key in the `ecosystem`
- * namespace (`page.title`), with `{{name}}` placeholders filled.
+ * One word from a vendored catalogue, read as the app's `t()` reads it: a dotted path, then `{{name}}` placeholders
+ * filled. A missing key throws, so a page without its words fails the build. `key` is only for that message.
  */
-export function t(key: string, values: Readonly<Record<string, string | number>> = {}): string {
-  const separator = key.indexOf(':');
-  const ns = separator < 0 ? 'ecosystem' : key.slice(0, separator);
-  const path = separator < 0 ? key : key.slice(separator + 1);
-  const root: unknown = ns === 'common' ? copy.common : copy.ecosystem;
+export function wordIn(catalogue: unknown, path: string, key: string, values: WordValues): string {
   const found = path
     .split('.')
-    .reduce<unknown>((node, part) => (node !== null && typeof node === 'object' ? Object.entries(node).find(([name]) => name === part)?.[1] : undefined), root);
+    .reduce<unknown>((node, part) => (isRecord(node) && Object.hasOwn(node, part) ? node[part] : undefined), catalogue);
   if (typeof found !== 'string') throw new Error(`ecosystem copy: no string at ${key}`);
   return found.replace(/\{\{(\w+)\}\}/g, (_match, name: string) => String(values[name] ?? ''));
 }
 
-/** The structured parts of the developer page, read as data (how many cards, which dates, which links). */
-export const DEVELOPER = copy.ecosystem.developer;
-
-/** One product page's own words: title, intro, question-headed sections, the record's facts. */
-export const productPage = (id: string): (typeof copy.ecosystem.products)[keyof typeof copy.ecosystem.products] | undefined =>
-  (copy.ecosystem.products as Record<string, (typeof copy.ecosystem.products)[keyof typeof copy.ecosystem.products]>)[id];
-
-const profileOn = (host: string): string =>
-  ownerProfile.person.sameAs.find((url) => new URL(url).hostname.replace(/^www\./, '') === host) ?? ownerProfile.person.url;
-
-/** Where each "More from Ahsan and Zaions" card goes; `ecosystem` stays on this site. */
-export const MORE_HREF: Readonly<Record<'projects' | 'zaions' | 'github' | 'linkedin', string>> = {
-  projects: ownerProfile.person.projectsUrl,
-  zaions: ownerProfile.organization.url,
-  github: profileOn('github.com'),
-  linkedin: profileOn('linkedin.com'),
-};
-
-export { ownerProfile };
-
-const DAY = new Intl.DateTimeFormat('en-GB', { year: 'numeric', month: 'short', day: 'numeric', timeZone: 'UTC' });
-
-/** A journey date as the app prints it ("21 Nov 2025"). */
-export const journeyDay = (iso: string): string => DAY.format(new Date(`${iso}T00:00:00Z`));
+/** A word the band, the footer and link labels show on every page: `t('common:ecosystem.visit', { name })`. */
+export const t = (key: CommonKey, values: WordValues = {}): string => wordIn(common, key.slice('common:'.length), key, values);
