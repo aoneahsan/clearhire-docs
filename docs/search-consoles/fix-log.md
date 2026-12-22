@@ -3,6 +3,41 @@
 Newest entry first. One section per issue. `live-verified` is ours; `indexed` belongs to Google. This folder is
 excluded from the published site (`docusaurus.config.ts:202`).
 
+## The speed check measured Chrome's own experiments: the gate's Chrome runs without the testing config (SEO-33, SEO-34) · 2026-12-22 · gate ahsan-notebook `6aecaa7e` (gh-pages `253c2fd`)
+
+Status: live-verified 2026-12-22. The live gate passed on the corrected Chrome: SEO and AEO, 0 open, 0 not run (SEO-13,
+SEO-33 and SEO-34 pass). seo-submit: IndexNow accepted 85 addresses (200).
+
+Before: after the `253c2fd` release the live gate failed the home again: performance 83, TBT 696 ms. Five runs on the
+gate's flags gave TBT 389, 160, 542, 364 and 201 ms; five on Lighthouse's default flags 730, 589, 774, 102 and 1,481 ms.
+The traces showed that the blocking was not the page's work:
+
+| What held the main thread (trace evidence) | Cause | Root fix | Proof |
+|---|---|---|---|
+| A late layout of 47 to 70 ms, 3 to 5 ms after `AIPageContentAgent::ContentBuilder::Build`, taking in the manual sections that `content-visibility: auto` had skipped | Chrome's AI page-content extraction, an experiment Chrome for Testing switches on from Chromium's field-trial testing config. The gate's flags had dropped OptimizationHints that morning, because it makes Chrome 151 crash at start on a Mac, which let the extraction run | The gate's Chrome starts with `--disable-field-trial-config`, as Puppeteer's does (`aoneahsan-cccs-seo-aeo-standard/scripts/lib/lighthouse.mjs`) | no extraction in 5 live runs |
+| The old blank page's `LayerTreeHost::~LayerTreeHost`, one second after the commit, waiting 65 to 384 ms on the GPU | Skia Graphite on Dawn, from the same testing config: each shader compiles cold (Lighthouse clears the shader cache), 45 to 350 ms each, and the teardown waits for them. Lighthouse's simulation counts the wait four times | The same flag: Chrome draws with its default Ganesh on ANGLE | no Graphite pipeline; the teardown takes 2 ms |
+
+After, five live runs on the corrected flags: performance 99, 99, 97, 100 and 100; TBT 82, 121, 206, 61 and 72 ms; LCP
+1.06 to 1.26 s; CLS 0. What is left is the page's own work: a first layout of about 28 ms (17 ms of it shaping 34 blocks
+of text) and main.js's compile and run, about 35 ms (unthrottled). Control: the same build with a planted 60 ms task
+after load takes the median TBT from 31 to 225 ms, so the corrected gate still catches the page's work. Live with this
+release too: the home's date words formatted at build time (`9a967c8`) and the roster from the record (below).
+
+### Pending
+| Item | Why not done | Who | Next action |
+|---|---|---|---|
+| Markdown pages, measured again on the corrected gate: `/features/career-tools/` TBT 184, 335 and 181 ms; `/developers/api/` 220, 387 and 134 ms (performance 91 to 99) | The gate measures the home. On `/developers/api/` the first layout takes in the whole page at once (54 to 59 ms), the code-block chunk (`8127`, 43 KB, Prism) runs 30 ms of microtasks, and hydration 40 to 60 ms | agent | lay the doc body out as it scrolls, as on the home, and load Prism only on a page with code |
+
+## More from Zaions: the roster from the record's `bde090b` · 2026-12-22 · commit `ea963c2` (gh-pages `253c2fd`)
+
+Status: live-verified 2026-12-22. `src/data/ecosystem.json` is vendored again from
+`projects-finalization-record/ecosystem/products.json` at `bde090b` (the roster of 20 December): the MacCleanup and
+WindowSweep docs moved to `macleanup-docs.aoneahsan.com` and `windowsweep-docs.aoneahsan.com`, and the copy now
+records its `sourceCommit`. Growthify (waitlist) and LearnQuest (being rebuilt) stay out, as the roster marks them
+`showcase: false`. Live: `main.0877867e.js` and the HTML of `/`, `/ecosystem/`, `/ecosystem/macleanup/` and
+`/about-developer/` are byte-identical to the build; six pages rendered at 1440 and 390 with no errors; `/ecosystem/`
+lists 24 products and never ClearHire.
+
 ## Docs home speed: the first script carries only what every page needs, and the home lays out as it scrolls (SEO-33, SEO-34) · 2026-12-22 · commit `b641134` (gh-pages `1e4a0a0`)
 
 Status: live-verified 2026-12-22. The live home and `/developers/webhooks/` are byte-identical to the build, and so is
@@ -27,10 +62,9 @@ Live Lighthouse varies from run to run on the same build: seven mobile runs on 2
 run (unthrottled); where it lands beside the first paint decides the count. The gate's median passed.
 
 ### Pending
-| Item | Why not done | Who | Next action |
-|---|---|---|---|
-| Live TBT varies run to run (36 to 585 ms) | The date-formatter fix above is not deployed yet | agent | ship it with the next docs release, then run five live Lighthouse runs |
-| Markdown pages: TBT 219 ms on `/features/career-tools/` (no code), 338 ms on `/developers/api/` (performance 96 and 92) | The gate measures the home. Prism still loads with every Markdown page, because MDX's component map imports the code block; the rest is Docusaurus hydrating the page | agent | profile a doc page's hydration, then load the code block only on pages with code |
+
+Both rows moved to the entry of 22 December above: the swing from run to run was Chrome for Testing's own
+experiments (closed, gate `6aecaa7e`), and the Markdown pages were measured again there., then load the code block only on pages with code |
 
 ## Comparison guides: the last six read again, and the index's dates · 2026-12-22
 
@@ -215,6 +249,13 @@ yarn build && yarn seo:contract                                     # all passed
 
 - IndexNow: 85 addresses, 200
 - Google sitemap: sc-domain:clearhire-docs.aoneahsan.com, 204
+- Bing API: not sent, no key (IndexNow covers Bing)
+- Yandex API: not sent, no token (IndexNow covers Yandex)
+
+### 2026-12-22 · seo-submit · docs
+
+- IndexNow: 85 addresses, 200
+- Google sitemap: not sent, no service account
 - Bing API: not sent, no key (IndexNow covers Bing)
 - Yandex API: not sent, no token (IndexNow covers Yandex)
 
