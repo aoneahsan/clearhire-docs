@@ -1,11 +1,11 @@
 ---
 id: enhancv
 title: "Passer d’Enhancv à ClearHire : étapes et faits datés"
-description: "Quitter Enhancv pour ClearHire : l’offre gratuite dure sept jours et ne télécharge qu’un PDF. Copiez d’abord votre texte, puis faites confirmer vos postes. Informations vérifiées le 20 décembre 2026."
+description: "Quitter Enhancv pour ClearHire : l’offre gratuite dure sept jours et ne télécharge qu’un PDF. Copiez d’abord votre texte, puis faites confirmer vos postes. Informations vérifiées le 22 décembre 2026."
 slug: /compare/enhancv
 sidebar_label: "Enhancv"
 last_update:
-  date: 2026-12-20
+  date: 2026-12-22
   author: Équipe ClearHire
 ---
 
@@ -26,7 +26,7 @@ Si vous adaptez chaque candidature et souhaitez recevoir des suggestions pendant
 
 ## Ce qu’indiquent les pages d’Enhancv
 
-Consultées le 20 décembre 2026. Elles ne mentionnaient ni exportation des données ni confirmation d’un poste par un tiers. La source de chaque ligne se trouve sur <a href="https://enhancv.com" target="_blank" rel="noopener noreferrer nofollow">le site d’Enhancv</a>. Le 20 décembre 2026, le montant trimestriel ne figurait pas dans le texte de la page ; 69 $ est le chiffre lu le 1er décembre.
+Consultées le 22 décembre 2026. Elles ne mentionnaient ni exportation des données ni confirmation d’un poste par un tiers. La source de chaque ligne se trouve sur <a href="https://enhancv.com" target="_blank" rel="noopener noreferrer nofollow">le site d’Enhancv</a>. Le 22 décembre 2026, la page nous a affiché un prix régional : 27,46 $ tous les 3 mois. Les prix américains ci-dessous viennent de la liste de prix intégrée à la même page : 39 $ par mois, 69 $ tous les 3 mois, 99 $ tous les 6 mois.
 
 | Fonction | Enhancv | ClearHire | Page d’Enhancv |
 | --- | --- | --- | --- |
@@ -40,8 +40,8 @@ Consultées le 20 décembre 2026. Elles ne mentionnaient ni exportation des donn
 | --- | --- | --- | --- |
 | Free Plan | 0 $ pendant 7 jours | Valable 7 jours ; marque Enhancv ; 12 éléments de rubrique au maximum | <a href="https://enhancv.com/pricing/" target="_blank" rel="noopener noreferrer nofollow">enhancv.com/pricing</a> |
 | Pro Quarterly | 69 $ tous les 3 mois | Équivalent à 23 $ par mois, facturés tous les 3 mois ; sans marque | <a href="https://enhancv.com/pricing/" target="_blank" rel="noopener noreferrer nofollow">enhancv.com/pricing</a> |
-| Pro Monthly | Prix non publié | Seul l’onglet était visible ; aucun montant ne figurait dans le texte de la page que nous avons pu consulter | <a href="https://enhancv.com/pricing/" target="_blank" rel="noopener noreferrer nofollow">enhancv.com/pricing</a> |
-| Pro Semiannual | Prix non publié | Seul l’onglet était visible ; aucun montant ne figurait dans le texte de la page que nous avons pu consulter | <a href="https://enhancv.com/pricing/" target="_blank" rel="noopener noreferrer nofollow">enhancv.com/pricing</a> |
+| Pro Monthly | 39 $ par mois | Facturé chaque mois ; sans marque | <a href="https://enhancv.com/pricing/" target="_blank" rel="noopener noreferrer nofollow">enhancv.com/pricing</a> |
+| Pro Semiannual | 99 $ tous les 6 mois | Équivalent à 16,50 $ par mois, facturés tous les 6 mois ; sans marque | <a href="https://enhancv.com/pricing/" target="_blank" rel="noopener noreferrer nofollow">enhancv.com/pricing</a> |
 
 Nos tarifs : [Offres payantes](/features/paid-plans). Le comparatif : [ClearHire face à Enhancv](https://clearhire.aoneahsan.com/compare/enhancv).
 

@@ -1,11 +1,11 @@
 ---
 id: glassdoor-reviews
 title: "Avis Glassdoor et ClearHire : différences et premiers pas"
-description: "Glassdoor publie des avis sur les entreprises et entretiens auxquels les employeurs répondent ; les avis ClearHire sont liés à un poste confirmé. Aucun transfert n’est possible. Faits vérifiés le 1er décembre 2026."
+description: "Glassdoor publie des avis sur les entreprises et entretiens auxquels les employeurs répondent ; les avis ClearHire sont liés à un poste confirmé. Aucun transfert n’est possible. Faits vérifiés le 22 décembre 2026."
 slug: /compare/glassdoor-reviews
 sidebar_label: "Avis Glassdoor"
 last_update:
-  date: 2026-12-01
+  date: 2026-12-22
   author: L’équipe ClearHire
 ---
 
@@ -23,7 +23,7 @@ Vos avis Glassdoor restent sur Glassdoor.
 
 ## Ce qu’indiquent les pages de Glassdoor
 
-Consultées le 1er décembre 2026. Seule la page destinée aux employeurs était lisible ; les règles communautaires affichaient un contrôle de sécurité. Rien dans les pages lues ne mentionnait des avis d’entreprises sur des personnes ni la confirmation d’un poste. La source de cette ligne figure sur <a href="https://www.glassdoor.com" target="_blank" rel="noopener noreferrer nofollow">le site des avis Glassdoor</a>.
+Consultées le 22 décembre 2026. Seule la page destinée aux employeurs était lisible : les règles communautaires affichaient un contrôle de sécurité le 1er décembre, et le 22 décembre la page s’est ouverte sans son texte. Rien dans les pages lues ne mentionnait des avis d’entreprises sur des personnes ni la confirmation d’un poste. La source de cette ligne figure sur <a href="https://www.glassdoor.com" target="_blank" rel="noopener noreferrer nofollow">le site des avis Glassdoor</a>.
 
 | Critère | Avis Glassdoor | ClearHire | Page des avis Glassdoor |
 | --- | --- | --- | --- |

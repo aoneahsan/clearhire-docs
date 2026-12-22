@@ -1,11 +1,11 @@
 ---
 id: glassdoor-jobs
 title: "从 Glassdoor for Employers 转到 ClearHire：迁移步骤与已核查事实"
-description: "将 ClearHire 与 Glassdoor for Employers 配合使用：继续在候选人阅读评价的地方回复，同时在这里按公开价格发布职位，取得代表您会答复任职申报的标记。事实核查于 2026 年 12 月 1 日。"
+description: "将 ClearHire 与 Glassdoor for Employers 配合使用：继续在候选人阅读评价的地方回复，同时在这里按公开价格发布职位，取得代表您会答复任职申报的标记。事实核查于 2026 年 12 月 22 日。"
 slug: /compare/glassdoor-jobs
 sidebar_label: "Glassdoor for Employers"
 last_update:
-  date: 2026-12-01
+  date: 2026-12-22
   author: ClearHire team
 ---
 
@@ -31,7 +31,7 @@ ClearHire 公开价格。公司页面上的标记表示您会答复任职申报�
 
 ## Glassdoor 雇主页面说明了什么
 
-核查日期：2026 年 12 月 1 日。页面没有提及已核实雇主筛选或任职确认。您可以直接查看 <a href="https://www.glassdoor.com/employers/" target="_blank" rel="noopener noreferrer nofollow">Glassdoor for Employers 页面</a>核对。
+核查日期：2026 年 12 月 22 日。页面没有提及已核实雇主筛选或任职确认。您可以直接查看 <a href="https://www.glassdoor.com/employers/" target="_blank" rel="noopener noreferrer nofollow">Glassdoor for Employers 页面</a>核对。2026 年 12 月 22 日，雇主页面仍未标明金额，招聘仍指向 Indeed。
 
 | 项目 | Glassdoor for Employers | ClearHire | Glassdoor 来源页面 |
 | --- | --- | --- | --- |

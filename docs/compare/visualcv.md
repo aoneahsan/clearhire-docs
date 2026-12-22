@@ -5,7 +5,7 @@ description: "Leaving VisualCV for ClearHire: take the Word file from the builde
 slug: /compare/visualcv
 sidebar_label: "VisualCV"
 last_update:
-  date: 2026-12-20
+  date: 2026-12-22
   author: ClearHire team
 ---
 
@@ -26,7 +26,7 @@ ClearHire starts from the other end. You write your roles down once, a company y
 
 ## What VisualCV’s pages say
 
-We read these on 20 December 2026. Their pages did not mention JSON, HTML, Markdown or XML exports, whether free downloads carry a VisualCV line, an application tracker, or anyone confirming a role, so those are left out rather than marked “no”. Check any row yourself on <a href="https://www.visualcv.com" target="_blank" rel="noopener noreferrer nofollow">VisualCV’s site</a>. The builder page refused our reader on 20 December 2026; the facts taken from it were read on 1 December.
+We read these on 22 December 2026. Their pages did not mention JSON, HTML, Markdown or XML exports, whether free downloads carry a VisualCV line, an application tracker, or anyone confirming a role, so those are left out rather than marked “no”. Check any row yourself on <a href="https://www.visualcv.com" target="_blank" rel="noopener noreferrer nofollow">VisualCV’s site</a>. On 22 December 2026 the builder page opened again: the resume downloads as a PDF, a Word document or plain text.
 
 | What | VisualCV | ClearHire | VisualCV’s page |
 | --- | --- | --- | --- |

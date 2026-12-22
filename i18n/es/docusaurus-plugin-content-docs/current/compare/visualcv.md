@@ -1,11 +1,11 @@
 ---
 id: visualcv
 title: "Pasar de VisualCV a ClearHire: pasos y datos fechados"
-description: "Tome el archivo Word del creador de VisualCV, mantenga su enlace activo mientras otros lo utilicen y después solicite la confirmación de cada empleo. Datos comprobados el 20 de diciembre de 2026."
+description: "Tome el archivo Word del creador de VisualCV, mantenga su enlace activo mientras otros lo utilicen y después solicite la confirmación de cada empleo. Datos comprobados el 22 de diciembre de 2026."
 slug: /compare/visualcv
 sidebar_label: "VisualCV"
 last_update:
-  date: 2026-12-20
+  date: 2026-12-22
   author: ClearHire team
 ---
 
@@ -26,7 +26,7 @@ ClearHire empieza por el historial: usted registra los empleos una vez, la empre
 
 ## Qué dicen las páginas de VisualCV
 
-Las consultamos el 20 de diciembre de 2026. No mencionaban exportaciones JSON, HTML, Markdown o XML, si las descargas gratuitas llevan la marca de VisualCV, un registro de candidaturas ni confirmación de empleos. Por eso no marcamos esas funciones como «no». Puede comprobar cada fila en <a href="https://www.visualcv.com" target="_blank" rel="noopener noreferrer nofollow">el sitio de VisualCV</a>. La página del creador rechazó nuestra lectura el 20 de diciembre de 2026; los datos tomados de ella se leyeron el 1 de diciembre.
+Las consultamos el 22 de diciembre de 2026. No mencionaban exportaciones JSON, HTML, Markdown o XML, si las descargas gratuitas llevan la marca de VisualCV, un registro de candidaturas ni confirmación de empleos. Por eso no marcamos esas funciones como «no». Puede comprobar cada fila en <a href="https://www.visualcv.com" target="_blank" rel="noopener noreferrer nofollow">el sitio de VisualCV</a>. El 22 de diciembre de 2026 la página del creador volvió a abrirse: el currículum se descarga en PDF, como documento de Word o en texto sin formato.
 
 | Característica | VisualCV | ClearHire | Página de VisualCV |
 | --- | --- | --- | --- |

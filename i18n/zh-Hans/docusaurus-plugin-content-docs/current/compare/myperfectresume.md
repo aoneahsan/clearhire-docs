@@ -1,11 +1,11 @@
 ---
 id: myperfectresume
 title: "从 MyPerfectResume 转到 ClearHire：迁移步骤与已核查事实"
-description: "从 MyPerfectResume 转到 ClearHire：免费文件为 TXT，PDF 和 Word 须使用续费套餐。带来适合您行业的文字，请公司确认任职经历。事实核查于 2026 年 12 月 20 日。"
+description: "从 MyPerfectResume 转到 ClearHire：免费文件为 TXT，PDF 和 Word 须使用续费套餐。带来适合您行业的文字，请公司确认任职经历。事实核查于 2026 年 12 月 22 日。"
 slug: /compare/myperfectresume
 sidebar_label: "MyPerfectResume"
 last_update:
-  date: 2026-12-20
+  date: 2026-12-22
   author: ClearHire team
 ---
 
@@ -27,7 +27,7 @@ MyPerfectResume 擅长提供各行业预写的技能和职责措辞。免费下�
 
 ## MyPerfectResume 自有页面说明了什么
 
-核查日期：2026 年 12 月 20 日。价格页面未提及数据导出、免费文件是否带品牌名称或任职确认。您可以在 <a href="https://www.myperfectresume.com" target="_blank" rel="noopener noreferrer nofollow">MyPerfectResume 网站</a>自行核对。 2026 年 12 月 20 日，页面向我们显示的是加元价格，因此这里的美国价格是 12 月 1 日读取的。
+核查日期：2026 年 12 月 22 日。价格页面未提及数据导出、免费文件是否带品牌名称或任职确认。您可以在 <a href="https://www.myperfectresume.com" target="_blank" rel="noopener noreferrer nofollow">MyPerfectResume 网站</a>自行核对。2026 年 12 月 22 日，页面重新以美元显示价格：14 天 $2.95，之后每 4 周 $23.95；或一年预付 $95.40。
 
 | 项目 | MyPerfectResume | ClearHire | MyPerfectResume 来源页面 |
 | --- | --- | --- | --- |
@@ -39,7 +39,7 @@ MyPerfectResume 擅长提供各行业预写的技能和职责措辞。免费下�
 | MyPerfectResume 套餐 | 价格 | 说明 | 来源页面 |
 | --- | --- | --- | --- |
 | Free plan | 每月 $0 | 可无限次下载 TXT 文件 | <a href="https://www.myperfectresume.com/pricing" target="_blank" rel="noopener noreferrer nofollow">myperfectresume.com/pricing</a> |
-| 14-day trial | 未公开价格 | 14 天后每四周自动续费 $23.95；我们可读取的页面文字未列出试用价格 | <a href="https://www.myperfectresume.com/pricing" target="_blank" rel="noopener noreferrer nofollow">myperfectresume.com/pricing</a> |
+| 14-day trial | 14 天 $2.95 | 14 天后每四周自动续费 $23.95 | <a href="https://www.myperfectresume.com/pricing" target="_blank" rel="noopener noreferrer nofollow">myperfectresume.com/pricing</a> |
 | Annual | 每年 $95.40 | 折合每月 $7.95，预付全年，每年续费 | <a href="https://www.myperfectresume.com/pricing" target="_blank" rel="noopener noreferrer nofollow">myperfectresume.com/pricing</a> |
 
 ClearHire 的价格见[付费套餐](/features/paid-plans)。并排比较见 [ClearHire 与 MyPerfectResume](https://clearhire.aoneahsan.com/compare/myperfectresume)。

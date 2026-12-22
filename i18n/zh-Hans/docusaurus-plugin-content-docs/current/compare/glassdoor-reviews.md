@@ -1,11 +1,11 @@
 ---
 id: glassdoor-reviews
 title: "Glassdoor 评价与 ClearHire：两者有何不同，从哪里开始"
-description: "Glassdoor 提供公司和面试评价，雇主可以回复；ClearHire 评价与公司签字确认的任职经历关联。两者没有可迁移内容。事实核查于 2026 年 12 月 1 日。"
+description: "Glassdoor 提供公司和面试评价，雇主可以回复；ClearHire 评价与公司签字确认的任职经历关联。两者没有可迁移内容。事实核查于 2026 年 12 月 22 日。"
 slug: /compare/glassdoor-reviews
 sidebar_label: "Glassdoor 评价"
 last_update:
-  date: 2026-12-01
+  date: 2026-12-22
   author: ClearHire team
 ---
 
@@ -23,7 +23,7 @@ ClearHire 的评价与公司签字确认的任职经历关联，公司也可以�
 
 ## Glassdoor 自有页面说明了什么
 
-核查日期：2026 年 12 月 1 日。当时只有雇主页面可读；社区准则页面返回了安全检查。我们读到的页面没有提及公司评价个人或任职确认。各行来源可在 <a href="https://www.glassdoor.com" target="_blank" rel="noopener noreferrer nofollow">Glassdoor 网站</a>查看。
+核查日期：2026 年 12 月 22 日。只有雇主页面可读：12 月 1 日社区准则页面返回了安全检查，12 月 22 日该页面可以打开，但未显示正文。我们读到的页面没有提及公司评价个人或任职确认。各行来源可在 <a href="https://www.glassdoor.com" target="_blank" rel="noopener noreferrer nofollow">Glassdoor 网站</a>查看。
 
 | 项目 | Glassdoor 评价 | ClearHire | Glassdoor 来源页面 |
 | --- | --- | --- | --- |

@@ -1,11 +1,11 @@
 ---
 id: glassdoor-jobs
 title: "Pasar de Glassdoor for Employers a ClearHire: pasos y datos fechados"
-description: "Use ClearHire junto a Glassdoor for Employers: siga respondiendo a las reseñas donde los candidatos las leen; publique aquí con un precio visible y una marca que indica que responde a las solicitudes de confirmación. Datos comprobados el 1 de diciembre de 2026."
+description: "Use ClearHire junto a Glassdoor for Employers: siga respondiendo a las reseñas donde los candidatos las leen; publique aquí con un precio visible y una marca que indica que responde a las solicitudes de confirmación. Datos comprobados el 22 de diciembre de 2026."
 slug: /compare/glassdoor-jobs
 sidebar_label: "Glassdoor for Employers"
 last_update:
-  date: 2026-12-01
+  date: 2026-12-22
   author: ClearHire team
 ---
 
@@ -31,7 +31,7 @@ ClearHire publica su precio. La página de su empresa puede mostrar una marca qu
 
 ## Qué dice la página de Glassdoor para empresas
 
-La consultamos el 1 de diciembre de 2026. No encontramos un filtro de empresas verificadas ni confirmación de puestos. Puede comprobarlo en <a href="https://www.glassdoor.com/employers/" target="_blank" rel="noopener noreferrer nofollow">el sitio de Glassdoor for Employers</a>.
+La consultamos el 22 de diciembre de 2026. No encontramos un filtro de empresas verificadas ni confirmación de puestos. Puede comprobarlo en <a href="https://www.glassdoor.com/employers/" target="_blank" rel="noopener noreferrer nofollow">el sitio de Glassdoor for Employers</a>. El 22 de diciembre de 2026 la página para empleadores seguía sin mostrar ningún importe y seguía remitiendo la contratación a Indeed.
 
 | Característica | Glassdoor for Employers | ClearHire | Página de Glassdoor for Employers |
 | --- | --- | --- | --- |

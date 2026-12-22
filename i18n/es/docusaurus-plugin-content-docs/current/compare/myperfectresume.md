@@ -1,11 +1,11 @@
 ---
 id: myperfectresume
 title: "Pasar de MyPerfectResume a ClearHire: pasos y datos fechados"
-description: "MyPerfectResume descarga TXT gratis; PDF y Word requieren un plan que se renueva. Traslade el texto de su oficio y solicite la confirmación de sus empleos. Datos comprobados el 20 de diciembre de 2026."
+description: "MyPerfectResume descarga TXT gratis; PDF y Word requieren un plan que se renueva. Traslade el texto de su oficio y solicite la confirmación de sus empleos. Datos comprobados el 22 de diciembre de 2026."
 slug: /compare/myperfectresume
 sidebar_label: "MyPerfectResume"
 last_update:
-  date: 2026-12-20
+  date: 2026-12-22
   author: ClearHire team
 ---
 
@@ -27,7 +27,7 @@ Si necesita ayuda para describir su oficio, la encontrará allí. ClearHire ofre
 
 ## Qué dicen las páginas de MyPerfectResume
 
-Las consultamos el 20 de diciembre de 2026. La página de precios no mencionaba exportaciones de datos, si las descargas gratuitas llevan su marca ni la confirmación de empleos. Puede comprobar cada fila en <a href="https://www.myperfectresume.com" target="_blank" rel="noopener noreferrer nofollow">el sitio de MyPerfectResume</a>. El 20 de diciembre de 2026 la página nos mostró precios en dólares canadienses, así que los precios de EE. UU. que figuran aquí son los leídos el 1 de diciembre.
+Las consultamos el 22 de diciembre de 2026. La página de precios no mencionaba exportaciones de datos, si las descargas gratuitas llevan su marca ni la confirmación de empleos. Puede comprobar cada fila en <a href="https://www.myperfectresume.com" target="_blank" rel="noopener noreferrer nofollow">el sitio de MyPerfectResume</a>. El 22 de diciembre de 2026 la página volvió a mostrar dólares estadounidenses: $2.95 por 14 días, luego $23.95 cada 4 semanas, o $95.40 por un año pagado por adelantado.
 
 | Característica | MyPerfectResume | ClearHire | Página de MyPerfectResume |
 | --- | --- | --- | --- |
@@ -39,7 +39,7 @@ Las consultamos el 20 de diciembre de 2026. La página de precios no mencionaba 
 | Plan de MyPerfectResume | Precio | Nota | Página |
 | --- | --- | --- | --- |
 | Free plan | $0 al mes | Descargas ilimitadas en formato TXT | <a href="https://www.myperfectresume.com/pricing" target="_blank" rel="noopener noreferrer nofollow">myperfectresume.com/pricing</a> |
-| 14-day trial | Precio no publicado | Tras 14 días se renueva automáticamente por $23.95 cada 4 semanas; no pudimos leer el precio de la prueba en el texto de la página | <a href="https://www.myperfectresume.com/pricing" target="_blank" rel="noopener noreferrer nofollow">myperfectresume.com/pricing</a> |
+| 14-day trial | $2.95 durante 14 días | Tras 14 días se renueva automáticamente por $23.95 cada 4 semanas | <a href="https://www.myperfectresume.com/pricing" target="_blank" rel="noopener noreferrer nofollow">myperfectresume.com/pricing</a> |
 | Annual | $95.40 al año | $7.95 al mes, pagados por adelantado; renovación anual | <a href="https://www.myperfectresume.com/pricing" target="_blank" rel="noopener noreferrer nofollow">myperfectresume.com/pricing</a> |
 
 Consulte nuestros precios en [Planes de pago](/features/paid-plans). Comparación directa: [ClearHire frente a MyPerfectResume](https://clearhire.aoneahsan.com/compare/myperfectresume).

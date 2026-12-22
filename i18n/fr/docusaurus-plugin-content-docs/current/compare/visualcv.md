@@ -1,11 +1,11 @@
 ---
 id: visualcv
 title: "Passer de VisualCV à ClearHire : étapes et faits datés"
-description: "Quitter VisualCV pour ClearHire : récupérez le fichier Word, conservez votre lien public tant qu’il circule, puis faites confirmer vos postes. Informations vérifiées le 20 décembre 2026."
+description: "Quitter VisualCV pour ClearHire : récupérez le fichier Word, conservez votre lien public tant qu’il circule, puis faites confirmer vos postes. Informations vérifiées le 22 décembre 2026."
 slug: /compare/visualcv
 sidebar_label: "VisualCV"
 last_update:
-  date: 2026-12-20
+  date: 2026-12-22
   author: Équipe ClearHire
 ---
 
@@ -26,7 +26,7 @@ ClearHire part de votre parcours : vous saisissez vos postes une fois, une entre
 
 ## Ce qu’indiquent les pages de VisualCV
 
-Consultées le 20 décembre 2026. Elles ne mentionnaient ni les exports JSON, HTML, Markdown ou XML, ni la présence éventuelle d’une ligne VisualCV sur les fichiers gratuits, le suivi des candidatures ou la confirmation d’un poste. Nous avons donc omis ces points au lieu d’inscrire « non ». Vérifiez chaque ligne sur <a href="https://www.visualcv.com" target="_blank" rel="noopener noreferrer nofollow">le site de VisualCV</a>. La page du créateur a refusé notre lecture le 20 décembre 2026 ; les faits qui en proviennent ont été lus le 1er décembre.
+Consultées le 22 décembre 2026. Elles ne mentionnaient ni les exports JSON, HTML, Markdown ou XML, ni la présence éventuelle d’une ligne VisualCV sur les fichiers gratuits, le suivi des candidatures ou la confirmation d’un poste. Nous avons donc omis ces points au lieu d’inscrire « non ». Vérifiez chaque ligne sur <a href="https://www.visualcv.com" target="_blank" rel="noopener noreferrer nofollow">le site de VisualCV</a>. Le 22 décembre 2026, la page du créateur s’ouvrait de nouveau : le CV se télécharge en PDF, en document Word ou en texte brut.
 
 | Fonction | VisualCV | ClearHire | Page de VisualCV |
 | --- | --- | --- | --- |

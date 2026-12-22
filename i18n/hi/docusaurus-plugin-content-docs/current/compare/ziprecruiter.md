@@ -1,17 +1,17 @@
 ---
 id: ziprecruiter
 title: "ZipRecruiter के साथ ClearHire इस्तेमाल करना: कदम और दिनांक सहित तथ्य"
-description: "ZipRecruiter के साथ ClearHire इस्तेमाल करना: उसके योजना पेज पर तीन योजनाओं के नाम हैं, कीमतें नहीं। यह गाइड बताती है कि ClearHire में क्या अलग है। तथ्य 1 दिसंबर 2026 को जाँचे गए।"
+description: "ZipRecruiter के साथ ClearHire इस्तेमाल करना: उसके योजना पेज पर तीन योजनाओं के नाम हैं, कीमतें नहीं। यह गाइड बताती है कि ClearHire में क्या अलग है। तथ्य 22 दिसंबर 2026 को जाँचे गए।"
 slug: /compare/ziprecruiter
 sidebar_label: "ZipRecruiter"
 last_update:
-  date: 2026-12-01
+  date: 2026-12-22
   author: ClearHire team
 ---
 
 # ZipRecruiter के साथ ClearHire इस्तेमाल करना
 
-ZipRecruiter एक नौकरी पोस्ट कई बोर्ड पर भेजता है। उसके योजना पेज पर Standard, Premium और Pro, तीनों के लिए एक क्लिक में 100 से अधिक जॉब बोर्ड पर पोस्ट भेजने की बात है। पेज पर कीमत नहीं है। Standard को “Try for Free” के रूप में दिखाया गया है और Pro शुरू करने के लिए ईमेल या कॉल करनी होती है। 1 दिसंबर 2026 को उसके अपने पेज पर यही जानकारी थी। हर पंक्ति का स्रोत <a href="https://www.ziprecruiter.com" target="_blank" rel="noopener noreferrer nofollow">ZipRecruiter की साइट</a> पर है।
+ZipRecruiter एक नौकरी पोस्ट कई बोर्ड पर भेजता है। उसके योजना पेज पर Standard, Premium और Pro, तीनों के लिए एक क्लिक में 100 से अधिक जॉब बोर्ड पर पोस्ट भेजने की बात है। पेज पर कीमत नहीं है। Standard को “Try for Free” के रूप में दिखाया गया है और Pro शुरू करने के लिए ईमेल या कॉल करनी होती है। 22 दिसंबर 2026 को उसके अपने पेज पर यही जानकारी थी। हर पंक्ति का स्रोत <a href="https://www.ziprecruiter.com" target="_blank" rel="noopener noreferrer nofollow">ZipRecruiter की साइट</a> पर है।
 
 ClearHire अपनी Pro और Team योजनाओं की कीमतें प्रकाशित करता है। आप ऐप में योजना का अनुरोध करते हैं और व्यवस्थापक उसे सेट करता है। नौकरी पोस्ट करना और रोज़गार के दावों का जवाब देना Free पर भी उपलब्ध है। उम्मीदवार वे भूमिकाएँ दिखा सकते हैं जिनकी कंपनी ने प्रति-हस्ताक्षर से पुष्टि की है।
 
@@ -29,9 +29,9 @@ ClearHire अपनी Pro और Team योजनाओं की कीमत
 
 | ZipRecruiter योजना | कीमत | टिप्पणी | पेज |
 | --- | --- | --- | --- |
-| Standard | सार्वजनिक कीमत नहीं | “Try for Free” के रूप में उपलब्ध; योजना पेज पर राशि नहीं | <a href="https://www.ziprecruiter.com/pricing" target="_blank" rel="noopener noreferrer nofollow">ziprecruiter.com/pricing</a> |
-| Premium | सार्वजनिक कीमत नहीं | — | <a href="https://www.ziprecruiter.com/pricing" target="_blank" rel="noopener noreferrer nofollow">ziprecruiter.com/pricing</a> |
-| Pro | सार्वजनिक कीमत नहीं | शुरू करने के लिए ईमेल या कॉल; योजना पेज पर राशि नहीं | <a href="https://www.ziprecruiter.com/pricing" target="_blank" rel="noopener noreferrer nofollow">ziprecruiter.com/pricing</a> |
+| Standard | सार्वजनिक कीमत नहीं | “Try for Free” के रूप में उपलब्ध; योजना पेज पर राशि नहीं | <a href="https://www.ziprecruiter.com/plans" target="_blank" rel="noopener noreferrer nofollow">ziprecruiter.com/plans</a> |
+| Premium | सार्वजनिक कीमत नहीं | — | <a href="https://www.ziprecruiter.com/plans" target="_blank" rel="noopener noreferrer nofollow">ziprecruiter.com/plans</a> |
+| Pro | सार्वजनिक कीमत नहीं | शुरू करने के लिए ईमेल या कॉल; योजना पेज पर राशि नहीं | <a href="https://www.ziprecruiter.com/plans" target="_blank" rel="noopener noreferrer nofollow">ziprecruiter.com/plans</a> |
 
 हमारी प्रकाशित कीमतें और अनुरोध के कदम: [सशुल्क योजनाएँ](/features/paid-plans)। तुलना: [ClearHire बनाम ZipRecruiter](https://clearhire.aoneahsan.com/compare/ziprecruiter)।
 

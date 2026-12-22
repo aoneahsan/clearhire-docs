@@ -1,11 +1,11 @@
 ---
 id: glassdoor-reviews
 title: "Reseñas de Glassdoor y ClearHire: diferencias y por dónde empezar"
-description: "Glassdoor reúne reseñas de empresas y entrevistas a las que los empleadores pueden responder. En ClearHire se vinculan a un puesto confirmado con firma. No hay datos que trasladar. Consulta del 1 de diciembre de 2026."
+description: "Glassdoor reúne reseñas de empresas y entrevistas a las que los empleadores pueden responder. En ClearHire se vinculan a un puesto confirmado con firma. No hay datos que trasladar. Consulta del 22 de diciembre de 2026."
 slug: /compare/glassdoor-reviews
 sidebar_label: "Reseñas de Glassdoor"
 last_update:
-  date: 2026-12-01
+  date: 2026-12-22
   author: El equipo de ClearHire
 ---
 
@@ -23,7 +23,7 @@ Sus reseñas de Glassdoor permanecen en Glassdoor.
 
 ## Qué dicen las páginas de Glassdoor
 
-Consultadas el 1 de diciembre de 2026. Solo se pudo leer la página para empresas; las normas de la comunidad mostraron una comprobación de seguridad. Lo que leímos no mencionaba reseñas de empresas sobre personas ni confirmación de puestos. La fuente está en el <a href="https://www.glassdoor.com" target="_blank" rel="noopener noreferrer nofollow">sitio de Glassdoor</a>.
+Consultadas el 22 de diciembre de 2026. Solo se pudo leer la página para empresas: las normas de la comunidad mostraron una comprobación de seguridad el 1 de diciembre, y el 22 de diciembre la página se abrió sin su texto. Lo que leímos no mencionaba reseñas de empresas sobre personas ni confirmación de puestos. La fuente está en el <a href="https://www.glassdoor.com" target="_blank" rel="noopener noreferrer nofollow">sitio de Glassdoor</a>.
 
 | Tema | Reseñas de Glassdoor | ClearHire | Página de Glassdoor |
 | --- | --- | --- | --- |

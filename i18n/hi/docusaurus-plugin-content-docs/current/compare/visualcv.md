@@ -1,11 +1,11 @@
 ---
 id: visualcv
 title: "VisualCV से ClearHire पर आना: चरण और दिनांक सहित तथ्य"
-description: "VisualCV से ClearHire पर आना: बिल्डर से Word दस्तावेज़ लें, भेजा हुआ लाइव लिंक अभी चालू रखें, फिर हर पद की पुष्टि कराएँ। तथ्य 20 दिसंबर 2026 को जाँचे गए।"
+description: "VisualCV से ClearHire पर आना: बिल्डर से Word दस्तावेज़ लें, भेजा हुआ लाइव लिंक अभी चालू रखें, फिर हर पद की पुष्टि कराएँ। तथ्य 22 दिसंबर 2026 को जाँचे गए।"
 slug: /compare/visualcv
 sidebar_label: "VisualCV"
 last_update:
-  date: 2026-12-20
+  date: 2026-12-22
   author: ClearHire team
 ---
 
@@ -26,7 +26,7 @@ ClearHire दूसरे छोर से शुरू होता है। �
 
 ## VisualCV के पृष्ठों पर क्या लिखा है
 
-पृष्ठ 20 दिसंबर 2026 को पढ़े गए। JSON, HTML, Markdown या XML निर्यात, मुफ़्त दस्तावेज़ पर VisualCV का नाम, आवेदन ट्रैकर या पद की पुष्टि का ज़िक्र नहीं था; इसलिए उन्हें “नहीं” लिखने के बजाय छोड़ा है। हर पंक्ति <a href="https://www.visualcv.com" target="_blank" rel="noopener noreferrer nofollow">VisualCV की साइट</a> पर स्वयं जाँचें। 20 दिसंबर 2026 को बिल्डर पेज ने हमारा पठन रोक दिया; उससे लिए गए तथ्य 1 दिसंबर को पढ़े गए थे।
+पृष्ठ 22 दिसंबर 2026 को पढ़े गए। JSON, HTML, Markdown या XML निर्यात, मुफ़्त दस्तावेज़ पर VisualCV का नाम, आवेदन ट्रैकर या पद की पुष्टि का ज़िक्र नहीं था; इसलिए उन्हें “नहीं” लिखने के बजाय छोड़ा है। हर पंक्ति <a href="https://www.visualcv.com" target="_blank" rel="noopener noreferrer nofollow">VisualCV की साइट</a> पर स्वयं जाँचें। 22 दिसंबर 2026 को बिल्डर पेज फिर से खुला: रिज़्यूमे PDF, Word दस्तावेज़ या सादे टेक्स्ट के रूप में डाउनलोड होता है।
 
 | क्या | VisualCV | ClearHire | VisualCV का पृष्ठ |
 | --- | --- | --- | --- |

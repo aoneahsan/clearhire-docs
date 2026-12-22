@@ -5,7 +5,7 @@ description: "Using ClearHire beside Glassdoor for Employers: keep answering rev
 slug: /compare/glassdoor-jobs
 sidebar_label: "Glassdoor for Employers"
 last_update:
-  date: 2026-12-01
+  date: 2026-12-22
   author: ClearHire team
 ---
 
@@ -31,7 +31,7 @@ ClearHire publishes its price. Its company page carries a mark that means you an
 
 ## What Glassdoor’s employer page says
 
-Read on 1 December 2026. Neither a verified-employer filter nor role confirmation came up. <a href="https://www.glassdoor.com/employers/" target="_blank" rel="noopener noreferrer nofollow">Glassdoor for Employers’s site</a> is one click away if you want to check us.
+Read on 22 December 2026. Neither a verified-employer filter nor role confirmation came up. <a href="https://www.glassdoor.com/employers/" target="_blank" rel="noopener noreferrer nofollow">Glassdoor for Employers’s site</a> is one click away if you want to check us. On 22 December 2026 the employer page still printed no amount and still pointed hiring to Indeed.
 
 | What | Glassdoor for Employers | ClearHire | Glassdoor for Employers’s page |
 | --- | --- | --- | --- |

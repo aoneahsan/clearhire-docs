@@ -3,6 +3,20 @@
 Newest entry first. One section per issue. `live-verified` is ours; `indexed` belongs to Google. This folder is
 excluded from the published site (`docusaurus.config.ts:202`).
 
+## Comparison guides: the last six read again, and the index's dates · 2026-12-22
+
+Status: pending deploy. New contract `src/seo/compareIndex.test.ts` (runs in `yarn seo:contract`): every "Checked" cell on
+`/compare/` equals its guide's `last_update`, in the index's language, and every guide has one row. Seen failing on
+the live defect (all five indexes) and on a planted missing row (French index without Blind).
+
+| Guide | What was wrong | Root fix | Live proof |
+|---|---|---|---|
+| `/compare/` in en, es, fr, hi and zh-Hans | Every "Checked" cell said 1 December 2026; 36 guides had been read on 20 December | Each cell now carries its guide's own date; the index is dated 22 December | pending deploy |
+| `/compare/enhancv` | Pro Monthly and Pro Semiannual: "No public price" | $39 a month and $99 per 6 months, from the US price list in Enhancv's page, in five languages | pending deploy |
+| `/compare/myperfectresume` | The trial price unread; US prices carried from 1 December | $2.95 for 14 days; every price read on 22 December, in five languages | pending deploy |
+| `/compare/visualcv` | The builder page had refused our reader on 20 December | Read on 22 December: PDF, Word or plain text, in five languages | pending deploy |
+| `/compare/ziprecruiter`, `/compare/glassdoor-jobs`, `/compare/glassdoor-reviews` | Still dated 1 December 2026 | Read again on 22 December; ZipRecruiter's links now cite `/plans` (`/pricing` redirects there); the reviews guide says the guidelines page opened without its text | pending deploy |
+
 ## Comparison guides: rival sources read again · 2026-12-20
 
 Status: live 2026-12-20. `tsc --noEmit` clean. No contract covers the guides' price tables.

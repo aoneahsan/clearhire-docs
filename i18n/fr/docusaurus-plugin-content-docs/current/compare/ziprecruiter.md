@@ -1,17 +1,17 @@
 ---
 id: ziprecruiter
 title: "Passer de ZipRecruiter à ClearHire : étapes et faits datés"
-description: "Utiliser ClearHire à côté de ZipRecruiter : sa page présente trois formules sans afficher leurs prix. Ce guide décrit ce qui change du côté de ClearHire. Faits vérifiés le 1er décembre 2026."
+description: "Utiliser ClearHire à côté de ZipRecruiter : sa page présente trois formules sans afficher leurs prix. Ce guide décrit ce qui change du côté de ClearHire. Faits vérifiés le 22 décembre 2026."
 slug: /compare/ziprecruiter
 sidebar_label: "ZipRecruiter"
 last_update:
-  date: 2026-12-01
+  date: 2026-12-22
   author: L’équipe ClearHire
 ---
 
 # Passer de ZipRecruiter à ClearHire
 
-ZipRecruiter diffuse une même annonce sur plusieurs sites : selon sa page de formules, Standard, Premium et Pro publient une offre sur plus de 100 sites d’emploi en un clic. Cette page n’affiche aucun montant. Standard est proposé sous la mention « Try for Free » et Pro commence par un e-mail ou un appel. Ce sont les seules indications données par le site lors de notre lecture du 1er décembre 2026. Les sources des lignes figurent sur <a href="https://www.ziprecruiter.com" target="_blank" rel="noopener noreferrer nofollow">le site de ZipRecruiter</a>.
+ZipRecruiter diffuse une même annonce sur plusieurs sites : selon sa page de formules, Standard, Premium et Pro publient une offre sur plus de 100 sites d’emploi en un clic. Cette page n’affiche aucun montant. Standard est proposé sous la mention « Try for Free » et Pro commence par un e-mail ou un appel. Ce sont les seules indications données par le site lors de notre lecture du 22 décembre 2026. Les sources des lignes figurent sur <a href="https://www.ziprecruiter.com" target="_blank" rel="noopener noreferrer nofollow">le site de ZipRecruiter</a>.
 
 ClearHire publie les prix de Pro et Team. Vous demandez la formule dans l’application, puis un administrateur l’attribue ; publier une offre et répondre aux demandes de vérification restent gratuits. Les candidats peuvent montrer des postes confirmés par une entreprise.
 
@@ -29,9 +29,9 @@ ClearHire publie les prix de Pro et Team. Vous demandez la formule dans l’appl
 
 | Formule ZipRecruiter | Prix | Précision | Page |
 | --- | --- | --- | --- |
-| Standard | Aucun prix public | Proposé comme « Try for Free », sans montant sur la page des formules | <a href="https://www.ziprecruiter.com/pricing" target="_blank" rel="noopener noreferrer nofollow">ziprecruiter.com/pricing</a> |
-| Premium | Aucun prix public | — | <a href="https://www.ziprecruiter.com/pricing" target="_blank" rel="noopener noreferrer nofollow">ziprecruiter.com/pricing</a> |
-| Pro | Aucun prix public | Commencer par e-mail ou téléphone, aucun montant sur la page | <a href="https://www.ziprecruiter.com/pricing" target="_blank" rel="noopener noreferrer nofollow">ziprecruiter.com/pricing</a> |
+| Standard | Aucun prix public | Proposé comme « Try for Free », sans montant sur la page des formules | <a href="https://www.ziprecruiter.com/plans" target="_blank" rel="noopener noreferrer nofollow">ziprecruiter.com/plans</a> |
+| Premium | Aucun prix public | — | <a href="https://www.ziprecruiter.com/plans" target="_blank" rel="noopener noreferrer nofollow">ziprecruiter.com/plans</a> |
+| Pro | Aucun prix public | Commencer par e-mail ou téléphone, aucun montant sur la page | <a href="https://www.ziprecruiter.com/plans" target="_blank" rel="noopener noreferrer nofollow">ziprecruiter.com/plans</a> |
 
 Nos prix publiés et la procédure de demande : [Formules payantes](/features/paid-plans). Comparaison : [ClearHire face à ZipRecruiter](https://clearhire.aoneahsan.com/compare/ziprecruiter).
 

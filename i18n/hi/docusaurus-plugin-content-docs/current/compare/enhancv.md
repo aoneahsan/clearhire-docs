@@ -1,11 +1,11 @@
 ---
 id: enhancv
 title: "Enhancv से ClearHire पर आना: चरण और दिनांक सहित तथ्य"
-description: "Enhancv से ClearHire पर आना: मुफ़्त प्लान सात दिन चलता है और केवल PDF डाउनलोड देता है। पहले पाठ कॉपी करें, फिर यहाँ दर्ज करके हर पद की पुष्टि कराएँ। तथ्य 20 दिसंबर 2026 को जाँचे गए।"
+description: "Enhancv से ClearHire पर आना: मुफ़्त प्लान सात दिन चलता है और केवल PDF डाउनलोड देता है। पहले पाठ कॉपी करें, फिर यहाँ दर्ज करके हर पद की पुष्टि कराएँ। तथ्य 22 दिसंबर 2026 को जाँचे गए।"
 slug: /compare/enhancv
 sidebar_label: "Enhancv"
 last_update:
-  date: 2026-12-20
+  date: 2026-12-22
   author: ClearHire team
 ---
 
@@ -26,7 +26,7 @@ Enhancv डिज़ाइन और लेखन पर ध्यान दे�
 
 ## Enhancv के पृष्ठों पर क्या लिखा है
 
-20 दिसंबर 2026 को पढ़ा गया। पृष्ठों पर डेटा निर्यात या पद की पुष्टि का ज़िक्र नहीं था। हर पंक्ति का स्रोत <a href="https://enhancv.com" target="_blank" rel="noopener noreferrer nofollow">Enhancv की साइट</a> पर है। 20 दिसंबर 2026 को तिमाही रकम पेज के टेक्स्ट में नहीं थी; $69 वह रकम है जो 1 दिसंबर को पढ़ी गई।
+22 दिसंबर 2026 को पढ़ा गया। पृष्ठों पर डेटा निर्यात या पद की पुष्टि का ज़िक्र नहीं था। हर पंक्ति का स्रोत <a href="https://enhancv.com" target="_blank" rel="noopener noreferrer nofollow">Enhancv की साइट</a> पर है। 22 दिसंबर 2026 को पेज ने हमें क्षेत्रीय कीमत दिखाई: हर तीन महीने में $27.46। नीचे की अमेरिकी कीमतें उसी पेज में दी गई मूल्य सूची से ली गई हैं: $39 प्रति माह, हर तीन महीने में $69 और हर छह महीने में $99।
 
 | क्या | Enhancv | ClearHire | Enhancv का पृष्ठ |
 | --- | --- | --- | --- |
@@ -40,8 +40,8 @@ Enhancv डिज़ाइन और लेखन पर ध्यान दे�
 | --- | --- | --- | --- |
 | Free Plan | $0 प्रति 7 दिन | सात दिन मान्य; Enhancv की ब्रांडिंग; अधिकतम 12 अनुभाग प्रविष्टियाँ | <a href="https://enhancv.com/pricing/" target="_blank" rel="noopener noreferrer nofollow">enhancv.com/pricing</a> |
 | Pro Quarterly | $69 प्रति 3 महीने | हर तीन महीने में बिल, $23/माह के बराबर; ब्रांडिंग नहीं | <a href="https://enhancv.com/pricing/" target="_blank" rel="noopener noreferrer nofollow">enhancv.com/pricing</a> |
-| Pro Monthly | सार्वजनिक मूल्य नहीं | टैब दिखा, पढ़े गए पृष्ठ पर रकम नहीं | <a href="https://enhancv.com/pricing/" target="_blank" rel="noopener noreferrer nofollow">enhancv.com/pricing</a> |
-| Pro Semiannual | सार्वजनिक मूल्य नहीं | टैब दिखा, पढ़े गए पृष्ठ पर रकम नहीं | <a href="https://enhancv.com/pricing/" target="_blank" rel="noopener noreferrer nofollow">enhancv.com/pricing</a> |
+| Pro Monthly | $39 प्रति माह | हर महीने बिल; ब्रांडिंग नहीं | <a href="https://enhancv.com/pricing/" target="_blank" rel="noopener noreferrer nofollow">enhancv.com/pricing</a> |
+| Pro Semiannual | $99 प्रति 6 महीने | हर छह महीने में बिल, $16.50/माह के बराबर; ब्रांडिंग नहीं | <a href="https://enhancv.com/pricing/" target="_blank" rel="noopener noreferrer nofollow">enhancv.com/pricing</a> |
 
 हमारी कीमतें: [पेड प्लान](/features/paid-plans)। साथ में तुलना: [ClearHire बनाम Enhancv](https://clearhire.aoneahsan.com/compare/enhancv)।
 

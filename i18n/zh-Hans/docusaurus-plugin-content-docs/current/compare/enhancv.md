@@ -1,11 +1,11 @@
 ---
 id: enhancv
 title: "从 Enhancv 转到 ClearHire：迁移步骤与已核查事实"
-description: "从 Enhancv 转到 ClearHire：免费套餐只持续七天，仅能下载 PDF；请先复制文字，再请公司确认各段任职经历。事实核查于 2026 年 12 月 20 日。"
+description: "从 Enhancv 转到 ClearHire：免费套餐只持续七天，仅能下载 PDF；请先复制文字，再请公司确认各段任职经历。事实核查于 2026 年 12 月 22 日。"
 slug: /compare/enhancv
 sidebar_label: "Enhancv"
 last_update:
-  date: 2026-12-20
+  date: 2026-12-22
   author: ClearHire team
 ---
 
@@ -26,7 +26,7 @@ Enhancv 重视设计，也帮助您撰写内容：它提供实时文字建议，
 
 ## Enhancv 自有页面说明了什么
 
-核查日期：2026 年 12 月 20 日。页面未提及数据导出或任职确认。各行来源可在 <a href="https://enhancv.com" target="_blank" rel="noopener noreferrer nofollow">Enhancv 网站</a>查看。 2026 年 12 月 20 日，页面文字中没有季度金额；$69 是 12 月 1 日读取的数字。
+核查日期：2026 年 12 月 22 日。页面未提及数据导出或任职确认。各行来源可在 <a href="https://enhancv.com" target="_blank" rel="noopener noreferrer nofollow">Enhancv 网站</a>查看。2026 年 12 月 22 日，页面向我们显示的是地区价格：每 3 个月 $27.46。下方的美国价格取自同一页面内置的价目表：每月 $39，每 3 个月 $69，每 6 个月 $99。
 
 | 项目 | Enhancv | ClearHire | Enhancv 来源页面 |
 | --- | --- | --- | --- |
@@ -40,8 +40,8 @@ Enhancv 重视设计，也帮助您撰写内容：它提供实时文字建议，
 | --- | --- | --- | --- |
 | Free Plan | 七天 $0 | 有效期七天，带 Enhancv 品牌字样，最多 12 个章节条目 | <a href="https://enhancv.com/pricing/" target="_blank" rel="noopener noreferrer nofollow">enhancv.com/pricing</a> |
 | Pro Quarterly | 每三个月 $69 | 每月折合 $23，每三个月收费；不带品牌字样 | <a href="https://enhancv.com/pricing/" target="_blank" rel="noopener noreferrer nofollow">enhancv.com/pricing</a> |
-| Pro Monthly | 未公开价格 | 页面有该标签，但我们可读取的文字没有金额 | <a href="https://enhancv.com/pricing/" target="_blank" rel="noopener noreferrer nofollow">enhancv.com/pricing</a> |
-| Pro Semiannual | 未公开价格 | 页面有该标签，但我们可读取的文字没有金额 | <a href="https://enhancv.com/pricing/" target="_blank" rel="noopener noreferrer nofollow">enhancv.com/pricing</a> |
+| Pro Monthly | 每月 $39 | 每月收费；不带品牌字样 | <a href="https://enhancv.com/pricing/" target="_blank" rel="noopener noreferrer nofollow">enhancv.com/pricing</a> |
+| Pro Semiannual | 每六个月 $99 | 每月折合 $16.50，每六个月收费；不带品牌字样 | <a href="https://enhancv.com/pricing/" target="_blank" rel="noopener noreferrer nofollow">enhancv.com/pricing</a> |
 
 ClearHire 价格见[付费套餐](/features/paid-plans)。并排比较见 [ClearHire 与 Enhancv](https://clearhire.aoneahsan.com/compare/enhancv)。
 
