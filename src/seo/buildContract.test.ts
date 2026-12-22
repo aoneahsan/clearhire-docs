@@ -145,7 +145,9 @@ describe('the built docs site, as a crawler reads it', () => {
     const main = /<main[\s>][\s\S]*<\/main>/.exec(html)?.[0] ?? '';
     const words = main.replace(/<[^>]+>/g, ' ').split(/\s+/).filter(Boolean).length;
     expect(words).toBeGreaterThan(500);
-    expect(html).toContain(HOME_UPDATED);
+    // the words come from docusaurus.config.ts (customFields.homeUpdatedOn), formatted at build time
+    const updatedOn = new Intl.DateTimeFormat('en-GB', { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' }).format(new Date(`${HOME_UPDATED}T00:00:00Z`));
+    expect(html).toMatch(new RegExp(`<time datetime="?${HOME_UPDATED}"?>${updatedOn}</time>`));
     const links = [...main.matchAll(/<a\b[^>]*>/g)].map(([tag]) => attrOf(tag, 'href'));
     expect(links).toEqual(expect.arrayContaining(['https://clearhire.aoneahsan.com', 'https://clearhire.aoneahsan.com/pricing', 'https://play.google.com/store/apps/details?id=com.aoneahsan.clearhire']));
     expect(new RegExp(`<loc>${ORIGIN}/</loc><lastmod>${HOME_UPDATED}`).test(sitemap)).toBe(true);

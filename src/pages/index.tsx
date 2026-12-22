@@ -122,7 +122,13 @@ const QUESTIONS: readonly { q: string; a: ReactNode }[] = [
   { q: 'Is there an iPhone app?', a: <>No, and there is no date for one. On an iPhone or iPad, open the web app in Safari. The Android app is on Google Play, and both use one account.</> },
 ];
 
-const updatedOn = new Intl.DateTimeFormat('en-GB', { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' }).format(new Date(`${HOME_UPDATED}T00:00:00Z`));
+/** The home's "Last updated" words, formatted at build time in `docusaurus.config.ts` (`customFields.homeUpdatedOn`). */
+function useHomeUpdatedOn(): string {
+  const { siteConfig } = useDocusaurusContext();
+  const words = siteConfig.customFields?.homeUpdatedOn;
+  if (typeof words !== 'string') throw new Error('docusaurus.config.ts: customFields.homeUpdatedOn is missing');
+  return words;
+}
 
 function HomepageAnswer(): ReactNode {
   return (
@@ -225,6 +231,7 @@ function HomepageFeatures(): ReactNode {
 }
 
 function AuthorStrip(): ReactNode {
+  const updatedOn = useHomeUpdatedOn();
   return (
     <section className={styles.authorStrip}>
       <div className="container">

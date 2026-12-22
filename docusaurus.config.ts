@@ -79,6 +79,13 @@ const config: Config = {
 
   url: SITE_URL,
   baseUrl: '/',
+  // The home's "Last updated" words, formatted here at build time. A date formatter started in the browser cost
+  // the home about 25 ms of startup on a throttled phone (2026-12-22, F07); src/pages/index.tsx reads the string.
+  customFields: {
+    homeUpdatedOn: new Intl.DateTimeFormat('en-GB', { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' }).format(
+      new Date(`${HOME_UPDATED}T00:00:00Z`),
+    ),
+  },
   i18n: {
     defaultLocale: 'en',
     locales: PUBLISHED_DOCS_LOCALES,

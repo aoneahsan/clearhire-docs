@@ -3,25 +3,33 @@
 Newest entry first. One section per issue. `live-verified` is ours; `indexed` belongs to Google. This folder is
 excluded from the published site (`docusaurus.config.ts:202`).
 
-## Docs home speed: the first script carries only what every page needs, and the home lays out as it scrolls (SEO-33, SEO-34) · 2026-12-22
+## Docs home speed: the first script carries only what every page needs, and the home lays out as it scrolls (SEO-33, SEO-34) · 2026-12-22 · commit `b641134` (gh-pages `1e4a0a0`)
 
-Status: pending deploy. The live gate on 22 December failed the home: performance 75, TBT 1,278 ms (median of three
+Status: live-verified 2026-12-22. The live home and `/developers/webhooks/` are byte-identical to the build, and so is
+`main.3505dd1b.js`; six pages rendered live at 1440 and 390 with no errors. The live gate passed: SEO and AEO, 0 open,
+0 not run (SEO-13, SEO-33, SEO-34 pass). IndexNow accepted 85 addresses (200). Before: the live gate on 22 December failed the home: performance 75, TBT 1,278 ms (median of three
 mobile Lighthouse runs). New contract "keeps Prism and the ecosystem pages' words out of the first script, and still
 highlights bash and PHP" (runs in `yarn seo:contract`), seen failing on four planted defects: Prism's core put back in
 `main.js`, the developer page's heading in `main.js`, the bash block and the PHP block left plain.
 
 | What was slow (evidence) | Root fix | Proof (local build, median of three mobile Lighthouse runs) | Live proof |
 |---|---|---|---|
-| The home's first layout took in all ~4,000 words: Layout 136 ms of a 180 ms task, unthrottled | `content-visibility: auto` with measured height estimates on the manual below "Start here" (`src/pages/index.module.css`), the band and the footer | after this alone: performance 96, TBT 202 ms | pending deploy |
-| The theme's Prism client module ran prism-react-renderer on every page: 43% of the 509 ms startup script on a 4× throttled phone | `src/plugins/prismWithCodeBlocks.ts` takes it out through `configureWebpack`; the `src/theme/CodeBlock` wrapper calls the theme's `prism-include-languages` with the code; `additionalLanguages` is bash and PHP (PHP blocks were plain text) | `main.js` 599 → 458 KB; Prism is a 133 KB chunk that only Markdown pages load | pending deploy |
-| The ecosystem pages' 42 KB of words loaded with the footer band on every page: 24% of the startup script | the vendored copy split along the app's namespaces: `src/data/ecosystem-common.en.json` (every page) and `src/data/ecosystem-pages.en.json`, read through `src/components/ecosystem/pageData.ts` by `/ecosystem/`, `/ecosystem/<id>/` and `/about-developer/`; the date formatter and the developer links moved with them; the band sorts ids without starting the locale collator | home: performance 100, TBT 29 ms, LCP 1.5 s, CLS 0; accessibility 97, best practices 100, SEO 100 | pending deploy |
+| The home's first layout took in all ~4,000 words: Layout 136 ms of a 180 ms task, unthrottled | `content-visibility: auto` with measured height estimates on the manual below "Start here" (`src/pages/index.module.css`), the band and the footer | after this alone: performance 96, TBT 202 ms | live gate pass |
+| The theme's Prism client module ran prism-react-renderer on every page: 43% of the 509 ms startup script on a 4× throttled phone | `src/plugins/prismWithCodeBlocks.ts` takes it out through `configureWebpack`; the `src/theme/CodeBlock` wrapper calls the theme's `prism-include-languages` with the code; `additionalLanguages` is bash and PHP (PHP blocks were plain text) | `main.js` 599 → 458 KB; Prism is a 133 KB chunk that only Markdown pages load | live gate pass |
+| The ecosystem pages' 42 KB of words loaded with the footer band on every page: 24% of the startup script | the vendored copy split along the app's namespaces: `src/data/ecosystem-common.en.json` (every page) and `src/data/ecosystem-pages.en.json`, read through `src/components/ecosystem/pageData.ts` by `/ecosystem/`, `/ecosystem/<id>/` and `/about-developer/`; the date formatter and the developer links moved with them; the band sorts ids without starting the locale collator | home: performance 100, TBT 29 ms, LCP 1.5 s, CLS 0; accessibility 97, best practices 100, SEO 100 | live gate pass |
+| The home's date words started an `Intl.DateTimeFormat` at import: 117 ms of the throttled startup (live trace, 4× CPU) | Formatted at build time in `docusaurus.config.ts` (`customFields.homeUpdatedOn`); the contract checks the words beside the date, seen failing on a planted "21 Dec 2026" | local: performance 100, TBT 41 ms; the home chunk has no date formatter | pending deploy (next docs release) |
 
 Rendered at 1440 and 390 with no errors: `/`, `/developers/webhooks/`, `/developers/api/`, `/ecosystem/`, `/about-developer/`,
 `/compare/`. A click from `/developers/` to `/developers/api/` renders the bash block highlighted.
 
+Live Lighthouse varies from run to run on the same build: seven mobile runs on 22 December gave TBT 36 to 585 ms
+(performance 85 to 100). The work underneath is the same, a first layout of about 37 ms and main.js's 40 ms compile and
+run (unthrottled); where it lands beside the first paint decides the count. The gate's median passed.
+
 ### Pending
 | Item | Why not done | Who | Next action |
 |---|---|---|---|
+| Live TBT varies run to run (36 to 585 ms) | The date-formatter fix above is not deployed yet | agent | ship it with the next docs release, then run five live Lighthouse runs |
 | Markdown pages: TBT 219 ms on `/features/career-tools/` (no code), 338 ms on `/developers/api/` (performance 96 and 92) | The gate measures the home. Prism still loads with every Markdown page, because MDX's component map imports the code block; the rest is Docusaurus hydrating the page | agent | profile a doc page's hydration, then load the code block only on pages with code |
 
 ## Comparison guides: the last six read again, and the index's dates · 2026-12-22
@@ -207,5 +215,12 @@ yarn build && yarn seo:contract                                     # all passed
 
 - IndexNow: 85 addresses, 200
 - Google sitemap: sc-domain:clearhire-docs.aoneahsan.com, 204
+- Bing API: not sent, no key (IndexNow covers Bing)
+- Yandex API: not sent, no token (IndexNow covers Yandex)
+
+### 2026-12-22 · seo-submit · docs
+
+- IndexNow: 85 addresses, 200
+- Google sitemap: not sent, no service account
 - Bing API: not sent, no key (IndexNow covers Bing)
 - Yandex API: not sent, no token (IndexNow covers Yandex)
