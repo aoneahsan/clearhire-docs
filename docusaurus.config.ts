@@ -66,6 +66,14 @@ const outbound = (label: string, href: string): { label: string; href: string; r
 const BLOG_DIR = fileURLToPath(new URL('./blog', import.meta.url));
 const HAS_POSTS = existsSync(BLOG_DIR) && readdirSync(BLOG_DIR).some((name) => /\.mdx?$/.test(name));
 
+// Page counting. The ID comes from a git-ignored `.env` (see `.env.example`); without one nothing is counted.
+try {
+  process.loadEnvFile('.env');
+} catch {
+  // no .env: the site builds without page counting
+}
+const gaMeasurementId = process.env.GA_MEASUREMENT_ID?.trim() ?? '';
+
 const config: Config = {
   future: {
     v4: true,
@@ -82,6 +90,7 @@ const config: Config = {
   // The home's "Last updated" words, formatted here at build time. A date formatter started in the browser cost
   // the home about 25 ms of startup on a throttled phone (2026-12-22, F07); src/pages/index.tsx reads the string.
   customFields: {
+    pageCount: { id: gaMeasurementId },
     homeUpdatedOn: new Intl.DateTimeFormat('en-GB', { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' }).format(
       new Date(`${HOME_UPDATED}T00:00:00Z`),
     ),
@@ -261,6 +270,8 @@ const config: Config = {
       },
     ],
   ],
+
+  clientModules: ['./src/clientModules/pageCount.ts'],
 
   presets: [
     [
