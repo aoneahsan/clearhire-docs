@@ -17,7 +17,7 @@ export const OWN_REL = 'noopener';
 export const THIRD_PARTY_REL = 'nofollow noopener noreferrer';
 
 /** Our two domains: every subdomain of either is ours. */
-const OWN_DOMAINS = ['aoneahsan.com', 'zaions.com'] as const;
+const OWN_DOMAINS = ['aoneahsan.com', 'zaions.com', 'lifewellapp.com', 'playrentparty.com', 'nativeupdate.com', 'emporacommerce.com'] as const;
 
 /** Our pages on hosts we share with everyone else. */
 const OWN_PATHS: Readonly<Record<string, RegExp>> = {
