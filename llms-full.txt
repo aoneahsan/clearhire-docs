@@ -90,6 +90,14 @@ feature pages .
 
 ## Current release
 
+### On the web, 25 December 2026
+
+- Deleting your account works again. From 12 September it failed for anybody
+with a skill, a link, a school or an application on their account.
+
+- More goes with it. Your photo, your portfolio covers and the roles companies confirmed are deleted too. What the
+other person wrote to you stays with them, whoever started the conversation.
+
 ### 2.15.0 — the rebuild
 
 The rebuild reached Google Play as version 2.15.0 on 27 October 2026, and the web app serves the same
@@ -2953,11 +2961,11 @@ data export and deletion .
 
 ### What happens if account deletion stops partway?
 
-Deletion runs in three steps, in this order: your uploaded files, then the account and
-data due for deletion, then signing you out on this device. If a file step fails, some files may already be gone,
-but your account remains so you can retry. The database step either completes or does nothing. If a step fails,
-the data deletion page names it, offers Retry the deletion , and gives an address to email so it can be
-finished by hand.
+Deletion runs in three steps: your uploaded files, the account and data due for deletion, and signing you out on this
+device. If a file step fails, some files may already be gone, but your account remains so you can retry. The database
+step either completes or does nothing. If a step fails, the data deletion page names it, offers Retry the deletion ,
+and gives an address to email so it can be finished by hand. If no answer comes back at all, reload the page: if you are
+still signed in, the account still exists and you can start again.
 
 ## Other apps
 
@@ -3430,7 +3438,7 @@ no anonymous route for a company to write about an individual.
 - You may reply once , privately in the same way, and then the exchange closes.
 
 - You cannot remove it. It is the company’s account of working together, as a countersignature is its account of
-the dates. Deleting your account removes it from ClearHire; the company keeps its own copy.
+the dates. Deleting your account deletes it, for you and for the company.
 
 Most companies never write one, because nothing prompts them to. An empty list says nothing about you.
 
@@ -3471,8 +3479,8 @@ the company’s side of both.
 ### What happens to reviews when I delete my account?
 
 Company reviews you wrote stay on the company page with their replies, but no longer link to your account. Reviews
-a company wrote about you are deleted from ClearHire; the company may keep its own record. Data export and deletion covers the
-rest of what deletion removes.
+a company wrote about you are deleted with your account. Data export and deletion
+covers the rest of what deletion removes.
 
 Built and maintained by the ClearHire team — aoneahsan.com (opens in a new tab) · GitHub (opens in a new tab) .
 
@@ -3549,8 +3557,8 @@ profile. In DOCX the mark becomes the words “Countersigned by”, the company 
 - A company can dispute a record it countersigned. That flags the record and shows both positions. You are told by
 email and in the app, with the reason given. It cannot delete its confirmation silently.
 
-- You can delete any record that is not countersigned. Deleting a countersigned one removes it from your profile,
-and the company keeps its own copy of what it confirmed.
+- You can delete a record until a company confirms it. Cancel an open request first. A countersigned record can’t be
+deleted on its own; it goes with your account .
 
 The app’s guide, how employment verification works (opens in a new tab) , sets out
 what the company is asked and what a confirmation asserts, in the words of the terms.
@@ -3624,9 +3632,10 @@ application tracking .
 
 Answering a verification request is free. Whoever handles your registered address, or a named person on your domain,
 checks three fields against your own records and chooses one of three answers: confirm it, send a correction when the
-dates or title are wrong, or decline. A confirmation shows your name and job title on the record permanently. You have
-seven days to answer a request; when you start a record about someone, they have three. You can later dispute a record
-you countersigned, which shows both positions, but you cannot delete it.
+dates or title are wrong, or decline. A confirmation shows your name and job title on the record for as long as the
+record exists. You have seven days to answer a request; when you start a record about someone, they have three. You can
+later dispute a record you countersigned, which shows both positions, but you cannot delete it. When the person deletes
+their ClearHire account, the record is deleted with it.
 Employment verification covers both sides.
 
 Reviews follow the same records. A person can review a company that countersigned their role, and the company can
@@ -4362,8 +4371,8 @@ Yes. The order you set is the order your public page and every resume start from
 
 ### What happens to my profile when I delete my account?
 
-It goes with the account. A company’s copy of a role it countersigned stays with the company as its own record.
-Export first if you want a copy: data export and deletion .
+It goes with the account, and so do the roles companies countersigned, for you and for the company. Export first if you
+want a copy: data export and deletion .
 
 Built and maintained by the ClearHire team — aoneahsan.com (opens in a new tab) · GitHub (opens in a new tab) .
 
@@ -4854,9 +4863,9 @@ Source: https://clearhire-docs.aoneahsan.com/guides/data-export-and-deletion/
 
 To leave ClearHire with your data, export first and delete second. The export is built in your browser at
 /settings/export , as one JSON file or a readable folder of CSV files, and it deletes nothing. Deletion takes effect
-immediately and runs in three steps: your uploaded files, then your account and the data due for deletion, then signing you out.
-Nothing can be recovered afterwards. If you only want to stop being findable, turning off your public profile and your
-published resume links does that, and can be undone.
+immediately and runs in three steps: your uploaded files, your account and the data due for deletion, and signing you
+out. Nothing can be recovered afterwards. If you only want to stop being findable, turning off your public profile and
+your published resume links does that, and can be undone.
 
 ## Export your data
 
@@ -4902,27 +4911,28 @@ without a link to your account, so nobody can tell which ones were yours.
 
 ## Delete your account
 
-There are two ways in, and both run the same deletion:
+Open Settings , go to Danger zone , and press Delete my account . That takes you to the
+data deletion page (opens in a new tab) , which you can also open directly. The page asks you
+to sign in, so it knows the account is yours, lists what will be destroyed, and says what stays with your name removed.
+Type DELETE , press Delete my account , and confirm with Delete everything .
 
-- Settings → Danger zone → Delete my account. Type DELETE to confirm, then press Delete permanently .
+Deletion then runs in three steps. The page lists them and says how each one ended:
 
-- The data deletion page (opens in a new tab) in the app. It asks you to sign in, so
-it knows the account is yours, lists what will be destroyed, and asks you to type DELETE before the button works.
+- Uploaded files. Photos of an identity document, photos you sent with a dispute, and Speak recordings go first. If
+this step fails, some may already be gone, but your account remains so you can retry.
 
-Deletion then runs in three steps, in this order. The data deletion page shows each one while it runs:
-
-- Uploaded files. If this step fails, some files may already be gone, but your account remains so you can retry.
-
-- The account and data due for deletion. This step either completes or does nothing. If it fails, your uploaded files
-are gone and everything else is untouched.
+- The account and data due for deletion. This step either completes or does nothing. If it fails, the files from
+step 1 are gone and everything else is untouched. Once it completes, your profile photo, your portfolio covers and any
+document still attached to an employment request go too. A file that can’t be deleted at once is tried again until it
+is gone.
 
 - Signed out on this device.
 
 If either deletion step fails, the account still exists and you are still signed in. On the data deletion page, Retry the
 deletion runs it again, and if it fails a second time the page gives an address to email, and the deletion is
-completed by hand. Lost access to your
-Google account? The deletion page has Email a deletion request under If you cannot sign in ; expect to be asked
-something only the account holder would know.
+completed by hand. If the request was turned away before the deletion began, the page says so: nothing was deleted, and
+you can try again in a minute. Lost access to your Google account? The deletion page has Email a deletion request
+under If you cannot sign in ; expect to be asked something only the account holder would know.
 
 ## What deletion keeps
 
@@ -4931,14 +4941,22 @@ something only the account holder would know.
 - Company reviews stay without a link to your account. Deleting an account cannot erase an employer’s review
 history; remove a specific review before deleting the account if you want its text gone.
 
+- A resume template you submitted stays in the library if it was approved. One still waiting, or turned down, goes with
+your account.
+
 - Two audit record types survive your account: identity-verification disputes, kept as a fraud-prevention record for up
-to 2 years, and abuse and message reports, kept as a moderation record. Neither contains your profile.
+to 2 years, and abuse and message reports, kept as a moderation record. Neither contains your profile, and a report
+you made no longer names you.
 
-- A company’s own record. A company that countersigned one of your roles keeps its own record of what it
-confirmed, in its own systems. ClearHire cannot reach into a former employer’s files.
+- What our staff did with your account, and when, stays in our own log for 24 months, without your name, your email
+address or what was changed.
 
-- Other people’s messages. Your side of every thread is deleted. What the other person wrote stays with their
-account.
+- Not the roles companies countersigned. They are deleted with your account, for you and for the company. ClearHire
+cannot reach into a former employer’s own files.
+
+- Other people’s messages. Your side of every thread is deleted, whoever started it. What the other person wrote stays
+with their account. A thread in which you wrote every message goes too. If you wrote for a company, its name stays on
+the thread.
 
 The privacy summary lists what ClearHire stores and which providers are involved. The binding retention
 rules are in the app’s privacy policy at clearhire.aoneahsan.com/privacy (opens in a new tab) .
@@ -4967,7 +4985,9 @@ No. Taking a copy deletes nothing, no link stops working, and no company loses t
 ### What happens if deletion stops partway?
 
 The data deletion page names the step that failed. Some files may already be gone, but the account remains if a
-deletion step fails, and the database step is all or nothing. The ClearHire FAQ has the short version.
+deletion step fails, and the database step is all or nothing. If no answer comes back at all, the page can’t say how far
+the deletion got. Reload it: if you are still signed in, the account still exists and you can start again. The
+ClearHire FAQ has the short version.
 
 Built and maintained by the ClearHire team — aoneahsan.com (opens in a new tab) · GitHub (opens in a new tab) .
 
@@ -5244,9 +5264,8 @@ These help the app function, understand usage, and stay reliable. ClearHire does
 Employment verification involves two parties: you and the company you ask. The
 person answering sees the one role you asked about, your note and any document you attached, and nothing else on your
 profile. The document is deleted when the request closes. A confirmation records the confirmer's name, job title and
-the date on your role, and the company keeps its own copy of what it confirmed, which stays with the company even if
-you later delete your account. A request that expires or is declined stays between you and that company, and is never
-shown to employers in talent search.
+the date on your role. Delete your account and the confirmation is deleted with it, for you and for the company. A
+request that expires or is declined stays between you and that company, and is never shown to employers in talent search.
 
 ## First-party promotions only
 
@@ -5259,8 +5278,9 @@ The analytics providers listed above run for everyone, whatever promotions you s
 - Export your account at /settings/export , as one JSON file or a readable folder of CSV files. Building it
 deletes nothing, and it works on every plan.
 
-- Delete your account in three steps, in order, the moment you confirm: your uploaded files, then the account and
-data due for deletion, then signing you out. The deleted account cannot be restored; the retention rules in the linked in-app privacy policy still apply.
+- Delete your account in three steps, the moment you confirm: your uploaded files, the account and data due for
+deletion, and signing you out. The deleted account cannot be restored; the retention rules in the linked in-app privacy
+policy still apply.
 
 - Stop being findable without deleting anything by turning off your public profile and your published resume links.
 
@@ -5279,7 +5299,8 @@ No. ClearHire uses no third-party ad networks and shows only first-party promoti
 
 ### Where are my uploaded files stored?
 
-Uploaded files are stored in FilesHub. Other data (profile, resumes, applications, reviews) is stored in the Supabase database.
+Uploaded files are stored in FilesHub. A profile photo or a portfolio cover you replace or remove is deleted there too.
+Other data (profile, resumes, applications, reviews) is stored in the Supabase database.
 
 ### Does ClearHire send my resume to an AI provider?
 
@@ -5292,8 +5313,9 @@ deleted when the request closes. See employment verification .
 
 ### How do I remove my data?
 
-Use Settings → Danger zone → Delete my account . It runs in three steps the moment you confirm, and cannot be undone. Export first if you want a
-copy: data export and deletion .
+Use Settings → Danger zone → Delete my account . It opens the data deletion page, where the deletion runs in three
+steps the moment you confirm, and cannot be undone. Export first if you want a copy:
+data export and deletion .
 
 Built and maintained by the ClearHire team — aoneahsan.com (opens in a new tab) · GitHub (opens in a new tab) .
 
