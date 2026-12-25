@@ -66,9 +66,8 @@ These help the app function, understand usage, and stay reliable. ClearHire does
 [Employment verification](/features/employment-verification) involves two parties: you and the company you ask. The
 person answering sees the one role you asked about, your note and any document you attached, and nothing else on your
 profile. The document is deleted when the request closes. A confirmation records the confirmer's name, job title and
-the date on your role, and the company keeps its own copy of what it confirmed, which stays with the company even if
-you later delete your account. A request that expires or is declined stays between you and that company, and is never
-shown to employers in talent search.
+the date on your role. Delete your account and the confirmation is deleted with it, for you and for the company. A
+request that expires or is declined stays between you and that company, and is never shown to employers in talent search.
 
 ## First-party promotions only
 
@@ -80,8 +79,9 @@ The analytics providers listed above run for everyone, whatever promotions you s
 
 - **Export** your account at `/settings/export`, as one JSON file or a readable folder of CSV files. Building it
   deletes nothing, and it works on every plan.
-- **Delete** your account in three steps, in order, the moment you confirm: your uploaded files, then the account and
-  data due for deletion, then signing you out. The deleted account cannot be restored; the retention rules in the linked in-app privacy policy still apply.
+- **Delete** your account in three steps, the moment you confirm: your uploaded files, the account and data due for
+  deletion, and signing you out. The deleted account cannot be restored; the retention rules in the linked in-app privacy
+  policy still apply.
 - **Stop being findable** without deleting anything by turning off your public profile and your published resume links.
 
 What the export holds and leaves out, and the deletion steps in full, are in
@@ -96,7 +96,8 @@ No. This is a plain-language summary. The official, binding policy is in-app at 
 No. ClearHire uses no third-party ad networks and shows only first-party promotions for the developer's own apps.
 
 ### Where are my uploaded files stored?
-Uploaded files are stored in FilesHub. Other data (profile, resumes, applications, reviews) is stored in the Supabase database.
+Uploaded files are stored in FilesHub. A profile photo or a portfolio cover you replace or remove is deleted there too.
+Other data (profile, resumes, applications, reviews) is stored in the Supabase database.
 
 ### Does ClearHire send my resume to an AI provider?
 Only when you run an AI tool. Resume review and job match send that text to Anthropic, or to OpenAI when Anthropic is unavailable or you use your own OpenAI key. Anthropic does not train its models on it, and OpenAI does not train on API requests. The result is kept until you delete the resume it ran on, or your account.
@@ -106,7 +107,8 @@ The one role you asked about, your note and any document you attached, to the pe
 deleted when the request closes. See [employment verification](/features/employment-verification).
 
 ### How do I remove my data?
-Use **Settings → Danger zone → Delete my account**. It runs in three steps the moment you confirm, and cannot be undone. Export first if you want a
-copy: [data export and deletion](/guides/data-export-and-deletion).
+Use **Settings → Danger zone → Delete my account**. It opens the data deletion page, where the deletion runs in three
+steps the moment you confirm, and cannot be undone. Export first if you want a copy:
+[data export and deletion](/guides/data-export-and-deletion).
 
 > Built and maintained by [the ClearHire team](/about-the-author) — [aoneahsan.com](https://aoneahsan.com) · [GitHub](https://github.com/aoneahsan).

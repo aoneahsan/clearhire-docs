@@ -69,7 +69,7 @@ for your degree or your languages, so ClearHire does not ask them to.
 Yes. The order you set is the order your public page and every resume start from.
 
 ### What happens to my profile when I delete my account?
-It goes with the account. A company’s copy of a role it countersigned stays with the company as its own record.
-Export first if you want a copy: [data export and deletion](/guides/data-export-and-deletion).
+It goes with the account, and so do the roles companies countersigned, for you and for the company. Export first if you
+want a copy: [data export and deletion](/guides/data-export-and-deletion).
 
 > Built and maintained by [the ClearHire team](/about-the-author) — [aoneahsan.com](https://aoneahsan.com) · [GitHub](https://github.com/aoneahsan).

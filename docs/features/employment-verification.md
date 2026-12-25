@@ -73,8 +73,8 @@ you a favour.
   profile. In DOCX the mark becomes the words “Countersigned by”, the company and the date.
 - **A company can dispute a record it countersigned.** That flags the record and shows both positions. You are told by
   email and in the app, with the reason given. It cannot delete its confirmation silently.
-- **You can delete any record that is not countersigned.** Deleting a countersigned one removes it from your profile,
-  and the company keeps its own copy of what it confirmed.
+- **You can delete a record until a company confirms it.** Cancel an open request first. A countersigned record can’t be
+  deleted on its own; it goes [with your account](/guides/data-export-and-deletion).
 
 The app’s guide, [how employment verification works](https://clearhire.aoneahsan.com/help/verification), sets out
 what the company is asked and what a confirmation asserts, in the words of the terms.

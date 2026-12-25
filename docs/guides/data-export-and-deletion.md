@@ -10,9 +10,9 @@ sidebar_label: Data Export & Deletion
 
 To leave ClearHire with your data, export first and delete second. The export is built in your browser at
 `/settings/export`, as one JSON file or a readable folder of CSV files, and it deletes nothing. Deletion takes effect
-immediately and runs in three steps: your uploaded files, then your account and the data due for deletion, then signing you out.
-Nothing can be recovered afterwards. If you only want to stop being findable, turning off your public profile and your
-published resume links does that, and can be undone.
+immediately and runs in three steps: your uploaded files, your account and the data due for deletion, and signing you
+out. Nothing can be recovered afterwards. If you only want to stop being findable, turning off your public profile and
+your published resume links does that, and can be undone.
 
 ## Export your data
 
@@ -52,36 +52,44 @@ from those screens before you delete.
 
 ## Delete your account
 
-There are two ways in, and both run the same deletion:
+Open **Settings**, go to **Danger zone**, and press **Delete my account**. That takes you to the
+[data deletion page](https://clearhire.aoneahsan.com/data-deletion), which you can also open directly. The page asks you
+to sign in, so it knows the account is yours, lists what will be destroyed, and says what stays with your name removed.
+Type `DELETE`, press **Delete my account**, and confirm with **Delete everything**.
 
-- **Settings → Danger zone → Delete my account.** Type `DELETE` to confirm, then press **Delete permanently**.
-- **The [data deletion page](https://clearhire.aoneahsan.com/data-deletion)** in the app. It asks you to sign in, so
-  it knows the account is yours, lists what will be destroyed, and asks you to type `DELETE` before the button works.
+Deletion then runs in three steps. The page lists them and says how each one ended:
 
-Deletion then runs in three steps, in this order. The data deletion page shows each one while it runs:
-
-1. **Uploaded files.** If this step fails, some files may already be gone, but your account remains so you can retry.
-2. **The account and data due for deletion.** This step either completes or does nothing. If it fails, your uploaded files
-   are gone and everything else is untouched.
+1. **Uploaded files.** Photos of an identity document, photos you sent with a dispute, and Speak recordings go first. If
+   this step fails, some may already be gone, but your account remains so you can retry.
+2. **The account and data due for deletion.** This step either completes or does nothing. If it fails, the files from
+   step 1 are gone and everything else is untouched. Once it completes, your profile photo, your portfolio covers and any
+   document still attached to an employment request go too. A file that can’t be deleted at once is tried again until it
+   is gone.
 3. **Signed out on this device.**
 
 If either deletion step fails, the account still exists and you are still signed in. On the data deletion page, **Retry the
 deletion** runs it again, and if it fails a second time the page gives an address to email, and the deletion is
-completed by hand. Lost access to your
-Google account? The deletion page has **Email a deletion request** under *If you cannot sign in*; expect to be asked
-something only the account holder would know.
+completed by hand. If the request was turned away before the deletion began, the page says so: nothing was deleted, and
+you can try again in a minute. Lost access to your Google account? The deletion page has **Email a deletion request**
+under *If you cannot sign in*; expect to be asked something only the account holder would know.
 
 ## What deletion keeps
 
 - **Forum posts and comments** stay, with the author shown as “Deleted user”. Removing them would strand every reply.
 - **Company reviews** stay without a link to your account. Deleting an account cannot erase an employer’s review
   history; remove a specific review before deleting the account if you want its text gone.
+- **A resume template you submitted** stays in the library if it was approved. One still waiting, or turned down, goes with
+  your account.
 - **Two audit record types survive your account:** identity-verification disputes, kept as a fraud-prevention record for up
-  to 2 years, and abuse and message reports, kept as a moderation record. Neither contains your profile.
-- **A company’s own record.** A company that countersigned one of your roles keeps its own record of what it
-  confirmed, in its own systems. ClearHire cannot reach into a former employer’s files.
-- **Other people’s messages.** Your side of every thread is deleted. What the other person wrote stays with their
-  account.
+  to 2 years, and abuse and message reports, kept as a moderation record. Neither contains your profile, and a report
+  you made no longer names you.
+- **What our staff did with your account,** and when, stays in our own log for 24 months, without your name, your email
+  address or what was changed.
+- **Not the roles companies countersigned.** They are deleted with your account, for you and for the company. ClearHire
+  cannot reach into a former employer’s own files.
+- **Other people’s messages.** Your side of every thread is deleted, whoever started it. What the other person wrote stays
+  with their account. A thread in which you wrote every message goes too. If you wrote for a company, its name stays on
+  the thread.
 
 The [privacy summary](/privacy) lists what ClearHire stores and which providers are involved. The binding retention
 rules are in the app’s privacy policy at [clearhire.aoneahsan.com/privacy](https://clearhire.aoneahsan.com/privacy).
@@ -105,6 +113,8 @@ No. Taking a copy deletes nothing, no link stops working, and no company loses t
 
 ### What happens if deletion stops partway?
 The data deletion page names the step that failed. Some files may already be gone, but the account remains if a
-deletion step fails, and the database step is all or nothing. The [ClearHire FAQ](/faq) has the short version.
+deletion step fails, and the database step is all or nothing. If no answer comes back at all, the page can’t say how far
+the deletion got. Reload it: if you are still signed in, the account still exists and you can start again. The
+[ClearHire FAQ](/faq) has the short version.
 
 > Built and maintained by [the ClearHire team](/about-the-author) — [aoneahsan.com](https://aoneahsan.com) · [GitHub](https://github.com/aoneahsan).

@@ -71,7 +71,7 @@ apply to. Only you and the company that wrote it can read it.
 - **It cannot be edited** once sent. You are told when one arrives, never while it is being written.
 - **You may reply once**, privately in the same way, and then the exchange closes.
 - **You cannot remove it.** It is the company’s account of working together, as a countersignature is its account of
-  the dates. Deleting your account removes it from ClearHire; the company keeps its own copy.
+  the dates. Deleting your account deletes it, for you and for the company.
 
 Most companies never write one, because nothing prompts them to. An empty list says nothing about you.
 
@@ -107,7 +107,7 @@ the company’s side of both.
 
 ### What happens to reviews when I delete my account?
 Company reviews you wrote stay on the company page with their replies, but no longer link to your account. Reviews
-a company wrote about you are deleted from ClearHire; the company may keep its own record. [Data export and deletion](/guides/data-export-and-deletion) covers the
-rest of what deletion removes.
+a company wrote about you are deleted with your account. [Data export and deletion](/guides/data-export-and-deletion)
+covers the rest of what deletion removes.
 
 > Built and maintained by [the ClearHire team](/about-the-author) — [aoneahsan.com](https://aoneahsan.com) · [GitHub](https://github.com/aoneahsan).

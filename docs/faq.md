@@ -55,11 +55,11 @@ you can make it; no admin screen offers it. What the file covers is listed in
 [data export and deletion](/guides/data-export-and-deletion).
 
 ### What happens if account deletion stops partway?
-Deletion runs in three steps, in this order: your uploaded files, then the account and
-data due for deletion, then signing you out on this device. If a file step fails, some files may already be gone,
-but your account remains so you can retry. The database step either completes or does nothing. If a step fails,
-the data deletion page names it, offers **Retry the deletion**, and gives an address to email so it can be
-finished by hand.
+Deletion runs in three steps: your uploaded files, the account and data due for deletion, and signing you out on this
+device. If a file step fails, some files may already be gone, but your account remains so you can retry. The database
+step either completes or does nothing. If a step fails, the data deletion page names it, offers **Retry the deletion**,
+and gives an address to email so it can be finished by hand. If no answer comes back at all, reload the page: if you are
+still signed in, the account still exists and you can start again.
 
 ## Other apps
 

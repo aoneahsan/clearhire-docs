@@ -16,6 +16,13 @@ iOS app or a browser extension. For how any single feature works, follow the lin
 
 ## Current release
 
+### On the web, 25 December 2026
+
+- **[Deleting your account](/guides/data-export-and-deletion) works again.** From 12 September it failed for anybody
+  with a skill, a link, a school or an application on their account.
+- **More goes with it.** Your photo, your portfolio covers and the roles companies confirmed are deleted too. What the
+  other person wrote to you stays with them, whoever started the conversation.
+
 ### 2.15.0 — the rebuild
 
 The rebuild reached Google Play as version 2.15.0 on 27 October 2026, and the web app serves the same

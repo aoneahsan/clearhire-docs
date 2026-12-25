@@ -20,10 +20,13 @@ interface View {
 
 const {id = '', sendsFirstView = false} = (siteConfig.customFields?.pageCount ?? {}) as Settings;
 const FIRST_TOUCH = ['pointerdown', 'keydown', 'wheel', 'touchstart'] as const;
-const host = (ExecutionEnvironment.canUseDOM ? window : {}) as unknown as Record<string, unknown> & {
-  dataLayer?: IArguments[];
-  gtag?: (...args: unknown[]) => void;
-};
+declare global {
+  interface Window {
+    dataLayer?: IArguments[];
+    gtag?: (...args: unknown[]) => void;
+    [off: `ga-disable-${string}`]: boolean | undefined;
+  }
+}
 
 let waiting: View[] = [];
 let touched = false;
@@ -36,22 +39,21 @@ function showsSearch(): boolean {
 }
 
 function send(view: View): void {
-  host.gtag?.('set', {page_location: view.page_location});
-  host.gtag?.('event', 'page_view', view);
+  window.gtag?.('set', {page_location: view.page_location});
+  window.gtag?.('event', 'page_view', view);
 }
 
 function start(): void {
   if (started || !touched || waiting.length === 0) return;
   if (showsSearch()) return;
   started = true;
-  const layer = (host.dataLayer ??= []);
+  const layer = (window.dataLayer ??= []);
   // gtag.js reads `arguments` objects and passes over a plain array in silence.
-  host.gtag = function gtag() {
-    // eslint-disable-next-line prefer-rest-params
+  window.gtag = function gtag() {
     layer.push(arguments);
   };
-  host.gtag('js', new Date());
-  host.gtag('config', id, {
+  window.gtag('js', new Date());
+  window.gtag('config', id, {
     send_page_view: false,
     anonymize_ip: true,
     page_location: window.location.origin + window.location.pathname,
@@ -79,7 +81,7 @@ export function onRouteDidUpdate({location, previousLocation}: {
   previousLocation: {pathname: string} | null;
 }): void {
   if (id === '') return;
-  host[`ga-disable-${id}`] = showsSearch();
+  window[`ga-disable-${id}`] = showsSearch();
   if (previousLocation?.pathname === location.pathname || showsSearch()) return;
   // The new page's title is in place a moment after the route changes.
   window.setTimeout(() => {

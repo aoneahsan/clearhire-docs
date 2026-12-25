@@ -42,9 +42,10 @@ for anyone who asks for stated pay. Applicants move through the same 12 stages c
 
 Answering a verification request is free. Whoever handles your registered address, or a named person on your domain,
 checks three fields against your own records and chooses one of three answers: confirm it, send a correction when the
-dates or title are wrong, or decline. A confirmation shows your name and job title on the record permanently. You have
-seven days to answer a request; when you start a record about someone, they have three. You can later dispute a record
-you countersigned, which shows both positions, but you cannot delete it.
+dates or title are wrong, or decline. A confirmation shows your name and job title on the record for as long as the
+record exists. You have seven days to answer a request; when you start a record about someone, they have three. You can
+later dispute a record you countersigned, which shows both positions, but you cannot delete it. When the person deletes
+their ClearHire account, the record is deleted with it.
 [Employment verification](/features/employment-verification) covers both sides.
 
 Reviews follow the same records. A person can review a company that countersigned their role, and the company can
