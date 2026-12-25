@@ -276,7 +276,7 @@
         },
         {
           "q": "Where does it run?",
-          "a": "Inside WordPress with WooCommerce, with its dashboard and details at empora.aoneahsan.com."
+          "a": "Inside WordPress with WooCommerce, with its dashboard and details at emporacommerce.com."
         }
       ],
       "facts": "Facts from the Zaions product record: WooCommerce store modules in one WordPress plugin, a merchant choosing which modules to switch on, and a web dashboard for licences and optional store connections."
@@ -396,7 +396,7 @@
         },
         {
           "q": "Where can a developer get it?",
-          "a": "From npm, as native-update, with the service and its documentation at nativeupdate.aoneahsan.com."
+          "a": "From npm, as native-update, with the service and its documentation at nativeupdate.com."
         }
       ],
       "facts": "Facts from the Zaions product record: Capacitor app updates without the store wait, live over-the-air bundle updates, in-app store-update and review prompts, and updates from the hosted service or from your own server that implements the documented HTTP contract."
