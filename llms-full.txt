@@ -2301,7 +2301,7 @@ When What happens You signed in under 10 minutes ago The key shows, and hides ag
 
 Staying signed in for weeks is convenient, and it is also exactly what a laptop left open in a shared office
 looks like. A fresh sign-in is the proof that the person asking is you. A key is never sent by email, and a
-browser you ticked Remember this browser for 7 days on still asks for the code before it shows one.
+browser you ticked Remember this browser for 30 days on still asks for the code before it shows one.
 
 ## What do the scopes mean?
 
@@ -2375,7 +2375,7 @@ Every code is listed in the OpenAPI file .
 Built and maintained by the ClearHire team — aoneahsan.com (opens in a new tab) · GitHub (opens in a new tab) .
 
 Edit this page
-Last updated on Dec 4, 2026 by The ClearHire team
+Last updated on Dec 29, 2026 by The ClearHire team
 
 ---
 
@@ -2681,10 +2681,10 @@ wiped or replaced. Download them, or copy them somewhere that is not your phone.
 
 ## What does "Remember this browser" do?
 
-After you enter a code, the sign-in screen offers to remember this browser for 7 days . It starts unticked,
+After you enter a code, the sign-in screen offers to remember this browser for 30 days . It starts unticked,
 and stays that way unless you tick it.
 
-You leave it Next time you sign in Unticked ClearHire asks for a code again Ticked This browser on this device skips the code for 7 days. Any other browser or device still asks
+You leave it Next time you sign in Unticked ClearHire asks for a code again Ticked This browser on this device skips the code for 30 days. Any other browser or device still asks
 
 Signing out ends it for that browser, and turning two-step sign-in off forgets every remembered browser.
 Settings → Security lists each one with when it was remembered and when that runs out, and lets you forget
@@ -2716,7 +2716,7 @@ does not count there.
 Built and maintained by the ClearHire team — aoneahsan.com (opens in a new tab) · GitHub (opens in a new tab) .
 
 Edit this page
-Last updated on Nov 20, 2026 by The ClearHire team
+Last updated on Dec 29, 2026 by The ClearHire team
 
 ---
 
