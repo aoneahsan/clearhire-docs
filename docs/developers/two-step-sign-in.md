@@ -1,12 +1,12 @@
 ---
 id: two-step-sign-in
 title: "Two-Step Sign-In for Your ClearHire Account Explained"
-description: "ClearHire two-step sign-in uses an authenticator app and single-use recovery codes, can remember a browser for 7 days, and is required of every admin account."
+description: "ClearHire two-step sign-in uses an authenticator app and single-use recovery codes, can remember a browser for 30 days, and is required of every admin account."
 slug: /developers/two-step-sign-in
 sidebar_label: Two-step sign-in
 keywords: [clearhire two-step sign-in, two-factor authentication, authenticator app, recovery codes]
 last_update:
-  date: 2026-11-20
+  date: 2026-12-29
   author: The ClearHire team
 ---
 
@@ -35,13 +35,13 @@ wiped or replaced. Download them, or copy them somewhere that is not your phone.
 
 ## What does "Remember this browser" do?
 
-After you enter a code, the sign-in screen offers to **remember this browser for 7 days**. It starts unticked,
+After you enter a code, the sign-in screen offers to **remember this browser for 30 days**. It starts unticked,
 and stays that way unless you tick it.
 
 | You leave it | Next time you sign in |
 |---|---|
 | Unticked | ClearHire asks for a code again |
-| Ticked | This browser on this device skips the code for 7 days. Any other browser or device still asks |
+| Ticked | This browser on this device skips the code for 30 days. Any other browser or device still asks |
 
 Signing out ends it for that browser, and turning two-step sign-in off forgets every remembered browser.
 **Settings → Security** lists each one with when it was remembered and when that runs out, and lets you forget

@@ -1,12 +1,12 @@
 ---
 id: two-step-sign-in
 title: "Comprendre la connexion en deux étapes de votre compte ClearHire"
-description: "La connexion en deux étapes de ClearHire utilise une application d’authentification et des codes de secours à usage unique. Elle peut mémoriser un navigateur pendant 7 jours et est obligatoire pour les administrateurs."
+description: "La connexion en deux étapes de ClearHire utilise une application d’authentification et des codes de secours à usage unique. Elle peut mémoriser un navigateur pendant 30 jours et est obligatoire pour les administrateurs."
 slug: /developers/two-step-sign-in
 sidebar_label: Connexion en deux étapes
 keywords: [clearhire two-step sign-in, two-factor authentication, authenticator app, recovery codes]
 last_update:
-  date: 2026-11-20
+  date: 2026-12-29
   author: L’équipe ClearHire
 ---
 
@@ -30,12 +30,12 @@ Après votre connexion avec Google, la connexion en deux étapes demande un code
 
 ## Que fait « Mémoriser ce navigateur » ?
 
-Après la saisie du code, l’écran de connexion propose de **mémoriser ce navigateur pendant 7 jours**. La case est décochée par défaut et le reste jusqu’à ce que vous la cochiez.
+Après la saisie du code, l’écran de connexion propose de **mémoriser ce navigateur pendant 30 jours**. La case est décochée par défaut et le reste jusqu’à ce que vous la cochiez.
 
 | Votre choix | À la prochaine connexion |
 |---|---|
 | Case décochée | ClearHire demande de nouveau un code |
-| Case cochée | Ce navigateur sur cet appareil n’exige pas de code pendant 7 jours. Les autres navigateurs et appareils continuent de le demander |
+| Case cochée | Ce navigateur sur cet appareil n’exige pas de code pendant 30 jours. Les autres navigateurs et appareils continuent de le demander |
 
 La déconnexion met fin à cette mémorisation pour le navigateur concerné ; désactiver la connexion en deux étapes oublie tous les navigateurs mémorisés. **Paramètres → Sécurité** les liste avec la date de mémorisation et d’expiration, et permet d’en retirer un ou tous.
 

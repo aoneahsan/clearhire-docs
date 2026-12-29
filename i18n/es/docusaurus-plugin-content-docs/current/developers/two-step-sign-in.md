@@ -1,12 +1,12 @@
 ---
 id: two-step-sign-in
 title: "Cómo funciona la verificación en dos pasos de su cuenta de ClearHire"
-description: "La verificación en dos pasos utiliza una aplicación de autenticación y códigos de recuperación de un solo uso. Puede recordar un navegador siete días y es obligatoria para los administradores."
+description: "La verificación en dos pasos utiliza una aplicación de autenticación y códigos de recuperación de un solo uso. Puede recordar un navegador durante 30 días y es obligatoria para los administradores."
 slug: /developers/two-step-sign-in
 sidebar_label: Verificación en dos pasos
 keywords: [verificación en dos pasos clearhire, autenticación de dos factores, aplicación de autenticación, códigos de recuperación]
 last_update:
-  date: 2026-11-20
+  date: 2026-12-29
   author: El equipo de ClearHire
 ---
 
@@ -30,12 +30,12 @@ Al activar la función se muestra una serie de **códigos de recuperación**, un
 
 ## ¿Qué hace «Recordar este navegador»?
 
-Después de introducir un código, la pantalla de acceso ofrece **recordar este navegador durante 7 días**. La casilla empieza desmarcada y solo cambia si usted la marca.
+Después de introducir un código, la pantalla de acceso ofrece **recordar este navegador durante 30 días**. La casilla empieza desmarcada y solo cambia si usted la marca.
 
 | Si la deja | En el siguiente inicio de sesión |
 |---|---|
 | Desmarcada | ClearHire vuelve a pedir un código. |
-| Marcada | Este navegador de este dispositivo omite el código durante 7 días. Los demás navegadores y dispositivos siguen pidiéndolo. |
+| Marcada | Este navegador de este dispositivo omite el código durante 30 días. Los demás navegadores y dispositivos siguen pidiéndolo. |
 
 Cerrar sesión termina ese recuerdo en el navegador. Desactivar la verificación en dos pasos borra todos los navegadores recordados. **Ajustes → Seguridad** muestra cada uno, cuándo se recordó y cuándo caduca, y permite olvidar uno o todos.
 

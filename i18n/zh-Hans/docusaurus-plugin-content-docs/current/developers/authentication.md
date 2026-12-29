@@ -6,7 +6,7 @@ slug: /developers/authentication
 sidebar_label: 访问密钥
 keywords: [clearhire access key, clearhire api authentication, clearhire oauth, api scopes, api rate limits]
 last_update:
-  date: 2026-12-04
+  date: 2026-12-29
   author: The ClearHire team
 ---
 
@@ -44,7 +44,7 @@ last_update:
 | 距上次登录已超过十分钟 | ClearHire 会说明原因，并提供通过 Google 重新登录的入口，之后将您带回同一行 |
 | 已开启两步验证 | 即使还在十分钟内，也须输入身份验证器应用中的验证码 |
 
-连续登录数周很方便，但共用办公室里一台没有锁屏的笔记本也可能处于同样状态。重新登录可以确认请求查看密钥的人是您。密钥绝不会通过邮件发送。即使您在浏览器上勾选了“七天内记住此浏览器”，显示密钥前仍须输入验证码。
+连续登录数周很方便，但共用办公室里一台没有锁屏的笔记本也可能处于同样状态。重新登录可以确认请求查看密钥的人是您。密钥绝不会通过邮件发送。即使您在浏览器上勾选了“30 天内记住此浏览器”，显示密钥前仍须输入验证码。
 
 ## 权限范围是什么意思？
 

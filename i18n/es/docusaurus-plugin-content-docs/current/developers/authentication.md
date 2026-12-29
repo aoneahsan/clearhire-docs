@@ -6,7 +6,7 @@ slug: /developers/authentication
 sidebar_label: Claves de acceso
 keywords: [clave de acceso clearhire, autenticación api clearhire, oauth clearhire, permisos api, límites api]
 last_update:
-  date: 2026-12-04
+  date: 2026-12-29
   author: El equipo de ClearHire
 ---
 
@@ -44,7 +44,7 @@ Sí, durante los **diez minutos posteriores a un nuevo inicio de sesión**. La m
 | Inició sesión hace más tiempo. | ClearHire se lo indica y ofrece volver a entrar con Google; después lo devuelve a la misma fila. |
 | Tiene activada la verificación en dos pasos. | También debe introducir un código de su aplicación de autenticación, incluso dentro de los diez minutos. |
 
-Permanecer conectado durante semanas es cómodo, pero también se parece a un portátil olvidado abierto en una oficina compartida. Volver a iniciar sesión ayuda a demostrar que quien pide la clave es usted. La clave nunca se envía por correo. Incluso en un navegador marcado como *Recordar este navegador durante 7 días* se le pide el código antes de mostrarla.
+Permanecer conectado durante semanas es cómodo, pero también se parece a un portátil olvidado abierto en una oficina compartida. Volver a iniciar sesión ayuda a demostrar que quien pide la clave es usted. La clave nunca se envía por correo. Incluso en un navegador marcado como *Recordar este navegador durante 30 días* se le pide el código antes de mostrarla.
 
 ## ¿Qué significan los permisos?
 

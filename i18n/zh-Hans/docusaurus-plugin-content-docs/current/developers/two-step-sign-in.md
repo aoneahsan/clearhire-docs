@@ -1,12 +1,12 @@
 ---
 id: two-step-sign-in
 title: "ClearHire 账号的两步验证说明"
-description: "ClearHire 两步验证使用身份验证器应用和一次性恢复码，可记住浏览器七天，并且所有管理员账号都必须开启。"
+description: "ClearHire 两步验证使用身份验证器应用和一次性恢复码，可记住浏览器 30 天，并且所有管理员账号都必须开启。"
 slug: /developers/two-step-sign-in
 sidebar_label: 两步验证
 keywords: [clearhire two-step sign-in, two-factor authentication, authenticator app, recovery codes]
 last_update:
-  date: 2026-11-20
+  date: 2026-12-29
   author: The ClearHire team
 ---
 
@@ -30,12 +30,12 @@ last_update:
 
 ## “记住此浏览器”有什么作用？
 
-输入验证码后，登录页面会提供**七天内记住此浏览器**的选项。默认不勾选，除非您主动选择。
+输入验证码后，登录页面会提供 **30 天内记住此浏览器**的选项。默认不勾选，除非您主动选择。
 
 | 您的选择 | 下次登录时 |
 |---|---|
 | 不勾选 | ClearHire 再次要求验证码 |
-| 勾选 | 此设备上的此浏览器在七天内可跳过验证码；其他浏览器和设备仍须输入 |
+| 勾选 | 此设备上的此浏览器在 30 天内可跳过验证码；其他浏览器和设备仍须输入 |
 
 退出登录会终止该浏览器的记住状态；关闭两步验证会忘记所有已记住的浏览器。**设置 → 安全**会列出每个浏览器的记住时间和到期时间，您可以逐个或全部移除。
 

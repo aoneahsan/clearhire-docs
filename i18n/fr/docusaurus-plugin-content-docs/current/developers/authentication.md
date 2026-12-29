@@ -6,7 +6,7 @@ slug: /developers/authentication
 sidebar_label: Clés d’accès
 keywords: [clearhire access key, clearhire api authentication, clearhire oauth, api scopes, api rate limits]
 last_update:
-  date: 2026-12-04
+  date: 2026-12-29
   author: L’équipe ClearHire
 ---
 
@@ -44,7 +44,7 @@ Oui, dans les **10 minutes suivant une nouvelle connexion**. La même règle s�
 | Votre connexion date de plus longtemps | ClearHire vous l’indique et propose une nouvelle connexion avec Google, puis vous ramène à la même ligne |
 | La connexion en deux étapes est active | Vous saisissez aussi un code de votre application d’authentification, même pendant ces 10 minutes |
 
-Rester connecté plusieurs semaines est pratique, mais ressemble aussi à un ordinateur laissé ouvert dans un bureau partagé. Une nouvelle connexion prouve que la personne qui demande la clé est bien vous. Une clé n’est jamais envoyée par e-mail. Même un navigateur pour lequel vous avez coché *Mémoriser ce navigateur pendant 7 jours* exige un code avant de l’afficher.
+Rester connecté plusieurs semaines est pratique, mais ressemble aussi à un ordinateur laissé ouvert dans un bureau partagé. Une nouvelle connexion prouve que la personne qui demande la clé est bien vous. Une clé n’est jamais envoyée par e-mail. Même un navigateur pour lequel vous avez coché *Mémoriser ce navigateur pendant 30 jours* exige un code avant de l’afficher.
 
 ## Que signifient les permissions ?
 

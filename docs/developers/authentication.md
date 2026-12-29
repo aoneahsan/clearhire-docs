@@ -6,7 +6,7 @@ slug: /developers/authentication
 sidebar_label: Access keys
 keywords: [clearhire access key, clearhire api authentication, clearhire oauth, api scopes, api rate limits]
 last_update:
-  date: 2026-12-04
+  date: 2026-12-29
   author: The ClearHire team
 ---
 
@@ -54,7 +54,7 @@ Yes, within **10 minutes of a fresh sign-in**. The same rule covers a [webhook s
 
 Staying signed in for weeks is convenient, and it is also exactly what a laptop left open in a shared office
 looks like. A fresh sign-in is the proof that the person asking is you. A key is never sent by email, and a
-browser you ticked *Remember this browser for 7 days* on still asks for the code before it shows one.
+browser you ticked *Remember this browser for 30 days* on still asks for the code before it shows one.
 
 ## What do the scopes mean?
 
