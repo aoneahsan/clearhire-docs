@@ -1,6 +1,6 @@
 # AGENTS.md — clearhire-docs
 
-<!-- fleet:node-26-14-0 v1 --> Node 26.14.0 (.nvmrc), packages latest — 2026-12-02
+<!-- fleet:node-26-15-1 v1 --> Node 26.15.1 (.nvmrc), packages latest — 2027-01-01
 
 Public Docusaurus documentation site for the **ClearHire** app.
 

@@ -34,6 +34,12 @@ The 2026-12-22 recursive Yarn audit reports 41 transitive advisory matches (3 cr
 30 high, 7 moderate, 1 low) across eight packages, each fixed only in a major its dependent does not allow. The dependency path and recheck condition
 are recorded in `../VERSION-BLOCKERS.md`; the published Pages output is static HTML/assets.
 
+## 2027-01-01: every package at its latest
+
+- **`package.json`:** 3 updated; no majors.
+- Node 26.15.1; indirect packages refreshed inside their ranges.
+- This section replaces older notes below that say otherwise.
+
 ## History
 
 - 2026-12-22 — no package added or removed: Prism moved out of every page's first script (above). `prismjs` stays
