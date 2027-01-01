@@ -5,21 +5,21 @@
     <link>https://clearhire-docs.aoneahsan.com/</link>
     <description><![CDATA[Career tools, a resume builder, and verified employment history, in one place. This manual says what each part does, and what it will not claim.]]></description>
     <language>en</language>
-    <lastBuildDate>Tue, 29 Dec 2026 00:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 00:00:00 GMT</lastBuildDate>
     <atom:link href="https://clearhire-docs.aoneahsan.com/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Two-Step Sign-In for Your ClearHire Account Explained</title>
+      <link>https://clearhire-docs.aoneahsan.com/developers/two-step-sign-in</link>
+      <guid isPermaLink="true">https://clearhire-docs.aoneahsan.com/developers/two-step-sign-in</guid>
+      <pubDate>Fri, 01 Jan 2027 00:00:00 GMT</pubDate>
+      <description><![CDATA[ClearHire two-step sign-in uses an authenticator app and single-use recovery codes, can remember a browser for 30 days, and is required of every admin account.]]></description>
+    </item>
     <item>
       <title>ClearHire API Keys: Six Scope Groups and the 10-Minute Rule</title>
       <link>https://clearhire-docs.aoneahsan.com/developers/authentication</link>
       <guid isPermaLink="true">https://clearhire-docs.aoneahsan.com/developers/authentication</guid>
       <pubDate>Tue, 29 Dec 2026 00:00:00 GMT</pubDate>
       <description><![CDATA[ClearHire access keys reach your account in six scope groups, show again only within 10 minutes of a fresh sign-in, and expire in a year once they can write.]]></description>
-    </item>
-    <item>
-      <title>Two-Step Sign-In for Your ClearHire Account Explained</title>
-      <link>https://clearhire-docs.aoneahsan.com/developers/two-step-sign-in</link>
-      <guid isPermaLink="true">https://clearhire-docs.aoneahsan.com/developers/two-step-sign-in</guid>
-      <pubDate>Tue, 29 Dec 2026 00:00:00 GMT</pubDate>
-      <description><![CDATA[ClearHire two-step sign-in uses an authenticator app and single-use recovery codes, can remember a browser for 30 days, and is required of every admin account.]]></description>
     </item>
     <item>
       <title>ClearHire Changelog: Versions and Notable Releases</title>

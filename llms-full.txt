@@ -2690,8 +2690,8 @@ Signing out ends it for that browser, and turning two-step sign-in off forgets e
 Settings → Security lists each one with when it was remembered and when that runs out, and lets you forget
 one or all of them.
 
-A remembered browser still asks for a code to show an access key or a webhook secret, to change two-step
-sign-in itself, and to open the admin panel.
+A remembered browser still asks for a code to show an access key or a webhook secret, and to change two-step
+sign-in itself.
 
 ## Where else does it ask for a code?
 
@@ -2710,13 +2710,12 @@ get past.
 
 ## Do admins have to use it?
 
-Yes. Nobody opens ClearHire's admin panel without a code entered in that session, and a remembered browser
-does not count there.
+Yes. Nobody opens ClearHire's admin panel without it.
 
 Built and maintained by the ClearHire team — aoneahsan.com (opens in a new tab) · GitHub (opens in a new tab) .
 
 Edit this page
-Last updated on Dec 29, 2026 by The ClearHire team
+Last updated on Jan 1, 2027 by The ClearHire team
 
 ---
 
