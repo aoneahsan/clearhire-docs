@@ -6,7 +6,7 @@ slug: /developers/two-step-sign-in
 sidebar_label: Connexion en deux étapes
 keywords: [clearhire two-step sign-in, two-factor authentication, authenticator app, recovery codes]
 last_update:
-  date: 2026-12-29
+  date: 2027-01-01
   author: L’équipe ClearHire
 ---
 
@@ -39,7 +39,7 @@ Après la saisie du code, l’écran de connexion propose de **mémoriser ce nav
 
 La déconnexion met fin à cette mémorisation pour le navigateur concerné ; désactiver la connexion en deux étapes oublie tous les navigateurs mémorisés. **Paramètres → Sécurité** les liste avec la date de mémorisation et d’expiration, et permet d’en retirer un ou tous.
 
-Même mémorisé, un navigateur demande un code pour afficher une clé d’accès ou le secret d’un webhook, modifier la connexion en deux étapes et ouvrir le panneau administrateur.
+Même mémorisé, un navigateur demande un code pour afficher une clé d’accès ou le secret d’un webhook et modifier la connexion en deux étapes.
 
 ## Dans quels autres cas un code est-il demandé ?
 
@@ -53,6 +53,6 @@ Même mémorisé, un navigateur demande un code pour afficher une clé d’accè
 
 ## Les administrateurs doivent-ils l’utiliser ?
 
-Oui. Personne n’ouvre le panneau administrateur ClearHire sans avoir saisi un code dans la session en cours. Un navigateur mémorisé ne suffit pas.
+Oui. Personne n’ouvre le panneau administrateur ClearHire sans elle.
 
 > Créé et maintenu par [l’équipe ClearHire](/about-the-author) — [aoneahsan.com](https://aoneahsan.com) · [GitHub](https://github.com/aoneahsan).

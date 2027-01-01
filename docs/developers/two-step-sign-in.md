@@ -6,7 +6,7 @@ slug: /developers/two-step-sign-in
 sidebar_label: Two-step sign-in
 keywords: [clearhire two-step sign-in, two-factor authentication, authenticator app, recovery codes]
 last_update:
-  date: 2026-12-29
+  date: 2027-01-01
   author: The ClearHire team
 ---
 
@@ -47,8 +47,8 @@ Signing out ends it for that browser, and turning two-step sign-in off forgets e
 **Settings → Security** lists each one with when it was remembered and when that runs out, and lets you forget
 one or all of them.
 
-A remembered browser still asks for a code to show an access key or a webhook secret, to change two-step
-sign-in itself, and to open the admin panel.
+A remembered browser still asks for a code to show an access key or a webhook secret, and to change two-step
+sign-in itself.
 
 ## Where else does it ask for a code?
 
@@ -65,7 +65,6 @@ get past.
 
 ## Do admins have to use it?
 
-Yes. Nobody opens ClearHire's admin panel without a code entered in that session, and a remembered browser
-does not count there.
+Yes. Nobody opens ClearHire's admin panel without it.
 
 > Built and maintained by [the ClearHire team](/about-the-author) — [aoneahsan.com](https://aoneahsan.com) · [GitHub](https://github.com/aoneahsan).

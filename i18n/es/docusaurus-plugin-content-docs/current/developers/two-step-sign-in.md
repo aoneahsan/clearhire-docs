@@ -6,7 +6,7 @@ slug: /developers/two-step-sign-in
 sidebar_label: Verificación en dos pasos
 keywords: [verificación en dos pasos clearhire, autenticación de dos factores, aplicación de autenticación, códigos de recuperación]
 last_update:
-  date: 2026-12-29
+  date: 2027-01-01
   author: El equipo de ClearHire
 ---
 
@@ -39,7 +39,7 @@ Después de introducir un código, la pantalla de acceso ofrece **recordar este 
 
 Cerrar sesión termina ese recuerdo en el navegador. Desactivar la verificación en dos pasos borra todos los navegadores recordados. **Ajustes → Seguridad** muestra cada uno, cuándo se recordó y cuándo caduca, y permite olvidar uno o todos.
 
-Incluso un navegador recordado pide un código para mostrar una clave de acceso o un secreto de webhook, cambiar la propia verificación en dos pasos o abrir el panel de administración.
+Incluso un navegador recordado pide un código para mostrar una clave de acceso o un secreto de webhook, o cambiar la propia verificación en dos pasos.
 
 ## ¿En qué otros casos se pide un código?
 
@@ -53,6 +53,6 @@ Escriba al equipo de ClearHire a [aoneahsan@gmail.com](mailto:aoneahsan@gmail.co
 
 ## ¿Es obligatoria para los administradores?
 
-Sí. Nadie puede abrir el panel de administración de ClearHire sin introducir un código durante esa sesión. Allí no cuenta haber recordado el navegador.
+Sí. Nadie puede abrir el panel de administración de ClearHire sin ella.
 
 > Creado y mantenido por [el equipo de ClearHire](/about-the-author) — [aoneahsan.com](https://aoneahsan.com) · [GitHub](https://github.com/aoneahsan).

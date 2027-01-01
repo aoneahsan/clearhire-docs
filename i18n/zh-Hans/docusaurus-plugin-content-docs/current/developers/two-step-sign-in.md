@@ -6,7 +6,7 @@ slug: /developers/two-step-sign-in
 sidebar_label: 两步验证
 keywords: [clearhire two-step sign-in, two-factor authentication, authenticator app, recovery codes]
 last_update:
-  date: 2026-12-29
+  date: 2027-01-01
   author: The ClearHire team
 ---
 
@@ -39,7 +39,7 @@ last_update:
 
 退出登录会终止该浏览器的记住状态；关闭两步验证会忘记所有已记住的浏览器。**设置 → 安全**会列出每个浏览器的记住时间和到期时间，您可以逐个或全部移除。
 
-即使浏览器已被记住，再次显示访问密钥或 Webhook 签名密钥、修改两步验证设置以及打开管理员面板时，仍须输入验证码。
+即使浏览器已被记住，再次显示访问密钥或 Webhook 签名密钥以及修改两步验证设置时，仍须输入验证码。
 
 ## 还有哪些操作需要验证码？
 
@@ -53,6 +53,6 @@ last_update:
 
 ## 管理员必须使用吗？
 
-必须。未在当前会话中输入验证码，任何人都不能打开 ClearHire 管理员面板；已记住的浏览器在这里不算数。
+必须。不使用两步验证，任何人都不能打开 ClearHire 管理员面板。
 
 > 由 [ClearHire 团队](/about-the-author)开发和维护 — [aoneahsan.com](https://aoneahsan.com) · [GitHub](https://github.com/aoneahsan)。
